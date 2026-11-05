@@ -2,9 +2,9 @@
 # This file is distributed under the GNU General Public License v3 or later.=!>
 msgid ""
 msgstr ""
-"Project-Id-Version: Responsive 6.4.9\n"
+"Project-Id-Version: Responsive 6.5.0\n"
 "Report-Msgid-Bugs-To: https://cyberchimps.com/forum/free/responsive/\n"
-"POT-Creation-Date: 2026-10-22 10:27:34+00:00\n"
+"POT-Creation-Date: 2026-11-05 09:04:41+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -399,7 +399,7 @@ msgid "Contact"
 msgstr ""
 
 #: admin/starter-custom-page/responsive-home-starter-content.php:121
-#: core/includes/functions.php:2254
+#: core/includes/functions.php:2256
 msgid "Primary Menu"
 msgstr ""
 
@@ -562,7 +562,7 @@ msgstr ""
 msgid "If you like"
 msgstr ""
 
-#: admin/templates/get-started.php:132 functions.php:1427
+#: admin/templates/get-started.php:132 functions.php:1474
 msgid "Responsive Theme"
 msgstr ""
 
@@ -916,23 +916,23 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-typography-customizer.php:430
 #: core/includes/customizer/settings/class-responsive-typography-customizer.php:437
 #: core/includes/customizer/settings/class-responsive-typography-customizer.php:448
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:459
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:470
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:481
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:492
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:501
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:512
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:523
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:534
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:622
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:673
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:682
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:689
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:696
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:703
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:710
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:717
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:972
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:455
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:466
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:477
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:488
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:497
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:508
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:519
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:530
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:618
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:669
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:678
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:685
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:692
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:699
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:706
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:713
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:968
 msgid "Typography"
 msgstr ""
 
@@ -1203,7 +1203,7 @@ msgstr ""
 
 #: core/gutenberg/gutenberg-support.php:35
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-colors-customizer.php:52
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:378
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:373
 msgid "Button Color"
 msgstr ""
 
@@ -1235,11 +1235,11 @@ msgstr ""
 msgid "Installing "
 msgstr ""
 
-#: core/includes/classes/class-responsive-admin-settings.php:365
+#: core/includes/classes/class-responsive-admin-settings.php:371
 msgid "Responsive - Dashboard"
 msgstr ""
 
-#: core/includes/classes/class-responsive-admin-settings.php:365
+#: core/includes/classes/class-responsive-admin-settings.php:371
 msgid "Dashboard"
 msgstr ""
 
@@ -1294,14 +1294,14 @@ msgstr ""
 
 #: core/includes/compatibility/lifterlms/customizer/settings/class-responsive-lifterlms-content-customizer.php:69
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-general-customizer.php:54
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:294
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:303
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:218
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:207
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:73
 #: core/includes/customizer/settings/class-responsive-header-builder-section-customizer.php:173
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:191
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:354
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:137
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:138
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-above-row.php:48
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-below-row.php:48
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-primary-row.php:48
@@ -1311,7 +1311,7 @@ msgstr ""
 #: core/includes/compatibility/lifterlms/customizer/settings/class-responsive-lifterlms-content-customizer.php:104
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-general-customizer.php:79
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-general-customizer.php:115
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:707
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:716
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:856
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:102
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:138
@@ -1322,7 +1322,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:287
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:345
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:377
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:160
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:161
 #: core/includes/page-custom-meta.php:74
 msgid "Boxed"
 msgstr ""
@@ -1333,7 +1333,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:139
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:172
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:237
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:161
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:162
 #: core/includes/page-custom-meta.php:75
 msgid "Content Boxed"
 msgstr ""
@@ -1347,7 +1347,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:205
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:238
 #: core/includes/customizer/settings/class-responsive-home-page-customizer.php:275
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:162
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:163
 #: core/includes/page-custom-meta.php:76
 msgid "Flat"
 msgstr ""
@@ -1386,8 +1386,8 @@ msgstr ""
 
 #: core/includes/compatibility/lifterlms/customizer/settings/class-responsive-lifterlms-sidebar.php:65
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-general-customizer.php:98
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:689
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:697
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:698
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:706
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:838
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:846
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:89
@@ -1408,8 +1408,8 @@ msgstr ""
 
 #: core/includes/compatibility/lifterlms/customizer/settings/class-responsive-lifterlms-user-dashborad.php:61
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-product-catalog-customizer.php:75
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:399
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:407
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:408
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:416
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:435
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:443
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:506
@@ -1446,14 +1446,14 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:642
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:652
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:662
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:703
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:706
 msgid "dashicons-editor-alignleft"
 msgstr ""
 
 #: core/includes/compatibility/lifterlms/customizer/settings/class-responsive-lifterlms-user-dashborad.php:62
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-product-catalog-customizer.php:76
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:400
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:406
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:409
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:415
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:436
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:442
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:507
@@ -1488,14 +1488,14 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:641
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:653
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:661
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:704
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:707
 msgid "dashicons-editor-aligncenter"
 msgstr ""
 
 #: core/includes/compatibility/lifterlms/customizer/settings/class-responsive-lifterlms-user-dashborad.php:63
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-product-catalog-customizer.php:77
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:401
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:405
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:410
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:414
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:437
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:441
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:508
@@ -1532,7 +1532,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:640
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:654
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:660
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:705
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:708
 msgid "dashicons-editor-alignright"
 msgstr ""
 
@@ -1598,7 +1598,7 @@ msgstr ""
 
 #: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:515
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:878
-#: core/includes/functions.php:1541
+#: core/includes/functions.php:1543
 msgid "& Free Shipping"
 msgstr ""
 
@@ -1663,9 +1663,9 @@ msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-cart-colors-customizer.php:41
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-cart-colors-customizer.php:55
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:779
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:788
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:745
-#: core/includes/functions.php:2279 core/includes/functions.php:2340
+#: core/includes/functions.php:2281 core/includes/functions.php:2342
 msgid "Button"
 msgstr ""
 
@@ -1739,7 +1739,7 @@ msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-cart-layout-customizer.php:91
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-checkout-customizer.php:46
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:676
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:685
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:825
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:426
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:344
@@ -1801,7 +1801,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:147
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:180
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:212
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:133
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:134
 msgid "Container Layout"
 msgstr ""
 
@@ -1810,10 +1810,10 @@ msgstr ""
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-general-customizer.php:95
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-general-customizer.php:113
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-native-cart-popup-customizer.php:60
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:705
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:859
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:867
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:877
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:714
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:868
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:876
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:886
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:854
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:251
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:284
@@ -1833,10 +1833,10 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:343
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:375
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:240
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1062
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1095
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1101
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1177
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1058
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1091
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1097
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1173
 #: core/includes/page-custom-meta.php:35 core/includes/page-custom-meta.php:42
 #: core/includes/page-custom-meta.php:73 core/includes/page-custom-meta.php:102
 #: core/includes/post-custom-meta.php:165
@@ -1846,14 +1846,14 @@ msgstr ""
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-general-customizer.php:52
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:940
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:71
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:859
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:135
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:862
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:136
 msgid "Normal"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-general-customizer.php:53
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:72
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:136
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:137
 msgid "Narrow"
 msgstr ""
 
@@ -1863,20 +1863,20 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:166
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:199
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:231
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:158
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:159
 msgid "Container Style"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-general-customizer.php:91
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:680
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:689
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:829
 msgid "Sidebar Layout"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-general-customizer.php:96
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-my-account-customizer.php:50
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:687
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:695
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:696
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:704
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:836
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:844
 #: core/includes/customizer/controls/borderwidth/class-responsive-customizer-border-width-dimensions-control.php:101
@@ -1907,8 +1907,8 @@ msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-general-customizer.php:97
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-my-account-customizer.php:52
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:688
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:696
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:697
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:705
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:837
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:845
 #: core/includes/customizer/controls/borderwidth/class-responsive-customizer-border-width-dimensions-control.php:99
@@ -1938,7 +1938,7 @@ msgid "Right"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-general-customizer.php:109
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:703
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:712
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:852
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:104
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:283
@@ -1948,7 +1948,7 @@ msgid "Sidebar Style"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-general-customizer.php:114
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:706
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:715
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:855
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:106
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:286
@@ -1966,7 +1966,7 @@ msgid "Navigation Layout"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-my-account-customizer.php:51
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:830
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:833
 msgid "Above"
 msgstr ""
 
@@ -2035,18 +2035,18 @@ msgid "Preview Popup In Customizer"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-native-cart-popup-customizer.php:171
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:346
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:355
 #: core/includes/customizer/helper.php:36
 #: core/includes/customizer/helper.php:129
 #: core/includes/customizer/helper.php:325
 #: core/includes/customizer/helper.php:349
 #: core/includes/customizer/helper.php:377
-#: core/includes/customizer/helper.php:2595
+#: core/includes/customizer/helper.php:2596
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:236
 #: core/includes/customizer/settings/class-responsive-footer-social-customizer.php:87
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:217
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:689
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:757
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:692
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:760
 msgid "Title"
 msgstr ""
 
@@ -2140,7 +2140,7 @@ msgid "Check Mark Color"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-native-cart-popup-customizer.php:271
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:523
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:532
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:642
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:1102
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:330
@@ -2223,7 +2223,7 @@ msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-product-catalog-customizer.php:97
 #: core/includes/customizer/settings/class-responsive-blog-customizer.php:163
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:920
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:927
 msgid "Box Shadow"
 msgstr ""
 
@@ -2236,10 +2236,10 @@ msgid "Product Image Hover Style"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-product-catalog-customizer.php:155
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:471
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:487
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:760
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:876
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:480
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:496
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:769
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:885
 #: core/includes/customizer/settings/class-responsive-footer-social-customizer.php:176
 #: core/includes/customizer/settings/class-responsive-header-button-customizer.php:185
 #: core/includes/customizer/settings/class-responsive-header-contact-info-customizer.php:92
@@ -2261,14 +2261,14 @@ msgid "None"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-product-catalog-customizer.php:156
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:761
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:770
 #: core/includes/customizer/settings/class-responsive-header-menu-layouts-customizer.php:308
 #: core/includes/customizer/settings/class-responsive-header-secondary-menu-layouts-customizer.php:178
 msgid "Fade"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-product-catalog-customizer.php:157
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:763
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:772
 msgid "Zoom"
 msgstr ""
 
@@ -2309,11 +2309,11 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-mobile-header-contact-info-customizer.php:129
 #: core/includes/customizer/settings/class-responsive-mobile-header-widget2-customizer.php:78
 #: core/includes/customizer/settings/class-responsive-mobile-header-widgets-customizer.php:78
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:633
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:644
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:655
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:664
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:796
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:629
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:640
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:651
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:660
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:792
 msgid "Font"
 msgstr ""
 
@@ -2417,10 +2417,9 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-header-button-customizer.php:195
 #: core/includes/customizer/settings/class-responsive-header-social-customizer.php:151
 #: core/includes/customizer/settings/class-responsive-header-toggle-button-customizer.php:109
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:257
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:280
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:364
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:390
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:256
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:359
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:385
 #: core/includes/customizer/settings/class-responsive-header-widget2-customizer.php:66
 #: core/includes/customizer/settings/class-responsive-header-widgets-customizer.php:66
 #: core/includes/customizer/settings/class-responsive-mobile-header-button-customizer.php:192
@@ -2428,7 +2427,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-mobile-header-widget2-customizer.php:67
 #: core/includes/customizer/settings/class-responsive-mobile-header-widgets-customizer.php:67
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:276
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:844
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:847
 msgid "Border Color"
 msgstr ""
 
@@ -2485,32 +2484,32 @@ msgstr ""
 msgid "Product Catalog"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:186
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:194
 msgid "Product Background Color"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:190
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:198
 msgid "Shop Background"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:194
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:202
 #: core/includes/customizer/settings/class-responsive-blog-customizer.php:78
 #: core/includes/customizer/settings/class-responsive-footer-social-customizer.php:187
 #: core/includes/customizer/settings/class-responsive-header-social-customizer.php:149
 #: core/includes/customizer/settings/class-responsive-header-toggle-button-customizer.php:123
 #: core/includes/customizer/settings/class-responsive-mobile-header-social-customizer.php:149
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:483
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:848
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:913
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:851
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:920
 msgid "Border Radius (px)"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:201
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:216
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:210
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:225
 msgid "Products Title Area"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:272
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:281
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:196
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:196
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:162
@@ -2518,7 +2517,7 @@ msgstr ""
 msgid "Layout 1"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:273
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:282
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:197
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:197
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:163
@@ -2526,7 +2525,7 @@ msgstr ""
 msgid "Layout 2"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:276
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:285
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:200
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:200
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:166
@@ -2534,7 +2533,7 @@ msgstr ""
 msgid "Banner Layout"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:292
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:301
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:216
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:205
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:189
@@ -2542,9 +2541,9 @@ msgstr ""
 msgid "Container Width"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:295
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:472
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:488
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:304
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:481
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:497
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:219
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:305
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:208
@@ -2557,7 +2556,7 @@ msgstr ""
 msgid "Custom"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:310
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:319
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:234
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:213
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:197
@@ -2565,41 +2564,41 @@ msgstr ""
 msgid "Custom Width (px)"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:341
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:350
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:266
 msgid "Structure"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:347
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:356
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:237
 msgid "Description"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:348
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:357
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:144
 #: core/includes/customizer/helper.php:127
-#: core/includes/customizer/helper.php:2597
+#: core/includes/customizer/helper.php:2598
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:238
 #: core/includes/customizer/settings/class-responsive-panel.php:57
 msgid "Breadcrumb"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:367
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:376
 msgid "Archive Title"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:388
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:397
 msgid "Archive Description"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:397
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:406
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:433
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:298
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:171
 msgid "Horizontal Alignment"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:424
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:433
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:460
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:287
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:201
@@ -2610,7 +2609,7 @@ msgstr ""
 msgid "Vertical Alignment"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:426
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:435
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:462
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:1001
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-store-notice-customizer.php:101
@@ -2636,7 +2635,7 @@ msgstr ""
 msgid "Top"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:427
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:436
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:463
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:290
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:204
@@ -2647,7 +2646,7 @@ msgstr ""
 msgid "Middle"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:428
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:437
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:464
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:1002
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-store-notice-customizer.php:102
@@ -2672,7 +2671,7 @@ msgstr ""
 msgid "Bottom"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:445
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:454
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:586
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:310
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:209
@@ -2680,7 +2679,7 @@ msgstr ""
 msgid "Banner Min Height (px)"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:449
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:458
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:601
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:318
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:283
@@ -2688,26 +2687,26 @@ msgstr ""
 msgid "Inner Elements Spacing (px)"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:467
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:483
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:476
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:492
 msgid "Container Background"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:489
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:498
 msgid "Featured"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:497
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:506
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:616
 msgid "Banner Background"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:512
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:521
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:631
 msgid "Banner Overlay"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:534
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:543
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:653
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-store-notice-customizer.php:54
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:334
@@ -2717,7 +2716,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-footer-layout-customizer.php:398
 #: core/includes/customizer/settings/class-responsive-form-fields-customizer.php:99
 #: core/includes/customizer/settings/class-responsive-header-search-customizer.php:264
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:355
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:350
 #: core/includes/customizer/settings/class-responsive-header-widget2-customizer.php:57
 #: core/includes/customizer/settings/class-responsive-header-widgets-customizer.php:57
 #: core/includes/customizer/settings/class-responsive-header-woo-cart-customizer.php:270
@@ -2733,13 +2732,13 @@ msgstr ""
 msgid "Text Color"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:545
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:554
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:664
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:338
 #: core/includes/customizer/settings/class-responsive-content-header-colors-customizer.php:53
 #: core/includes/customizer/settings/class-responsive-footer-menu-customizer.php:104
 #: core/includes/customizer/settings/class-responsive-footer-widgets-settings-customizer.php:85
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:428
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:423
 #: core/includes/customizer/settings/class-responsive-header-woo-cart-customizer.php:301
 #: core/includes/customizer/settings/class-responsive-mobile-header-woo-cart-customizer.php:333
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:297
@@ -2748,7 +2747,7 @@ msgstr ""
 msgid "Link Color"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:561
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:570
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:680
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:342
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:301
@@ -2756,7 +2755,7 @@ msgstr ""
 msgid "Breadcrumb Text Color"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:582
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:591
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:720
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:350
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:309
@@ -2764,7 +2763,7 @@ msgstr ""
 msgid "Breadcrumb Background Color"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:603
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:612
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:740
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:354
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:313
@@ -2772,43 +2771,43 @@ msgstr ""
 msgid "Breadcrumb Separator Color"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:627
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:636
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:764
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:360
 #: core/includes/customizer/settings/class-responsive-content-header-typography-customizer.php:39
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:319
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:425
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:737
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:766
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:818
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:733
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:762
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:814
 msgid "Title Font"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:639
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:648
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:776
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:364
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:323
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:429
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:748
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:777
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:744
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:773
 msgid "Text Font"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:651
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:660
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:788
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:368
 #: core/includes/customizer/settings/class-responsive-content-header-typography-customizer.php:50
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:331
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:874
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:881
 #: core/includes/customizer/settings/class-responsive-typography-customizer.php:201
 #: core/includes/customizer/settings/class-responsive-typography-customizer.php:210
 #: core/includes/customizer/settings/class-responsive-typography-customizer.php:219
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:759
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:788
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:755
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:784
 msgid "Breadcrumb Font"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:666
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:675
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:815
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:324
 #: core/includes/customizer/settings/class-responsive-buttons-customizer.php:141
@@ -2821,7 +2820,7 @@ msgstr ""
 msgid "Padding"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:669
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:678
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:818
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:327
 #: core/includes/customizer/settings/class-responsive-footer-copyright-customizer.php:209
@@ -2838,17 +2837,17 @@ msgstr ""
 msgid "Margin"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:672
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:681
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:821
 msgid "Layouts"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:684
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:693
 msgid "WooCommerce Sidebar Position"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:686
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:694
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:695
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:703
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:835
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:843
 #: core/includes/customizer/settings/class-responsive-panel.php:40
@@ -2861,11 +2860,11 @@ msgstr ""
 msgid "Global"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:711
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:720
 msgid "Product Card Spacing"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:714
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:723
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:861
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:113
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:317
@@ -2874,85 +2873,85 @@ msgstr ""
 msgid "Sidebar Width (%)"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:718
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:727
 msgid "Shop Display Options"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:737
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:746
 msgid "Products per page"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:738
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:747
 msgid "How many products should be shown per page?"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:750
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:759
 msgid "Show Archive Results Count?"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:754
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:763
 msgid "Show Archive Sorting Dropdown?"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:758
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:767
 msgid "Product Image Hover Switch"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:762
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:771
 #: core/includes/customizer/settings/class-responsive-header-search-customizer.php:102
 msgid "Slide"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:764
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:773
 msgid "Flip"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:769
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:778
 msgid "Button Action Style"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:771
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:780
 msgid "Always Visible"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:772
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:781
 msgid "Bottom Slide Up"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:777
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:786
 #: core/includes/customizer/settings/class-responsive-header-button-customizer.php:151
 #: core/includes/customizer/settings/class-responsive-mobile-header-button-customizer.php:148
 msgid "Button Style"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:780
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:789
 msgid "Text with Arrow"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:785
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:794
 msgid "Align Button at Bottom"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:788
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:797
 msgid "Mobile Columns Layout"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:790
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:799
 msgid "One Column"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:791
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:800
 msgid "Two Column"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:795
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:804
 #: core/includes/customizer/settings/class-responsive-footer-copyright-customizer.php:205
 #: core/includes/customizer/settings/class-responsive-footer-menu-customizer.php:133
 #: core/includes/customizer/settings/class-responsive-form-fields-customizer.php:74
 #: core/includes/customizer/settings/class-responsive-header-secondary-menu-layouts-customizer.php:245
 #: core/includes/customizer/settings/class-responsive-header-woo-cart-customizer.php:307
 #: core/includes/customizer/settings/class-responsive-mobile-header-woo-cart-customizer.php:341
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:852
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:855
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-above-row.php:202
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-above-row.php:214
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-below-row.php:201
@@ -2965,7 +2964,7 @@ msgstr ""
 msgid "Padding (px)"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:799
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:808
 #: core/includes/customizer/settings/class-responsive-footer-html-customizer.php:99
 #: core/includes/customizer/settings/class-responsive-footer-html2-customizer.php:99
 #: core/includes/customizer/settings/class-responsive-footer-widgets-settings-customizer.php:103
@@ -2980,7 +2979,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-mobile-header-html-customizer.php:93
 #: core/includes/customizer/settings/class-responsive-mobile-header-html2-customizer.php:93
 #: core/includes/customizer/settings/class-responsive-mobile-header-woo-cart-customizer.php:345
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:854
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:857
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-above-row.php:206
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-below-row.php:205
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-primary-row.php:206
@@ -2990,87 +2989,87 @@ msgstr ""
 msgid "Margin (px)"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:803
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:812
 msgid "Shop Product"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:807
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:816
 msgid "Shop Design"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:809
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:818
 msgid "Design 1"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:810
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:819
 msgid "Design 2"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:826
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:835
 msgid "Catalog View"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:828
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:837
 msgid "Grid View"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:829
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:838
 msgid "List View"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:848
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:857
 msgid "Shop Elements"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:857
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:866
 msgid "Review Count"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:860
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:869
 msgid "Count + Text"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:865
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:874
 msgid "Add To Cart Action"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:868
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:877
 msgid "Slide in cart"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:870
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:879
 msgid ""
 "Please publish the changes and see result on the frontend. [Slide in cart "
 "requires Cart added inside Header Builder]"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:874
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:883
 msgid "Sale Notification"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:878
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:887
 msgid "Custom String"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:883
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:892
 msgid "Sale % Value"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:887
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:896
 msgid "Sale Bubble Style"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:889
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:898
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-pagination-style-customizer.php:60
 #: core/includes/customizer/settings/class-responsive-blog-customizer.php:201
 msgid "Circle"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:890
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:899
 msgid "Circle Outline"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:891
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:900
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-pagination-style-customizer.php:59
 #: core/includes/customizer/settings/class-responsive-blog-customizer.php:200
 #: core/includes/customizer/settings/class-responsive-blog-customizer.php:225
@@ -3079,55 +3078,56 @@ msgstr ""
 msgid "Square"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:892
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:901
 msgid "Square Outline"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:897
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:906
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:919
 msgid "Off Canvas Filter"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:900
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:909
 msgid "Enable Off Canvas Filter"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:903
-msgid "Off Canvas Filter Button Text"
-msgstr ""
-
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:906
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:912
 msgid "Enable Off Canvas Close Button"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:909
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:915
+msgid "Off Canvas Filter Button Text"
+msgstr ""
+
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:922
 msgid "Close Button Color"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:912
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:925
 msgid "Close Button Hover Color"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:915
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:928
 msgid "Filter Button Color"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:918
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:931
 msgid "Filter Button Text Color"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:921
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:934
 msgid "Filter Button Border Color"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:924
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:937
 msgid "Filter Button Hover Color"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:927
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:940
 msgid "Filter Button Text Hover Color"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:930
+#: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:943
 msgid "Filter Button Border Hover Color"
 msgstr ""
 
@@ -3148,10 +3148,10 @@ msgstr ""
 #: core/includes/customizer/helper.php:37
 #: core/includes/customizer/helper.php:130
 #: core/includes/customizer/helper.php:326
-#: core/includes/customizer/helper.php:2599
+#: core/includes/customizer/helper.php:2600
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:488
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:476
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:758
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:761
 msgid "Featured Image"
 msgstr ""
 
@@ -3285,10 +3285,10 @@ msgstr ""
 #: core/includes/customizer/helper.php:131
 #: core/includes/customizer/helper.php:328
 #: core/includes/customizer/helper.php:354
-#: core/includes/customizer/helper.php:2596
+#: core/includes/customizer/helper.php:2597
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:223
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:568
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:759
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:762
 #: core/includes/customizer/settings/class-responsive-typography-customizer.php:163
 msgid "Meta"
 msgstr ""
@@ -3312,7 +3312,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:262
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:433
 #: core/includes/customizer/settings/class-responsive-site-typography-customizer.php:76
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:804
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:800
 msgid "Meta Font"
 msgstr ""
 
@@ -3370,7 +3370,7 @@ msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:941
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:301
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:860
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:863
 #: core/includes/customizer/settings/hfb-builder/header/class-responsive-hfb-mobile-header-off-canvas.php:80
 msgid "Center"
 msgstr ""
@@ -3450,11 +3450,11 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-header-button-customizer.php:180
 #: core/includes/customizer/settings/class-responsive-header-contact-info-customizer.php:120
 #: core/includes/customizer/settings/class-responsive-header-toggle-button-customizer.php:113
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:273
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:360
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:386
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:404
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:418
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:272
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:355
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:381
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:399
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:413
 #: core/includes/customizer/settings/class-responsive-header-widget2-customizer.php:62
 #: core/includes/customizer/settings/class-responsive-header-widgets-customizer.php:62
 #: core/includes/customizer/settings/class-responsive-header-woo-cart-customizer.php:264
@@ -3508,8 +3508,8 @@ msgstr ""
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:1138
 #: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:33
 #: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:39
-#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:69
-#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:78
+#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:70
+#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:97
 #: core/includes/customizer/settings/class-responsive-header-menu-layouts-customizer.php:369
 #: core/includes/customizer/settings/class-responsive-header-off-canvas-menu-layouts-customizer.php:109
 #: core/includes/customizer/settings/class-responsive-header-secondary-menu-layouts-customizer.php:242
@@ -3527,13 +3527,13 @@ msgstr ""
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:1142
 #: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:37
 #: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:43
-#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:73
+#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:74
 msgid "Outside Container"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:1145
 #: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:46
-#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:76
+#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:77
 msgid "Inside Container"
 msgstr ""
 
@@ -3565,79 +3565,79 @@ msgid "Shop Page Title"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:245
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1055
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1051
 msgid "Family"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:279
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1090
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1086
 msgid "Font Weight"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:290
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1102
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1098
 msgid "Thin: 100"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:291
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1103
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1099
 msgid "Light: 200"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:292
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1104
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1100
 msgid "Book: 300"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:293
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1105
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1101
 msgid "Normal: 400"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:294
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1106
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1102
 msgid "Medium: 500"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:295
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1107
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1103
 msgid "Semibold: 600"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:296
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1108
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1104
 msgid "Bold: 700"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:297
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1109
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1105
 msgid "Extra Bold: 800"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:298
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1110
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1106
 msgid "Black: 900"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:331
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:332
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1143
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1144
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1139
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1140
 msgid "T"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:365
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1178
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1174
 msgid "Aa"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:366
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1179
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1175
 msgid "aa"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:367
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1180
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1176
 msgid "AA"
 msgstr ""
 
@@ -3648,19 +3648,19 @@ msgid "Size"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:526
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1335
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1331
 msgid "Line Height"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:562
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1371
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1367
 msgid "Letter Spacing (px)"
 msgstr ""
 
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-typography-customizer.php:599
 #: core/includes/customizer/settings/class-responsive-header-contact-info-customizer.php:124
 #: core/includes/customizer/settings/class-responsive-mobile-header-contact-info-customizer.php:125
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1409
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1405
 msgid "Font Color"
 msgstr ""
 
@@ -3695,7 +3695,7 @@ msgid "Link values together"
 msgstr ""
 
 #: core/includes/customizer/controls/flush-fonts/class-responsive-customizer-flush-fonts-control.php:46
-#: functions.php:1474
+#: functions.php:1521
 msgid "Local fonts cache flushed"
 msgstr ""
 
@@ -3782,13 +3782,13 @@ msgstr ""
 #: core/includes/customizer/helper.php:128
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:574
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:601
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:795
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:798
 msgid "Categories"
 msgstr ""
 
 #: core/includes/customizer/helper.php:132
 #: core/includes/customizer/helper.php:327
-#: core/includes/customizer/helper.php:2598
+#: core/includes/customizer/helper.php:2599
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:701
 msgid "Excerpt"
 msgstr ""
@@ -3821,7 +3821,7 @@ msgid "Payments"
 msgstr ""
 
 #: core/includes/customizer/helper.php:378
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:726
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:729
 msgid "Category"
 msgstr ""
 
@@ -3837,89 +3837,89 @@ msgstr ""
 msgid "Read more →"
 msgstr ""
 
-#: core/includes/customizer/helper.php:2600
-#: core/includes/customizer/helper.php:2647
+#: core/includes/customizer/helper.php:2601
+#: core/includes/customizer/helper.php:2648
 msgid "Taxonomies"
 msgstr ""
 
-#: core/includes/customizer/helper.php:2626
+#: core/includes/customizer/helper.php:2627
 msgid "Product category"
 msgstr ""
 
-#: core/includes/customizer/helper.php:2627
+#: core/includes/customizer/helper.php:2628
 msgid "Product tag"
 msgstr ""
 
-#: core/includes/customizer/helper.php:2643
+#: core/includes/customizer/helper.php:2644
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:575
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:253
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:123
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:602
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:796
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:808
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:799
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:811
 msgid "Comments"
 msgstr ""
 
-#: core/includes/customizer/helper.php:2644
+#: core/includes/customizer/helper.php:2645
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:571
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:250
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:216
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:598
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:793
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:796
 msgid "Author"
 msgstr ""
 
-#: core/includes/customizer/helper.php:2645
+#: core/includes/customizer/helper.php:2646
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:572
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:251
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:599
 msgid "Date Published"
 msgstr ""
 
-#: core/includes/customizer/helper.php:2646
+#: core/includes/customizer/helper.php:2647
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:573
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:252
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:600
 msgid "Last Updated"
 msgstr ""
 
-#: core/includes/customizer/helper.php:4987
+#: core/includes/customizer/helper.php:4990
 msgid "Filled Square"
 msgstr ""
 
-#: core/includes/customizer/helper.php:4988
+#: core/includes/customizer/helper.php:4991
 msgid "Filled Rounded"
 msgstr ""
 
-#: core/includes/customizer/helper.php:4989
+#: core/includes/customizer/helper.php:4992
 msgid "Filled Pill"
 msgstr ""
 
-#: core/includes/customizer/helper.php:4990
+#: core/includes/customizer/helper.php:4993
 msgid "Outline Square"
 msgstr ""
 
-#: core/includes/customizer/helper.php:4991
+#: core/includes/customizer/helper.php:4994
 msgid "Outline Rounded"
 msgstr ""
 
-#: core/includes/customizer/helper.php:4992
+#: core/includes/customizer/helper.php:4995
 msgid "Outline Pill"
 msgstr ""
 
-#: core/includes/customizer/helper.php:5414
+#: core/includes/customizer/helper.php:5417
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:309
 #: core/includes/functions-sidebar.php:28
 msgid "Main Sidebar"
 msgstr ""
 
-#: core/includes/customizer/helper.php:5415
+#: core/includes/customizer/helper.php:5418
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:310
 #: core/includes/functions-sidebar.php:216
 msgid "Sidebar 1"
 msgstr ""
 
-#: core/includes/customizer/helper.php:5416
+#: core/includes/customizer/helper.php:5419
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:311
 #: core/includes/functions-sidebar.php:228
 msgid "Sidebar 2"
@@ -3990,7 +3990,7 @@ msgid "Blog/Archive Content Background"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-blog-customizer.php:177
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:934
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:941
 msgid "Box Shadow Color"
 msgstr ""
 
@@ -4154,8 +4154,8 @@ msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:576
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:603
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:727
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:797
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:730
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:800
 msgid "Tag"
 msgstr ""
 
@@ -4239,7 +4239,10 @@ msgid "Page Title Area"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:55
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:210
+#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:86
+#: core/includes/customizer/settings/class-responsive-header-menu-layouts-customizer.php:385
+#: core/includes/customizer/settings/class-responsive-header-off-canvas-menu-layouts-customizer.php:172
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:211
 msgid "Take your container layout to the next level with powerful design features."
 msgstr ""
 
@@ -4271,12 +4274,34 @@ msgstr ""
 msgid "Custom Featured Image Size"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:82
+#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:64
+#: core/includes/customizer/settings/class-responsive-header-menu-layouts-customizer.php:387
+#: core/includes/customizer/settings/class-responsive-header-off-canvas-menu-layouts-customizer.php:174
+msgid "Enhanced Typography"
+msgstr ""
+
+#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:88
+msgid "Auto Load Previous Posts"
+msgstr ""
+
+#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:89
+msgid "Author Box with Social Share"
+msgstr ""
+
+#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:90
+msgid "Single Post Navigation Controls"
+msgstr ""
+
+#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:91
+msgid "Social Sharing Controls"
+msgstr ""
+
+#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:101
 msgid "Outside Container (px)"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:86
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:169
+#: core/includes/customizer/settings/class-responsive-container-spacing-customizer.php:105
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:170
 msgid "Inside Container (px)"
 msgstr ""
 
@@ -4409,7 +4434,7 @@ msgid "View PRO Features"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-footer-copyright-customizer.php:37
-#: core/includes/functions.php:2147 core/includes/functions.php:2203
+#: core/includes/functions.php:2149 core/includes/functions.php:2205
 #: template-parts/footer/footer_copyright.php:26
 msgid "Copyright"
 msgstr ""
@@ -4432,7 +4457,7 @@ msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-footer-copyright-customizer.php:151
 #: core/includes/customizer/settings/class-responsive-footer-layout-customizer.php:402
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:368
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:363
 #: core/includes/customizer/settings/class-responsive-header-widget2-customizer.php:70
 #: core/includes/customizer/settings/class-responsive-header-widgets-customizer.php:70
 #: core/includes/customizer/settings/class-responsive-mobile-header-widget2-customizer.php:72
@@ -4625,7 +4650,7 @@ msgid "Fixed"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-footer-layout-customizer.php:406
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:372
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:367
 msgid "Links Hover Color"
 msgstr ""
 
@@ -4769,7 +4794,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-header-woo-cart-customizer.php:175
 #: core/includes/customizer/settings/class-responsive-mobile-header-social-customizer.php:147
 #: core/includes/customizer/settings/class-responsive-mobile-header-woo-cart-customizer.php:197
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:840
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:843
 msgid "Border Width (px)"
 msgstr ""
 
@@ -4829,7 +4854,7 @@ msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-footer-widgets-settings-customizer.php:97
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:266
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:825
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:821
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-above-row.php:230
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-below-row.php:229
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-primary-row.php:230
@@ -4857,7 +4882,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-form-fields-customizer.php:94
 #: core/includes/customizer/settings/class-responsive-header-button-customizer.php:176
 #: core/includes/customizer/settings/class-responsive-header-off-canvas-menu-layouts-customizer.php:130
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:414
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:409
 #: core/includes/customizer/settings/class-responsive-mobile-header-button-customizer.php:173
 msgid "Color"
 msgstr ""
@@ -4878,7 +4903,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-header-builder-section-customizer.php:128
 #: core/includes/customizer/settings/hfb-builder/class-responsive-header-footer-builder.php:62
 #: core/includes/customizer/settings/hfb-builder/class-responsive-header-footer-builder.php:67
-#: core/includes/functions.php:3124 core/includes/functions.php:3162
+#: core/includes/functions.php:3126 core/includes/functions.php:3164
 msgid "Cart"
 msgstr ""
 
@@ -5078,8 +5103,8 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-header-off-canvas-menu-layouts-customizer.php:65
 #: core/includes/customizer/settings/class-responsive-header-search-customizer.php:138
 #: core/includes/customizer/settings/class-responsive-header-secondary-menu-layouts-customizer.php:255
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:183
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:192
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:184
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:193
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-above-row.php:110
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-below-row.php:110
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-primary-row.php:110
@@ -5093,8 +5118,8 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-header-off-canvas-menu-layouts-customizer.php:66
 #: core/includes/customizer/settings/class-responsive-header-search-customizer.php:139
 #: core/includes/customizer/settings/class-responsive-header-secondary-menu-layouts-customizer.php:256
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:184
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:193
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:185
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:194
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-above-row.php:111
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-below-row.php:111
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-primary-row.php:111
@@ -5108,8 +5133,8 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-header-off-canvas-menu-layouts-customizer.php:67
 #: core/includes/customizer/settings/class-responsive-header-search-customizer.php:140
 #: core/includes/customizer/settings/class-responsive-header-secondary-menu-layouts-customizer.php:257
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:185
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:194
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:186
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:195
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-above-row.php:112
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-below-row.php:112
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-primary-row.php:112
@@ -5232,7 +5257,7 @@ msgid "Mobile Menu Border Color"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-menu-layouts-customizer.php:272
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:337
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:332
 msgid "Menu Toggle Background Color"
 msgstr ""
 
@@ -5310,7 +5335,7 @@ msgid "Sub Menu Background"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-off-canvas-menu-layouts-customizer.php:42
-#: core/includes/functions.php:249 core/includes/functions.php:2310
+#: core/includes/functions.php:249 core/includes/functions.php:2312
 #: template-parts/mobile-header/off_canvas_navigation.php:10
 #: template-parts/mobile-header/off_canvas_navigation.php:11
 msgid "Off Canvas Menu"
@@ -5434,7 +5459,7 @@ msgid "Search Input Width (px)"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-search-customizer.php:232
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:410
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:405
 msgid "Search Color"
 msgstr ""
 
@@ -5455,8 +5480,8 @@ msgid "Modal Background"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-secondary-menu-layouts-customizer.php:83
-#: core/includes/functions.php:248 core/includes/functions.php:2259
-#: core/includes/functions.php:2320
+#: core/includes/functions.php:248 core/includes/functions.php:2261
+#: core/includes/functions.php:2322
 #: template-parts/header/secondary_navigation.php:13
 msgid "Secondary Menu"
 msgstr ""
@@ -5499,13 +5524,13 @@ msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-title-tagline-customizer.php:57
 #: core/includes/customizer/settings/class-responsive-header-title-tagline-customizer.php:61
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:260
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:259
 #: core/includes/customizer/settings/class-responsive-sticky-header-customizer.php:164
 msgid "Site Title Color"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-title-tagline-customizer.php:74
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:263
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:262
 #: core/includes/customizer/settings/class-responsive-sticky-header-customizer.php:167
 msgid "Site Tagline Color"
 msgstr ""
@@ -5523,7 +5548,7 @@ msgid "Logo Padding (px)"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-toggle-button-customizer.php:42
-#: core/includes/functions.php:2315
+#: core/includes/functions.php:2317
 msgid "Toggle Button"
 msgstr ""
 
@@ -5548,7 +5573,7 @@ msgid "Toggle Button Style"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-toggle-button-customizer.php:101
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:400
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:395
 msgid "Icon Color"
 msgstr ""
 
@@ -5560,163 +5585,163 @@ msgstr ""
 msgid "Font Size (px)"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:117
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:116
 msgid "Enable on Complete Website"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:121
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:120
 msgid "Enable On"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:123
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:122
 #: core/includes/customizer/settings/class-responsive-scroll-to-top-customizer.php:94
 msgid "Desktop + Mobile"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:124
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:123
 #: core/includes/customizer/settings/class-responsive-scroll-to-top-customizer.php:92
 msgid "Desktop"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:125
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:124
 #: core/includes/customizer/settings/class-responsive-scroll-to-top-customizer.php:93
 msgid "Mobile"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:130
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:129
 msgid "Different Logo For Transparent Header "
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:145
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:144
 msgid "Logo For Transparent Header"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:158
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:157
 #: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:77
 msgid "Logo Width (px)"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:174
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:173
 msgid "Different Logo for retina devices?"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:199
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:198
 msgid "Retina Logo For Transparent Header"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:210
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:209
 msgid "Enable Transparent Header Bottom Border"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:218
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:217
 msgid "Site Content Padding (px)"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:221
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:220
 msgid "Bottom Border Size"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:224
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:223
 msgid "Disable on 404, Search & Archives?"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:227
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:226
 msgid "Disable on Blog page?"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:230
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:229
 msgid "Disable on Homepage?"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:233
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:232
 msgid "Disable on Pages?"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:236
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:235
 msgid "Disable on Single Posts?"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:239
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:238
 msgid "Disable on WooCommerce Pages?"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:245
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:244
 msgid "Transparent Header Colors"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:248
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:247
 msgid "Above Header Background"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:251
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:250
 msgid "Primary Header Background"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:254
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:253
 msgid "Below Header Background"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:269
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:268
 msgid "Transparent Header Menu"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:276
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:275
 #: core/includes/customizer/settings/hfb-builder/header/class-responsive-hfb-mobile-header-off-canvas.php:86
 msgid "Mobile Menu Background Color"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:284
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:279
 msgid "Active Menu Background Color"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:288
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:283
 msgid "Hover Menu Background Color"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:292
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:287
 #: core/includes/customizer/settings/class-responsive-sticky-header-customizer.php:194
 msgid "Menu Item Link Color"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:307
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:302
 msgid "Sub Menu Background Color"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:322
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:317
 #: core/includes/customizer/settings/class-responsive-sticky-header-customizer.php:238
 msgid "Sub Menu Item Link Color"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:341
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:336
 msgid "Menu Toggle Color"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:345
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:340
 msgid "Menu Toggle Border Color"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:351
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:346
 msgid "Header Widget"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:382
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:377
 #: core/includes/modules/color-palette/class-responsive-global-color-palette.php:124
 msgid "Text"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:396
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:391
 msgid "Social Color"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:424
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:419
 msgid "HTML Color"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:434
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:429
 msgid "WooCommerce Cart Color"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:438
+#: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:433
 #: core/includes/customizer/settings/class-responsive-header-woo-cart-customizer.php:256
 #: core/includes/customizer/settings/class-responsive-mobile-header-woo-cart-customizer.php:291
 msgid "Count Color"
@@ -6127,7 +6152,7 @@ msgid "Address"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-home-page-customizer.php:832
-#: core/includes/functions-extensions.php:422 core/includes/functions.php:2749
+#: core/includes/functions-extensions.php:422 core/includes/functions.php:2751
 msgid "Email"
 msgstr ""
 
@@ -6349,7 +6374,7 @@ msgid "Single Post Overview »"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:113
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:671
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:674
 msgid "Related Posts"
 msgstr ""
 
@@ -6358,7 +6383,7 @@ msgid "Order posts by"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:215
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:794
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:797
 msgid "Date"
 msgstr ""
 
@@ -6432,7 +6457,7 @@ msgid "Border Controls"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:550
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:701
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:704
 msgid "Title Alignment"
 msgstr ""
 
@@ -6440,58 +6465,58 @@ msgstr ""
 msgid "Post Content Alignment"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:674
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:669
+msgid "Show Post Navigation"
+msgstr ""
+
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:677
 msgid "Enable Related Posts"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:712
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:715
 msgid "Related Posts Count"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:718
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:721
 msgid "No.of Posts Per Row"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:724
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:727
 msgid "Related Posts Taxonomy"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:750
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:753
 msgid "Related Post Elements"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:786
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:789
 msgid "Related Post Meta Elements"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:812
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:815
 msgid "Enable Comments"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:829
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:832
 msgid "Below"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:835
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:838
 msgid ""
 "You need at least one published comment on a post to see the effect in the "
 "live preview."
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:857
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:860
 msgid "Author Box Style"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:885
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:892
 msgid "Single Post Background Color"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:889
+#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:896
 msgid "Single Post Content Background Color"
-msgstr ""
-
-#: core/includes/customizer/settings/class-responsive-single-blog-layout-customizer.php:952
-msgid "Show Post Navigation"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-site-color-palettes-scheme-customizer.php:46
@@ -6625,73 +6650,73 @@ msgstr ""
 msgid "Upload Retina Logo"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:81
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:82
 msgid "Different Logo For Mobile Devices?"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:96
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:97
 msgid "Logo For Mobile Device"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:107
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:108
 msgid "Inline Logo & Site Title"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:124
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:125
 msgid "Site Title/Logo URL"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:145
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:146
 msgid "Wide Container Width (px)"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:148
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:149
 msgid "Note: This setting applies to Desktop devices only."
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:152
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:153
 msgid "Narrow Container Width (px)"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:155
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:156
 msgid ""
 "Note: This setting applies to Desktop devices when Narrow Layout is "
 "selected."
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:173
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:174
 msgid "Box Radius (px)"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:179
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:180
 msgid "Site Title and Logo Settings"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:188
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:189
 msgid "Site Title Visibility"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:197
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:198
 msgid "Site Tagline Visibility"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:200
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:201
 msgid "Site Icon"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:212
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:213
 msgid "Max Width Layout"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:213
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:214
 msgid "Padded Layout"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:214
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:215
 msgid "Fluid Layout"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:215
+#: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:216
 msgid "Container Spacings"
 msgstr ""
 
@@ -6855,15 +6880,15 @@ msgstr ""
 msgid "Mobile Header Widgets"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:724
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:720
 msgid "Add To Cart Button Font"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:963
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:959
 msgid "General Typography"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1276
+#: core/includes/customizer/settings/class-responsive-typography-customizer.php:1272
 msgid "Font Size"
 msgstr ""
 
@@ -7303,43 +7328,43 @@ msgstr ""
 msgid "I already did"
 msgstr ""
 
-#: core/includes/functions-extensions.php:411 core/includes/functions.php:2738
+#: core/includes/functions-extensions.php:411 core/includes/functions.php:2740
 msgid "Twitter"
 msgstr ""
 
-#: core/includes/functions-extensions.php:412 core/includes/functions.php:2739
+#: core/includes/functions-extensions.php:412 core/includes/functions.php:2741
 msgid "Facebook"
 msgstr ""
 
-#: core/includes/functions-extensions.php:413 core/includes/functions.php:2740
+#: core/includes/functions-extensions.php:413 core/includes/functions.php:2742
 msgid "LinkedIn"
 msgstr ""
 
-#: core/includes/functions-extensions.php:414 core/includes/functions.php:2741
+#: core/includes/functions-extensions.php:414 core/includes/functions.php:2743
 msgid "YouTube"
 msgstr ""
 
-#: core/includes/functions-extensions.php:415 core/includes/functions.php:2742
+#: core/includes/functions-extensions.php:415 core/includes/functions.php:2744
 msgid "StumbleUpon"
 msgstr ""
 
-#: core/includes/functions-extensions.php:416 core/includes/functions.php:2743
+#: core/includes/functions-extensions.php:416 core/includes/functions.php:2745
 msgid "RSS Feed"
 msgstr ""
 
-#: core/includes/functions-extensions.php:417 core/includes/functions.php:2744
+#: core/includes/functions-extensions.php:417 core/includes/functions.php:2746
 msgid "Instagram"
 msgstr ""
 
-#: core/includes/functions-extensions.php:418 core/includes/functions.php:2745
+#: core/includes/functions-extensions.php:418 core/includes/functions.php:2747
 msgid "Pinterest"
 msgstr ""
 
-#: core/includes/functions-extensions.php:419 core/includes/functions.php:2746
+#: core/includes/functions-extensions.php:419 core/includes/functions.php:2748
 msgid "Yelp!"
 msgstr ""
 
-#: core/includes/functions-extensions.php:420 core/includes/functions.php:2747
+#: core/includes/functions-extensions.php:420 core/includes/functions.php:2749
 msgid "Vimeo"
 msgstr ""
 
@@ -7467,8 +7492,8 @@ msgid ""
 "clicked in a Gallery"
 msgstr ""
 
-#: core/includes/functions-sidebar.php:88 core/includes/functions.php:2183
-#: core/includes/functions.php:2239
+#: core/includes/functions-sidebar.php:88 core/includes/functions.php:2185
+#: core/includes/functions.php:2241
 msgid "Colophon Widget"
 msgstr ""
 
@@ -7562,14 +7587,14 @@ msgstr ""
 msgid "Header Menu"
 msgstr ""
 
-#: core/includes/functions.php:250 core/includes/functions.php:2151
-#: core/includes/functions.php:2207
+#: core/includes/functions.php:250 core/includes/functions.php:2153
+#: core/includes/functions.php:2209
 #: template-parts/footer/footer_navigation.php:11
 #: template-parts/footer/footer_navigation.php:12
 msgid "Footer Menu"
 msgstr ""
 
-#: core/includes/functions.php:1246
+#: core/includes/functions.php:1248
 #: core/includes/modules/related-posts/class-responsive-related-posts.php:405
 #: core/includes/template-hooks.php:447 partials/entry/meta.php:53
 #: partials/page/meta.php:50 partials/single/meta.php:48
@@ -7581,13 +7606,13 @@ msgstr ""
 msgid "View all posts by %s"
 msgstr ""
 
-#: core/includes/functions.php:1257 image.php:82
+#: core/includes/functions.php:1259 image.php:82
 #. translators: %s: category list
 #. translators: %s posted in categories
 msgid "Posted in %s"
 msgstr ""
 
-#: core/includes/functions.php:1257
+#: core/includes/functions.php:1259
 #: core/includes/modules/related-posts/class-responsive-related-posts.php:453
 #: partials/entry/categories.php:26 partials/entry/meta.php:126
 #: partials/page/categories.php:13 partials/page/meta.php:125
@@ -7597,71 +7622,71 @@ msgstr ""
 msgid ", "
 msgstr ""
 
-#: core/includes/functions.php:1274
+#: core/includes/functions.php:1276
 msgid "Upgrade To Pro"
 msgstr ""
 
-#: core/includes/functions.php:2155 core/includes/functions.php:2211
-#: core/includes/functions.php:2264 core/includes/functions.php:2325
+#: core/includes/functions.php:2157 core/includes/functions.php:2213
+#: core/includes/functions.php:2266 core/includes/functions.php:2327
 msgid "Social"
 msgstr ""
 
-#: core/includes/functions.php:2159 core/includes/functions.php:2215
-#: core/includes/functions.php:2284 core/includes/functions.php:2345
+#: core/includes/functions.php:2161 core/includes/functions.php:2217
+#: core/includes/functions.php:2286 core/includes/functions.php:2347
 msgid "Widget 1"
 msgstr ""
 
-#: core/includes/functions.php:2163 core/includes/functions.php:2219
-#: core/includes/functions.php:2288 core/includes/functions.php:2349
+#: core/includes/functions.php:2165 core/includes/functions.php:2221
+#: core/includes/functions.php:2290 core/includes/functions.php:2351
 msgid "Widget 2"
 msgstr ""
 
-#: core/includes/functions.php:2167 core/includes/functions.php:2223
+#: core/includes/functions.php:2169 core/includes/functions.php:2225
 msgid "Widget 3"
 msgstr ""
 
-#: core/includes/functions.php:2171 core/includes/functions.php:2227
+#: core/includes/functions.php:2173 core/includes/functions.php:2229
 msgid "Widget 4"
 msgstr ""
 
-#: core/includes/functions.php:2175 core/includes/functions.php:2231
+#: core/includes/functions.php:2177 core/includes/functions.php:2233
 msgid "Widget 5"
 msgstr ""
 
-#: core/includes/functions.php:2179 core/includes/functions.php:2235
+#: core/includes/functions.php:2181 core/includes/functions.php:2237
 msgid "Widget 6"
 msgstr ""
 
-#: core/includes/functions.php:2187 core/includes/functions.php:2243
+#: core/includes/functions.php:2189 core/includes/functions.php:2245
 #: template-parts/footer/scroll_to_top.php:16
 msgid "Scroll to Top"
 msgstr ""
 
-#: core/includes/functions.php:2191 core/includes/functions.php:2269
-#: core/includes/functions.php:2330
+#: core/includes/functions.php:2193 core/includes/functions.php:2271
+#: core/includes/functions.php:2332
 msgid "HTML 1"
 msgstr ""
 
-#: core/includes/functions.php:2196 core/includes/functions.php:2274
-#: core/includes/functions.php:2335
+#: core/includes/functions.php:2198 core/includes/functions.php:2276
+#: core/includes/functions.php:2337
 msgid "HTML 2"
 msgstr ""
 
-#: core/includes/functions.php:2249 core/includes/functions.php:2305
+#: core/includes/functions.php:2251 core/includes/functions.php:2307
 msgid "Site Title & Logo"
 msgstr ""
 
-#: core/includes/functions.php:2292 core/includes/functions.php:2353
+#: core/includes/functions.php:2294 core/includes/functions.php:2355
 msgid "Contact Info"
 msgstr ""
 
-#: core/includes/functions.php:2297 core/includes/functions.php:2358
+#: core/includes/functions.php:2299 core/includes/functions.php:2360
 #: template-parts/header/search.php:43 template-parts/header/search.php:60
 #: template-parts/header/search.php:87
 msgid "Search"
 msgstr ""
 
-#: core/includes/functions.php:2748
+#: core/includes/functions.php:2750
 msgid "foursquare"
 msgstr ""
 
@@ -7820,19 +7845,19 @@ msgstr ""
 msgid "#"
 msgstr ""
 
-#: functions.php:1442
+#: functions.php:1489
 msgid "You do not have sufficient permissions to perform this action."
 msgstr ""
 
-#: functions.php:1469 functions.php:1486
+#: functions.php:1516 functions.php:1533
 msgid "Insufficient permissions."
 msgstr ""
 
-#: functions.php:1477
+#: functions.php:1524
 msgid "Flush handler unavailable."
 msgstr ""
 
-#: functions.php:3252
+#: functions.php:3299
 msgid "Edit"
 msgstr ""
 
@@ -8035,11 +8060,11 @@ msgstr ""
 msgid " &copy; "
 msgstr ""
 
-#: template-parts/footer/footer_copyright.php:48
+#: template-parts/footer/footer_copyright.php:49
 msgid " | Powered by"
 msgstr ""
 
-#: template-parts/footer/footer_copyright.php:65
+#: template-parts/footer/footer_copyright.php:70
 msgid " Responsive Theme"
 msgstr ""
 
@@ -8108,107 +8133,107 @@ msgid_plural "%1$s Comments on &ldquo;%2$s&rdquo;"
 msgstr[0] ""
 msgstr[1] ""
 
-#: core/includes/customizer/helper.php:3007
+#: core/includes/customizer/helper.php:3008
 msgctxt "design style name"
 msgid "Playful"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3070
+#: core/includes/customizer/helper.php:3071
 msgctxt "design style name"
 msgid "Traditional"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3121
+#: core/includes/customizer/helper.php:3122
 msgctxt "design style name"
 msgid "Modern"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3161
+#: core/includes/customizer/helper.php:3162
 msgctxt "design style name"
 msgid "Trendy"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3179
+#: core/includes/customizer/helper.php:3180
 msgctxt "design style name"
 msgid "Welcoming"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3010
+#: core/includes/customizer/helper.php:3011
 msgctxt "color palette name"
 msgid "Default"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3022
+#: core/includes/customizer/helper.php:3023
 msgctxt "color palette name"
 msgid "Frolic"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3033
+#: core/includes/customizer/helper.php:3034
 msgctxt "color palette name"
 msgid "Coral"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3044
+#: core/includes/customizer/helper.php:3045
 msgctxt "color palette name"
 msgid "Organic"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3055
+#: core/includes/customizer/helper.php:3056
 msgctxt "color palette name"
 msgid "Berry"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3073
+#: core/includes/customizer/helper.php:3074
 msgctxt "color palette name"
 msgid "Apricot"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3084
+#: core/includes/customizer/helper.php:3085
 msgctxt "color palette name"
 msgid "Emerald"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3095
+#: core/includes/customizer/helper.php:3096
 msgctxt "color palette name"
 msgid "Brick"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3106
+#: core/includes/customizer/helper.php:3107
 msgctxt "color palette name"
 msgid "Bronze"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3124
+#: core/includes/customizer/helper.php:3125
 msgctxt "color palette name"
 msgid "Shade"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3135
+#: core/includes/customizer/helper.php:3136
 msgctxt "color palette name"
 msgid "Blush"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3146
+#: core/includes/customizer/helper.php:3147
 msgctxt "color palette name"
 msgid "Pacific"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3164
+#: core/includes/customizer/helper.php:3165
 msgctxt "color palette name"
 msgid "Plum"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3182
+#: core/includes/customizer/helper.php:3183
 msgctxt "color palette name"
 msgid "Forest"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3193
+#: core/includes/customizer/helper.php:3194
 msgctxt "color palette name"
 msgid "Mocha"
 msgstr ""
 
-#: core/includes/customizer/helper.php:3204
+#: core/includes/customizer/helper.php:3205
 msgctxt "color palette name"
 msgid "Lavender"
 msgstr ""
