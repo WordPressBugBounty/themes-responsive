@@ -8,6 +8,12 @@ Changelog Legend:
 [x] = Deleted
 [!] = Bugs
 
+(23/11/2026) Version 6.5.3
+[+] = New = Added a 9th global color (Secondary Neutral) to the Global Color Palette.
+[+] = New = Allowed users to add up to 9 custom colors to the Global Color Palette.
+[+] = New = Added the Scroll to ID feature to the Performance section.
+[*] = Improvement = Allowed any color picker in the theme to be linked to any color in the Global Color Palette.
+
 (12/11/2026) Version 6.5.2
 [+] = New = Added a feedback popup to the Responsive theme to help users share their feedback.
 [*] = Improvement = Updated the Customizer preview screen for an improved user experience.

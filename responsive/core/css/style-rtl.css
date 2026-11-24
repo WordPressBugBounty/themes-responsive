@@ -841,7 +841,6 @@ hr {
 }
 
 h1 {
-  color: #333333;
   font-size: 33px;
   font-weight: bold;
   line-height: 1.25;
@@ -854,7 +853,6 @@ h1 {
 }
 
 h2 {
-  color: #333333;
   font-size: 26px;
   font-weight: bold;
   line-height: 1.25;
@@ -867,7 +865,6 @@ h2 {
 }
 
 h3, .site-title {
-  color: #333333;
   font-size: 20px;
   font-weight: bold;
   line-height: 1.25;
@@ -880,7 +877,6 @@ h3, .site-title {
 }
 
 h4 {
-  color: #333333;
   font-size: 18px;
   font-weight: bold;
   line-height: 1.25;
@@ -889,7 +885,6 @@ h4 {
 
 h5,
 h6 {
-  color: #333333;
   font-size: 13px;
   font-weight: bold;
   line-height: 1.25;
@@ -3132,7 +3127,6 @@ body.res-transparent-header.res-has-transparent-logo .site-header .custom-logo-l
 }
 
 .site-content-header .page-header .page-title {
-  color: #333333;
   font-size: 33px;
   font-weight: bold;
   line-height: 1.25;
@@ -5014,10 +5008,6 @@ div.comments-area ol.commentlist .comment-author {
 
 div.comments-area ol.commentlist .comment-metadata {
   font-size: 14px;
-}
-
-div.comments-area ol.commentlist .comment-author a {
-  color: #404040;
 }
 
 div.comments-area ol.commentlist .reply {
