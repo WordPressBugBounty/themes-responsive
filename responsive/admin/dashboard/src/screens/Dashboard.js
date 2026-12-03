@@ -361,7 +361,11 @@ const DynamicPlusFeatureCard = ({ feature }) => {
                         <span>
                             <a target="_blank" href={feature.docsLink} className="w-fit text-blue-500 underline text-sm leading-5 font-normal cursor-pointer">Docs</a>
                             {feature.settingsText && (
-                                <> | <a href={feature.settingsLink} className={`w-fit underline text-sm leading-5 font-normal ${isEnabled ? ' text-blue-500 cursor-pointer' : 'text-gray-400 pointer-events-none'}`}>{feature.settingsText}</a></>
+                                <> | {feature.settingsTab ? (
+                                    <Link to="/settings" state={{ tab: feature.settingsTab }} className={`w-fit underline text-sm leading-5 font-normal ${isEnabled ? ' text-blue-500 cursor-pointer' : 'text-gray-400 pointer-events-none'}`}>{feature.settingsText}</Link>
+                                ) : (
+                                    <a href={feature.settingsLink} className={`w-fit underline text-sm leading-5 font-normal ${isEnabled ? ' text-blue-500 cursor-pointer' : 'text-gray-400 pointer-events-none'}`}>{feature.settingsText}</a>
+                                )}</>
                             )}
                         </span>
                         <ToggleControl checked={isEnabled} onChange={handleToggle} />
@@ -459,14 +463,12 @@ const ExtendAndQuickAccess = () => {
     const navigate = useNavigate();
 
     const [rplusText, setRplusText] = useState(localize?.rst_status);
-    const [rbeaText, setRbeaText] = useState(localize?.rbea_status);
-    const [raeText, setRaeText] = useState(localize?.rae_status);
 
     return (
         <div>
             <p className="font-medium text-2xl m-0">{__('Extend Your Website', 'responsive')}</p>
             <p className="font-normal text-base text-desc mt-2 mb-6">{__("Powerful tools to enhance your site's functionality", 'responsive')}</p>
-            <div className="grid md:grid-cols-3 gap-6 p-3 bg-slate-100 border border-slate-200 rounded-md">
+            <div className="grid md:grid-cols-1 md:w-1/3 gap-6 p-3 bg-slate-100 border border-slate-200 rounded-md">
                 <PluginCard title={__('Responsive Starter Templates', 'responsive')} description={__('Ready to Import Professionally Designed Website Starter Templates.', 'responsive')} image="rst_sm_logo">
                     {/* <button onClick={() => convertTruthyFalsyValue(localize?.isRSTActivated) ? window.location.href = localize.rst_redirect : navigate('/templates')} className="mt-1.125 py-2.5 px-3.5 border-0 bg-white text-[#1D4ED8] rounded-md text-sm leading-5 font-medium cursor-pointer">{__('Explore Templates', 'responsive')}</button> */}
                     <a                                                         
@@ -481,30 +483,6 @@ const ExtendAndQuickAccess = () => {
                 >                                                           
                     {__('Explore Templates', 'responsive')}
                 </a>                                                          
-                </PluginCard>
-
-                <PluginCard title={__('Responsive Addons for Elementor', 'responsive')} description={__('A free Elementor Addons plugin with more than 80+ premium quality Elementor widgets.', 'responsive')} image="rae">
-                    <InstallButton
-                        type="plugin"
-                        status={localize?.rae_status}
-                        nonce={localize.rae_nonce}
-                        redirect={localize.rae_redirect}
-                        buttonText={raeText}
-                        setButtonText={setRaeText}
-                        slug="responsive-addons-for-elementor"
-                    />
-                </PluginCard>
-
-                <PluginCard title={__('Responsive Blocks', 'responsive')} description={__('50+ Blocks to Enhance Your WordPress Block Editor Experience.', 'responsive')} image="rbea_logo">
-                    <InstallButton
-                        type="plugin"
-                        status={localize?.rbea_status}
-                        nonce={localize.rbea_nonce}
-                        redirect={localize.rbea_redirect}
-                        buttonText={rbeaText}
-                        setButtonText={setRbeaText}
-                        slug="responsive-block-editor-addons"
-                    />
                 </PluginCard>
             </div>
         </div>

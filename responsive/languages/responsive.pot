@@ -2,9 +2,9 @@
 # This file is distributed under the GNU General Public License v3 or later.=!>
 msgid ""
 msgstr ""
-"Project-Id-Version: Responsive 6.5.3\n"
+"Project-Id-Version: Responsive 6.5.4\n"
 "Report-Msgid-Bugs-To: https://cyberchimps.com/forum/free/responsive/\n"
-"POT-Creation-Date: 2026-11-23 11:28:57+00:00\n"
+"POT-Creation-Date: 2026-12-02 10:56:32+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -1195,7 +1195,7 @@ msgstr ""
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-above-row.php:72
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-below-row.php:72
 #: core/includes/customizer/settings/hfb-builder/footer/class-responsive-hfb-footer-primary-row.php:72
-#: core/includes/post-custom-meta.php:192
+#: core/includes/post-custom-meta.php:230
 msgid "Layout"
 msgstr ""
 
@@ -1242,7 +1242,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:345
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:377
 #: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:161
-#: core/includes/page-custom-meta.php:74
+#: core/includes/page-custom-meta.php:79
 msgid "Boxed"
 msgstr ""
 
@@ -1253,7 +1253,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:172
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:237
 #: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:162
-#: core/includes/page-custom-meta.php:75
+#: core/includes/page-custom-meta.php:80
 msgid "Content Boxed"
 msgstr ""
 
@@ -1267,7 +1267,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-container-layout-customizer.php:238
 #: core/includes/customizer/settings/class-responsive-home-page-customizer.php:275
 #: core/includes/customizer/settings/class-responsive-site-layouts-customizer.php:163
-#: core/includes/page-custom-meta.php:76
+#: core/includes/page-custom-meta.php:81
 msgid "Flat"
 msgstr ""
 
@@ -1517,7 +1517,7 @@ msgstr ""
 
 #: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:515
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:876
-#: core/includes/functions.php:1577
+#: core/includes/functions.php:1600
 msgid "& Free Shipping"
 msgstr ""
 
@@ -1584,7 +1584,7 @@ msgstr ""
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-cart-colors-customizer.php:55
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:782
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:745
-#: core/includes/functions.php:2321 core/includes/functions.php:2382
+#: core/includes/functions.php:2344 core/includes/functions.php:2405
 msgid "Button"
 msgstr ""
 
@@ -1757,8 +1757,8 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-typography-customizer.php:1097
 #: core/includes/customizer/settings/class-responsive-typography-customizer.php:1173
 #: core/includes/page-custom-meta.php:35 core/includes/page-custom-meta.php:42
-#: core/includes/page-custom-meta.php:73 core/includes/page-custom-meta.php:102
-#: core/includes/post-custom-meta.php:165
+#: core/includes/page-custom-meta.php:78 core/includes/page-custom-meta.php:107
+#: core/includes/post-custom-meta.php:203
 msgid "Default"
 msgstr ""
 
@@ -3216,7 +3216,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:266
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:324
 #: core/includes/customizer/settings/class-responsive-sidebar-layout-customizer.php:356
-#: core/includes/page-custom-meta.php:51
+#: core/includes/page-custom-meta.php:55
 msgid "Sidebar Position"
 msgstr ""
 
@@ -4319,7 +4319,7 @@ msgid "View PRO Features"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-footer-copyright-customizer.php:37
-#: core/includes/functions.php:2189 core/includes/functions.php:2245
+#: core/includes/functions.php:2212 core/includes/functions.php:2268
 #: template-parts/footer/footer_copyright.php:26
 msgid "Copyright"
 msgstr ""
@@ -4788,7 +4788,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-header-builder-section-customizer.php:128
 #: core/includes/customizer/settings/hfb-builder/class-responsive-header-footer-builder.php:62
 #: core/includes/customizer/settings/hfb-builder/class-responsive-header-footer-builder.php:67
-#: core/includes/functions.php:3166 core/includes/functions.php:3204
+#: core/includes/functions.php:3189 core/includes/functions.php:3227
 msgid "Cart"
 msgstr ""
 
@@ -4799,7 +4799,7 @@ msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-builder-section-customizer.php:166
 #: core/includes/customizer/settings/class-responsive-header-transparent-customizer.php:39
-#: core/includes/page-custom-meta.php:109
+#: core/includes/page-custom-meta.php:116
 msgid "Transparent Header"
 msgstr ""
 
@@ -5223,7 +5223,7 @@ msgid "Sub Menu Background"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-off-canvas-menu-layouts-customizer.php:42
-#: core/includes/functions.php:250 core/includes/functions.php:2352
+#: core/includes/functions.php:250 core/includes/functions.php:2375
 #: template-parts/mobile-header/off_canvas_navigation.php:10
 #: template-parts/mobile-header/off_canvas_navigation.php:11
 msgid "Off Canvas Menu"
@@ -5367,8 +5367,8 @@ msgid "Modal Background"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-secondary-menu-layouts-customizer.php:83
-#: core/includes/functions.php:249 core/includes/functions.php:2301
-#: core/includes/functions.php:2362
+#: core/includes/functions.php:249 core/includes/functions.php:2324
+#: core/includes/functions.php:2385
 #: template-parts/header/secondary_navigation.php:13
 msgid "Secondary Menu"
 msgstr ""
@@ -5435,7 +5435,7 @@ msgid "Logo Padding (px)"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-toggle-button-customizer.php:42
-#: core/includes/functions.php:2357
+#: core/includes/functions.php:2380
 msgid "Toggle Button"
 msgstr ""
 
@@ -6038,7 +6038,7 @@ msgid "Address"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-home-page-customizer.php:832
-#: core/includes/functions-extensions.php:422 core/includes/functions.php:2791
+#: core/includes/functions-extensions.php:422 core/includes/functions.php:2814
 msgid "Email"
 msgstr ""
 
@@ -7223,43 +7223,43 @@ msgstr ""
 msgid "I already did"
 msgstr ""
 
-#: core/includes/functions-extensions.php:411 core/includes/functions.php:2780
+#: core/includes/functions-extensions.php:411 core/includes/functions.php:2803
 msgid "Twitter"
 msgstr ""
 
-#: core/includes/functions-extensions.php:412 core/includes/functions.php:2781
+#: core/includes/functions-extensions.php:412 core/includes/functions.php:2804
 msgid "Facebook"
 msgstr ""
 
-#: core/includes/functions-extensions.php:413 core/includes/functions.php:2782
+#: core/includes/functions-extensions.php:413 core/includes/functions.php:2805
 msgid "LinkedIn"
 msgstr ""
 
-#: core/includes/functions-extensions.php:414 core/includes/functions.php:2783
+#: core/includes/functions-extensions.php:414 core/includes/functions.php:2806
 msgid "YouTube"
 msgstr ""
 
-#: core/includes/functions-extensions.php:415 core/includes/functions.php:2784
+#: core/includes/functions-extensions.php:415 core/includes/functions.php:2807
 msgid "StumbleUpon"
 msgstr ""
 
-#: core/includes/functions-extensions.php:416 core/includes/functions.php:2785
+#: core/includes/functions-extensions.php:416 core/includes/functions.php:2808
 msgid "RSS Feed"
 msgstr ""
 
-#: core/includes/functions-extensions.php:417 core/includes/functions.php:2786
+#: core/includes/functions-extensions.php:417 core/includes/functions.php:2809
 msgid "Instagram"
 msgstr ""
 
-#: core/includes/functions-extensions.php:418 core/includes/functions.php:2787
+#: core/includes/functions-extensions.php:418 core/includes/functions.php:2810
 msgid "Pinterest"
 msgstr ""
 
-#: core/includes/functions-extensions.php:419 core/includes/functions.php:2788
+#: core/includes/functions-extensions.php:419 core/includes/functions.php:2811
 msgid "Yelp!"
 msgstr ""
 
-#: core/includes/functions-extensions.php:420 core/includes/functions.php:2789
+#: core/includes/functions-extensions.php:420 core/includes/functions.php:2812
 msgid "Vimeo"
 msgstr ""
 
@@ -7387,8 +7387,8 @@ msgid ""
 "clicked in a Gallery"
 msgstr ""
 
-#: core/includes/functions-sidebar.php:88 core/includes/functions.php:2225
-#: core/includes/functions.php:2281
+#: core/includes/functions-sidebar.php:88 core/includes/functions.php:2248
+#: core/includes/functions.php:2304
 msgid "Colophon Widget"
 msgstr ""
 
@@ -7482,14 +7482,14 @@ msgstr ""
 msgid "Header Menu"
 msgstr ""
 
-#: core/includes/functions.php:251 core/includes/functions.php:2193
-#: core/includes/functions.php:2249
+#: core/includes/functions.php:251 core/includes/functions.php:2216
+#: core/includes/functions.php:2272
 #: template-parts/footer/footer_navigation.php:11
 #: template-parts/footer/footer_navigation.php:12
 msgid "Footer Menu"
 msgstr ""
 
-#: core/includes/functions.php:1282
+#: core/includes/functions.php:1295
 #: core/includes/modules/related-posts/class-responsive-related-posts.php:405
 #: core/includes/template-hooks.php:447 partials/entry/meta.php:53
 #: partials/page/meta.php:50 partials/single/meta.php:48
@@ -7501,13 +7501,13 @@ msgstr ""
 msgid "View all posts by %s"
 msgstr ""
 
-#: core/includes/functions.php:1293 image.php:82
+#: core/includes/functions.php:1306 image.php:82
 #. translators: %s: category list
 #. translators: %s posted in categories
 msgid "Posted in %s"
 msgstr ""
 
-#: core/includes/functions.php:1293
+#: core/includes/functions.php:1306
 #: core/includes/modules/related-posts/class-responsive-related-posts.php:453
 #: partials/entry/categories.php:26 partials/entry/meta.php:126
 #: partials/page/categories.php:13 partials/page/meta.php:125
@@ -7517,75 +7517,75 @@ msgstr ""
 msgid ", "
 msgstr ""
 
-#: core/includes/functions.php:1310
+#: core/includes/functions.php:1323
 msgid "Upgrade To Pro"
 msgstr ""
 
-#: core/includes/functions.php:2197 core/includes/functions.php:2253
-#: core/includes/functions.php:2306 core/includes/functions.php:2367
+#: core/includes/functions.php:2220 core/includes/functions.php:2276
+#: core/includes/functions.php:2329 core/includes/functions.php:2390
 msgid "Social"
 msgstr ""
 
-#: core/includes/functions.php:2201 core/includes/functions.php:2257
-#: core/includes/functions.php:2326 core/includes/functions.php:2387
+#: core/includes/functions.php:2224 core/includes/functions.php:2280
+#: core/includes/functions.php:2349 core/includes/functions.php:2410
 msgid "Widget 1"
 msgstr ""
 
-#: core/includes/functions.php:2205 core/includes/functions.php:2261
-#: core/includes/functions.php:2330 core/includes/functions.php:2391
+#: core/includes/functions.php:2228 core/includes/functions.php:2284
+#: core/includes/functions.php:2353 core/includes/functions.php:2414
 msgid "Widget 2"
 msgstr ""
 
-#: core/includes/functions.php:2209 core/includes/functions.php:2265
+#: core/includes/functions.php:2232 core/includes/functions.php:2288
 msgid "Widget 3"
 msgstr ""
 
-#: core/includes/functions.php:2213 core/includes/functions.php:2269
+#: core/includes/functions.php:2236 core/includes/functions.php:2292
 msgid "Widget 4"
 msgstr ""
 
-#: core/includes/functions.php:2217 core/includes/functions.php:2273
+#: core/includes/functions.php:2240 core/includes/functions.php:2296
 msgid "Widget 5"
 msgstr ""
 
-#: core/includes/functions.php:2221 core/includes/functions.php:2277
+#: core/includes/functions.php:2244 core/includes/functions.php:2300
 msgid "Widget 6"
 msgstr ""
 
-#: core/includes/functions.php:2229 core/includes/functions.php:2285
+#: core/includes/functions.php:2252 core/includes/functions.php:2308
 #: template-parts/footer/scroll_to_top.php:16
 msgid "Scroll to Top"
 msgstr ""
 
-#: core/includes/functions.php:2233 core/includes/functions.php:2311
-#: core/includes/functions.php:2372
+#: core/includes/functions.php:2256 core/includes/functions.php:2334
+#: core/includes/functions.php:2395
 msgid "HTML 1"
 msgstr ""
 
-#: core/includes/functions.php:2238 core/includes/functions.php:2316
-#: core/includes/functions.php:2377
+#: core/includes/functions.php:2261 core/includes/functions.php:2339
+#: core/includes/functions.php:2400
 msgid "HTML 2"
 msgstr ""
 
-#: core/includes/functions.php:2291 core/includes/functions.php:2347
+#: core/includes/functions.php:2314 core/includes/functions.php:2370
 msgid "Site Title & Logo"
 msgstr ""
 
-#: core/includes/functions.php:2296
+#: core/includes/functions.php:2319
 msgid "Primary Menu"
 msgstr ""
 
-#: core/includes/functions.php:2334 core/includes/functions.php:2395
+#: core/includes/functions.php:2357 core/includes/functions.php:2418
 msgid "Contact Info"
 msgstr ""
 
-#: core/includes/functions.php:2339 core/includes/functions.php:2400
+#: core/includes/functions.php:2362 core/includes/functions.php:2423
 #: template-parts/header/search.php:43 template-parts/header/search.php:60
 #: template-parts/header/search.php:87
 msgid "Search"
 msgstr ""
 
-#: core/includes/functions.php:2790
+#: core/includes/functions.php:2813
 msgid "foursquare"
 msgstr ""
 
@@ -7662,27 +7662,27 @@ msgstr ""
 msgid "Read More"
 msgstr ""
 
-#: core/includes/page-custom-meta.php:81
+#: core/includes/page-custom-meta.php:86
 msgid "Page Layout Style"
 msgstr ""
 
-#: core/includes/page-custom-meta.php:103
+#: core/includes/page-custom-meta.php:108
 msgid "Enable"
 msgstr ""
 
-#: core/includes/page-custom-meta.php:104
+#: core/includes/page-custom-meta.php:109
 msgid "Disable"
 msgstr ""
 
-#: core/includes/page-custom-meta.php:130
+#: core/includes/page-custom-meta.php:138
 msgid "Content Width in % Max 100 "
 msgstr ""
 
-#: core/includes/post-custom-meta.php:166
+#: core/includes/post-custom-meta.php:204
 msgid "Content/Sidebar"
 msgstr ""
 
-#: core/includes/post-custom-meta.php:167
+#: core/includes/post-custom-meta.php:205
 msgid "Sidebar/Content"
 msgstr ""
 
@@ -7690,29 +7690,29 @@ msgstr ""
 msgid "Full Width Page (no sidebar)"
 msgstr ""
 
-#: core/includes/post-custom-meta.php:169
+#: core/includes/post-custom-meta.php:207
 msgid "Blog 2 Column"
 msgstr ""
 
-#: core/includes/post-custom-meta.php:170
+#: core/includes/post-custom-meta.php:208
 msgid "Blog 3 Column"
 msgstr ""
 
-#: core/includes/post-custom-meta.php:171
+#: core/includes/post-custom-meta.php:209
 msgid "Blog 4 Column"
 msgstr ""
 
-#: core/includes/template-functions/header-functions.php:191
-#: core/includes/template-functions/mobile-header-functions.php:222
+#: core/includes/template-functions/header-functions.php:194
+#: core/includes/template-functions/mobile-header-functions.php:225
 msgid "Close Cart Drawer"
 msgstr ""
 
-#: core/includes/template-functions/header-functions.php:196
-#: core/includes/template-functions/mobile-header-functions.php:227
+#: core/includes/template-functions/header-functions.php:199
+#: core/includes/template-functions/mobile-header-functions.php:230
 msgid "Shopping Cart"
 msgstr ""
 
-#: core/includes/template-functions/mobile-header-functions.php:184
+#: core/includes/template-functions/mobile-header-functions.php:187
 msgid "Close Menu"
 msgstr ""
 
@@ -7973,7 +7973,7 @@ msgid ""
 "Widgets(WooCommerce Sidebar) to display content here."
 msgstr ""
 
-#: sidebar.php:130
+#: sidebar.php:131
 msgid ""
 "This sidebar is currently empty. Add widgets in Appearance > "
 "Widgets(Sidebar 1/Sidebar 2) to display content here."

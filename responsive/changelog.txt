@@ -8,11 +8,14 @@ Changelog Legend:
 [x] = Deleted
 [!] = Bugs
 
+(02/12/2026) Version 6.5.4
+[+] = New = Introduced customizer settings within the Posts & Pages. Now, you can control the customizer settings on individual page and post level.
+
 (23/11/2026) Version 6.5.3
-[+] = New = Added a 9th global color (Secondary Neutral) to the Global Color Palette.
-[+] = New = Allowed users to add up to 9 custom colors to the Global Color Palette.
-[+] = New = Added the Scroll to ID feature to the Performance section.
-[*] = Improvement = Allowed any color picker in the theme to be linked to any color in the Global Color Palette.
+[+] = New = Added a 9th Global Color in the Color Palette (Secondary Neutral)
+[+] = New = Allowing users to add upto 9 custom colors in the Global Color Palette
+[+] = New = Added Scroll To ID feature in Performance section
+[*] = Improvement = Allowing any color picker in the theme to link with any color from the color palette
 
 (12/11/2026) Version 6.5.2
 [+] = New = Added a feedback popup to the Responsive theme to help users share their feedback.

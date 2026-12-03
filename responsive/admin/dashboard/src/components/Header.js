@@ -20,20 +20,6 @@ const Header = () => {
             isActivated: convertTruthyFalsyValue( localize?.isRSTemplatesActivated ),
             redirect: localize?.rst_redirect,
         },
-        {
-            label: __("Blocks", "responsive"),
-            path: "/blocks",
-            conditional: true,
-            isActivated: convertTruthyFalsyValue( localize?.isRBAActivated ),
-            redirect: localize?.rbea_redirect,
-        },
-        {
-            label: __("Addons for Elementor", "responsive"),
-            path: "/rae",
-            conditional: true,
-            isActivated: convertTruthyFalsyValue( localize?.isRAEActivated ),
-            redirect: localize?.rae_redirect,
-        },
     ];
 
     const settingsTab = { label: __("Settings", "responsive"), path: "/settings" }
