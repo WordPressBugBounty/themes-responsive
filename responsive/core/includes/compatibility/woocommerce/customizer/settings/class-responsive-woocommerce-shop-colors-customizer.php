@@ -174,10 +174,10 @@ if ( ! class_exists( 'Responsive_Woocommerce_Shop_Colors_Customizer' ) ) :
 			responsive_separator_control( $wp_customize, 'shop_product_sorting_separator', $shop_product_sorting_separator, 'responsive_woocommerce_shop', 75 );
 
 			$sorting_option_text_label = __( 'Sorting Options text Color', 'responsive' );
-			responsive_color_control( $wp_customize, 'sorting_option_text', $sorting_option_text_label, 'responsive_woocommerce_shop', 75, '#333333' );
+			responsive_color_control( $wp_customize, 'sorting_option_text', $sorting_option_text_label, 'responsive_woocommerce_shop', 75, Responsive\Core\get_responsive_customizer_defaults( 'responsive_sorting_option_text_color' ) );
 
 			$sorting_option_background_label = __( 'Sorting Options background Color', 'responsive' );
-			responsive_color_control( $wp_customize, 'sorting_option_background', $sorting_option_background_label, 'responsive_woocommerce_shop', 75, '#ffffff' );
+			responsive_color_control( $wp_customize, 'sorting_option_background', $sorting_option_background_label, 'responsive_woocommerce_shop', 75, Responsive\Core\get_responsive_customizer_defaults( 'responsive_sorting_option_background_color' ) );
 
 		}
 	}

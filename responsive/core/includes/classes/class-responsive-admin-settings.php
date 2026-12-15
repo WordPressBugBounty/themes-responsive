@@ -336,7 +336,13 @@ if ( ! class_exists( 'Responsive_Admin_Settings' ) ) {
 							'title' => 'WooCommerce',
 							'desc'  => 'Adds enhanced settings in the Woo store customizer.',
 							'locked' => true,
-						)
+						),
+						array(
+							'id' => 'elementor-widgets',
+							'title' => 'Elementor Widgets',
+							'desc'  => 'Adds Responsive Pro widgets and extensions to free Elementor plugin.',
+							'locked' => true,
+						),
 					),
 				);
 

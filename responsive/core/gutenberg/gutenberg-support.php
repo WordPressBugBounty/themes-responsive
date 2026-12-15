@@ -84,32 +84,32 @@ function responsive_gutenberg_colors( $responsive_gutenberg_color_options ) {
 	foreach ( $responsive_gutenberg_color_options as $color ) {
 		if ( ! empty( $color['color'] ) ) {
 			$custom_color = get_theme_mod( $color['slug'], $color['color'] );
-			$css         .= ':root .has-' . $color['slug'] . '-color { color: ' . esc_attr( $custom_color ) . '; }';
-			$css         .= ':root .has-' . $color['slug'] . '-background-color { background-color: ' . esc_attr( $custom_color ) . '; }';
+			$css         .= ':root .has-' . $color['slug'] . '-color { color: ' . esc_attr( $custom_color ) . ' !important; }';
+			$css         .= ':root .has-' . $color['slug'] . '-background-color { background-color: ' . esc_attr( $custom_color ) . ' !important; }';
 		}
 	}
-	$css .= ':root .has-responsive-global-palette-0-color { color: var(--responsive-global-palette0); }';
-	$css .= ':root .has-responsive-global-palette-0-background-color { background-color: var(--responsive-global-palette0); }';
-	$css .= ':root .has-responsive-global-palette-1-color { color: var(--responsive-global-palette1); }';
-	$css .= ':root .has-responsive-global-palette-1-background-color { background-color: var(--responsive-global-palette1); }';
-	$css .= ':root .has-responsive-global-palette-2-color { color: var(--responsive-global-palette2); }';
-	$css .= ':root .has-responsive-global-palette-2-background-color { background-color: var(--responsive-global-palette2); }';
-	$css .= ':root .has-responsive-global-palette-3-color { color: var(--responsive-global-palette3); }';
-	$css .= ':root .has-responsive-global-palette-3-background-color { background-color: var(--responsive-global-palette3); }';
-	$css .= ':root .has-responsive-global-palette-4-color { color: var(--responsive-global-palette4); }';
-	$css .= ':root .has-responsive-global-palette-4-background-color { background-color: var(--responsive-global-palette4); }';
-	$css .= ':root .has-responsive-global-palette-5-color { color: var(--responsive-global-palette5); }';
-	$css .= ':root .has-responsive-global-palette-5-background-color { background-color: var(--responsive-global-palette5); }';
-	$css .= ':root .has-responsive-global-palette-6-color { color: var(--responsive-global-palette6); }';
-	$css .= ':root .has-responsive-global-palette-6-background-color { background-color: var(--responsive-global-palette6); }';
-	$css .= ':root .has-responsive-global-palette-7-color { color: var(--responsive-global-palette7); }';
-	$css .= ':root .has-responsive-global-palette-7-background-color { background-color: var(--responsive-global-palette7); }';
-	$css .= ':root .has-responsive-global-palette-8-color { color: var(--responsive-global-palette8); }';
-	$css .= ':root .has-responsive-global-palette-8-background-color { background-color: var(--responsive-global-palette8); }';
+	$css .= ':root .has-responsive-global-palette-0-color { color: var(--responsive-global-palette0) !important; }';
+	$css .= ':root .has-responsive-global-palette-0-background-color { background-color: var(--responsive-global-palette0) !important; }';
+	$css .= ':root .has-responsive-global-palette-1-color { color: var(--responsive-global-palette1) !important; }';
+	$css .= ':root .has-responsive-global-palette-1-background-color { background-color: var(--responsive-global-palette1) !important; }';
+	$css .= ':root .has-responsive-global-palette-2-color { color: var(--responsive-global-palette2) !important; }';
+	$css .= ':root .has-responsive-global-palette-2-background-color { background-color: var(--responsive-global-palette2) !important; }';
+	$css .= ':root .has-responsive-global-palette-3-color { color: var(--responsive-global-palette3) !important; }';
+	$css .= ':root .has-responsive-global-palette-3-background-color { background-color: var(--responsive-global-palette3) !important; }';
+	$css .= ':root .has-responsive-global-palette-4-color { color: var(--responsive-global-palette4) !important; }';
+	$css .= ':root .has-responsive-global-palette-4-background-color { background-color: var(--responsive-global-palette4) !important; }';
+	$css .= ':root .has-responsive-global-palette-5-color { color: var(--responsive-global-palette5) !important; }';
+	$css .= ':root .has-responsive-global-palette-5-background-color { background-color: var(--responsive-global-palette5) !important; }';
+	$css .= ':root .has-responsive-global-palette-6-color { color: var(--responsive-global-palette6) !important; }';
+	$css .= ':root .has-responsive-global-palette-6-background-color { background-color: var(--responsive-global-palette6) !important; }';
+	$css .= ':root .has-responsive-global-palette-7-color { color: var(--responsive-global-palette7) !important; }';
+	$css .= ':root .has-responsive-global-palette-7-background-color { background-color: var(--responsive-global-palette7) !important; }';
+	$css .= ':root .has-responsive-global-palette-8-color { color: var(--responsive-global-palette8) !important; }';
+	$css .= ':root .has-responsive-global-palette-8-background-color { background-color: var(--responsive-global-palette8) !important; }';
 	foreach ( Responsive_Global_Color_Palette::get_custom_colors() as $custom ) {
 		$n    = (int) $custom['id'];
-		$css .= ":root .has-responsive-global-palette-{$n}-color { color: var(--responsive-global-palette{$n}); }";
-		$css .= ":root .has-responsive-global-palette-{$n}-background-color { background-color: var(--responsive-global-palette{$n}); }";
+		$css .= ":root .has-responsive-global-palette-{$n}-color { color: var(--responsive-global-palette{$n}) !important; }";
+		$css .= ":root .has-responsive-global-palette-{$n}-background-color { background-color: var(--responsive-global-palette{$n}) !important; }";
 	}
 	return wp_strip_all_tags( $css );
 }
@@ -582,7 +582,6 @@ function responsive_gutenberg_customizer_css() {
 	.editor-styles-wrapper .wp-block-search__button,
 	.editor-styles-wrapper div.wpforms-container-full .wpforms-form button[type=submit],
 	.editor-styles-wrapper button.wc-block-components-button {
-		background-color:' . $button_background . ';
 		border-style: solid;
 		border-color: ' . $button_border_color . ';
 		border-top-width: ' . $buttons_border_width_top . $buttons_border_width_desktop_unit . ';
@@ -590,9 +589,24 @@ function responsive_gutenberg_customizer_css() {
 		border-bottom-width: ' . $buttons_border_width_bottom . $buttons_border_width_desktop_unit . ';
 		border-left-width: ' . $buttons_border_width_left . $buttons_border_width_desktop_unit . ';
 		border-radius:' . responsive_spacing_css( $button_top_left_radius, $button_top_right_radius, $button_bottom_right_radius, $button_bottom_left_radius, $buttons_radius_desktop_unit ) . ';
-	    color: ' . $button_text_color . ';
 		padding: ' . responsive_spacing_css( $buttons_padding_top, $buttons_padding_right, $buttons_padding_bottom, $buttons_padding_left, $buttons_desktop_unit ) . ';
     }
+
+	.editor-styles-wrapper .wp-block-button__link:not(.has-background),
+	.editor-styles-wrapper .wp-block-file__button,
+	.editor-styles-wrapper .wp-block-search__button,
+	.editor-styles-wrapper div.wpforms-container-full .wpforms-form button[type=submit],
+	.editor-styles-wrapper button.wc-block-components-button {
+		background-color:' . $button_background . ';
+	}
+
+	.editor-styles-wrapper .wp-block-button__link:not(.has-text-color),
+	.editor-styles-wrapper .wp-block-file__button,
+	.editor-styles-wrapper .wp-block-search__button,
+	.editor-styles-wrapper div.wpforms-container-full .wpforms-form button[type=submit],
+	.editor-styles-wrapper button.wc-block-components-button {
+		color: ' . $button_text_color . ';
+	}
 
 	.wp-block-search__button{
 		padding: ' . responsive_spacing_css( $buttons_padding_top, $buttons_padding_right, $buttons_padding_bottom, $buttons_padding_left, $buttons_desktop_unit ) . ';

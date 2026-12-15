@@ -75,7 +75,7 @@ if( ! class_exists( 'Responsive_Header_Off_Canvas_Menu_Layouts_Customizer' ) ) {
 
             // Link Default Color - Design Tab
             $off_canvas_menu_link_default_color_label = __( 'Link Default Color', 'responsive' );
-            responsive_color_control( $wp_customize, 'header_off_canvas_menu_link_default', $off_canvas_menu_link_default_color_label, 'responsive_header_off_canvas_menu_layout', 15, Responsive\Core\get_responsive_customizer_defaults( 'header_menu_link' ) );
+            responsive_color_control( $wp_customize, 'header_off_canvas_menu_link_default', $off_canvas_menu_link_default_color_label, 'responsive_header_off_canvas_menu_layout', 15, Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_off_canvas_menu_link_default_color' ) );
 
             // Link Hover - Design Tab
             $off_canvas_menu_link_hover_label = __( 'Link Hover', 'responsive' );
@@ -87,7 +87,7 @@ if( ! class_exists( 'Responsive_Header_Off_Canvas_Menu_Layouts_Customizer' ) ) {
 
             // Background Default - Design Tab
             $off_canvas_menu_bg_default_label = __( 'Background Default', 'responsive' );
-            responsive_color_control( $wp_customize, 'header_off_canvas_menu_bg_default', $off_canvas_menu_bg_default_label, 'responsive_header_off_canvas_menu_layout', 30, Responsive\Core\get_responsive_customizer_defaults( 'header_mobile_menu_background' ) );
+            responsive_color_control( $wp_customize, 'header_off_canvas_menu_bg_default', $off_canvas_menu_bg_default_label, 'responsive_header_off_canvas_menu_layout', 30, Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_off_canvas_menu_bg_default_color' ) );
 
             // Background Hover - Design Tab
             $off_canvas_menu_bg_hover_label = __( 'Background Hover', 'responsive' );
@@ -128,7 +128,7 @@ if( ! class_exists( 'Responsive_Header_Off_Canvas_Menu_Layouts_Customizer' ) ) {
 
             // Item Divider Color - Design Tab
             $off_canvas_menu_item_divider_color_label = __( 'Color', 'responsive' );
-            responsive_color_control( $wp_customize, 'header_off_canvas_menu_item_divider_color', $off_canvas_menu_item_divider_color_label, 'responsive_header_off_canvas_menu_layout', 85, Responsive\Core\get_responsive_customizer_defaults( 'header_off_canvas_menu_item_divider_color' ) );
+            responsive_color_control( $wp_customize, 'header_off_canvas_menu_item_divider_color', $off_canvas_menu_item_divider_color_label, 'responsive_header_off_canvas_menu_layout', 85, Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_off_canvas_menu_item_divider_color_color' ) );
 
 
             $tabs_label = esc_html__('Tabs', 'responsive' );

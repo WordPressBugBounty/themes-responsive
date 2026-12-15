@@ -257,43 +257,43 @@ if ( ! class_exists( 'Responsive_Woocommerce_Native_Cart_Popup_Customizer' ) ) :
 			responsive_separator_control( $wp_customize, 'native_cart_popup_styling_color_separator', $native_cart_popup_styling_color_separator, 'responsive_woocommerce_shop', 165, 'responsive_enable_native_cart_popup_check' );
 
 			$popup_bg = __( 'Popup Background', 'responsive' );
-			responsive_color_control( $wp_customize, 'popup_bg', $popup_bg, 'responsive_woocommerce_shop', 165, '#ffffff', 'responsive_enable_native_cart_popup_check' );
+			responsive_color_control( $wp_customize, 'popup_bg', $popup_bg, 'responsive_woocommerce_shop', 165, 'palette4', 'responsive_enable_native_cart_popup_check' );
 
 			$popup_overlay = __( 'Popup Overlay color', 'responsive' );
 			responsive_color_control( $wp_customize, 'popup_overlay', $popup_overlay, 'responsive_woocommerce_shop', 165, 'rgba(0,0,0,0.7)', 'responsive_enable_native_cart_popup_check' );
 
 			$popup_checkmark_bg = __( 'Check Mark Background', 'responsive' );
-			responsive_color_control( $wp_customize, 'popup_checkmark_bg', $popup_checkmark_bg, 'responsive_woocommerce_shop', 165, '#5bc142', 'responsive_enable_native_cart_popup_check' );
+			responsive_color_control( $wp_customize, 'popup_checkmark_bg', $popup_checkmark_bg, 'responsive_woocommerce_shop', 165, 'palette0', 'responsive_enable_native_cart_popup_check' );
 
 			$popup_checkmark = __( 'Check Mark Color', 'responsive' );
 			responsive_color_control( $wp_customize, 'popup_checkmark', $popup_checkmark, 'responsive_woocommerce_shop', 165, '#ffffff', 'responsive_enable_native_cart_popup_check' );
 
 			$popup_title_color = __( 'Title Color', 'responsive' );
-			responsive_color_control( $wp_customize, 'popup_title', $popup_title_color, 'responsive_woocommerce_shop', 165, '#333333', 'responsive_enable_native_cart_popup_check' );
+			responsive_color_control( $wp_customize, 'popup_title', $popup_title_color, 'responsive_woocommerce_shop', 165, 'palette2', 'responsive_enable_native_cart_popup_check' );
 
 			$popup_content_color = __( 'Content Color', 'responsive' );
 			responsive_color_control( $wp_customize, 'popup_content', $popup_content_color, 'responsive_woocommerce_shop', 165, '#777777', 'responsive_enable_native_cart_popup_check' );
 
 			$popup_continue_btn_bg = __( 'Continue Button Background', 'responsive' );
-			responsive_color_control( $wp_customize, 'popup_continue_btn_bg', $popup_continue_btn_bg, 'responsive_woocommerce_shop', 165, '#0066CC', 'responsive_enable_native_cart_popup_check', '', true, '#10659C', 'popup_continue_btn_hover_bg' );
+			responsive_color_control( $wp_customize, 'popup_continue_btn_bg', $popup_continue_btn_bg, 'responsive_woocommerce_shop', 165, 'palette0', 'responsive_enable_native_cart_popup_check', '', true, 'palette1', 'popup_continue_btn_hover_bg' );
 
 			$popup_continue_btn_color = __( 'Continue Button Color', 'responsive' );
-			responsive_color_control( $wp_customize, 'popup_continue_btn', $popup_continue_btn_color, 'responsive_woocommerce_shop', 165, '#ffffff', 'responsive_enable_native_cart_popup_check', '', true, '#ffffff', 'popup_continue_btn_hover' );
+			responsive_color_control( $wp_customize, 'popup_continue_btn', $popup_continue_btn_color, 'responsive_woocommerce_shop', 165, 'palette4', 'responsive_enable_native_cart_popup_check', '', true, 'palette4', 'popup_continue_btn_hover' );
 
 			$popup_continue_btn_border = __( 'Continue Button Border Color', 'responsive' );
-			responsive_color_control( $wp_customize, 'popup_continue_btn_border', $popup_continue_btn_border, 'responsive_woocommerce_shop', 165, '#10659C', 'responsive_enable_native_cart_popup_check', '', true, '#10659C', 'popup_continue_btn_hover_border' );
+			responsive_color_control( $wp_customize, 'popup_continue_btn_border', $popup_continue_btn_border, 'responsive_woocommerce_shop', 165, 'palette7', 'responsive_enable_native_cart_popup_check', '', true, 'palette7', 'popup_continue_btn_hover_border' );
 
 			$popup_cart_btn_bg = __( 'Cart Button Background', 'responsive' );
-			responsive_color_control( $wp_customize, 'popup_cart_btn_bg', $popup_cart_btn_bg, 'responsive_woocommerce_shop', 165, '#0066CC', 'responsive_enable_native_cart_popup_check', '', true, '#10659C', 'popup_cart_btn_hover_bg' );
+			responsive_color_control( $wp_customize, 'popup_cart_btn_bg', $popup_cart_btn_bg, 'responsive_woocommerce_shop', 165, 'palette0', 'responsive_enable_native_cart_popup_check', '', true, 'palette1', 'popup_cart_btn_hover_bg' );
 
 			$popup_cart_btn = __( 'Cart Button Color', 'responsive' );
-			responsive_color_control( $wp_customize, 'popup_cart_btn', $popup_cart_btn, 'responsive_woocommerce_shop', 165, '#ffffff', 'responsive_enable_native_cart_popup_check', '', true, '#ffffff', 'popup_cart_btn_hover' );
+			responsive_color_control( $wp_customize, 'popup_cart_btn', $popup_cart_btn, 'responsive_woocommerce_shop', 165, 'palette4', 'responsive_enable_native_cart_popup_check', '', true, 'palette4', 'popup_cart_btn_hover' );
 
 			$popup_cart_btn_border = __( 'Cart Button Border Color', 'responsive' );
-			responsive_color_control( $wp_customize, 'popup_cart_btn_border', $popup_cart_btn_border, 'responsive_woocommerce_shop', 165, '#10659C', 'responsive_enable_native_cart_popup_check', '', true, '#10659C', 'popup_cart_btn_hover_border' );
+			responsive_color_control( $wp_customize, 'popup_cart_btn_border', $popup_cart_btn_border, 'responsive_woocommerce_shop', 165, 'palette7', 'responsive_enable_native_cart_popup_check', '', true, 'palette7', 'popup_cart_btn_hover_border' );
 
 			$popup_text_color = __( 'Bottom Text Color', 'responsive' );
-			responsive_color_control( $wp_customize, 'popup_text', $popup_text_color, 'responsive_woocommerce_shop', 165, '#777777', 'responsive_enable_native_cart_popup_check' );
+			responsive_color_control( $wp_customize, 'popup_text', $popup_text_color, 'responsive_woocommerce_shop', 165, 'palette4', 'responsive_enable_native_cart_popup_check' );
 		}
 	}
 

@@ -163,7 +163,7 @@ if ( class_exists( 'WooCommerce' ) ) {
 				responsive_drag_number_control( $wp_customize, 'cart_icon_size', $icon_size_label, 'responsive_header_woo_cart', 50, 20, null, 100, 0, 'postMessage' );
 
 				$cart_color_label = __( 'Cart Color', 'responsive' );
-				responsive_color_control( $wp_customize, 'cart', $cart_color_label, 'responsive_header_woo_cart', 120, '#000000', null, '', true, '#000000', 'cart_hover' );
+				responsive_color_control( $wp_customize, 'cart', $cart_color_label, 'responsive_header_woo_cart', 120, Responsive\Core\get_responsive_customizer_defaults( 'responsive_cart_color' ), null, '', true, Responsive\Core\get_responsive_customizer_defaults( 'responsive_cart_hover_color' ), 'cart_hover' );
 
 				responsive_horizontal_separator_control( $wp_customize, 'header_woo_cart_separator_6', 1, 'responsive_header_woo_cart', 125, 1, );
 
@@ -254,7 +254,7 @@ if ( class_exists( 'WooCommerce' ) ) {
 
 				// count Color.
 				$count_color_label = __( 'Count Color', 'responsive' );
-				responsive_color_control( $wp_customize, 'cart_count', $count_color_label, 'responsive_header_woo_cart', 130, '#000000', null, '', true, '#000000', 'cart_count_hover' );
+				responsive_color_control( $wp_customize, 'cart_count', $count_color_label, 'responsive_header_woo_cart', 130, Responsive\Core\get_responsive_customizer_defaults( 'responsive_cart_count_color' ), null, '', true, '#000000', 'cart_count_hover' );
 
 				// Cart Buttons.
 				$cart_button_separator = esc_html__( 'Cart Button', 'responsive' );
@@ -262,13 +262,13 @@ if ( class_exists( 'WooCommerce' ) ) {
 	
 				// Button.
 				$cart_button_label = __( 'Background Color', 'responsive' );
-				responsive_color_control( $wp_customize, 'header_cart_button', $cart_button_label, 'responsive_header_woo_cart', 180, '#10659C', null, '', true, '#0066CC', 'header_cart_button_hover' );
+				responsive_color_control( $wp_customize, 'header_cart_button', $cart_button_label, 'responsive_header_woo_cart', 180, Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_button_color' ), null, '', true, Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_button_hover_color' ), 'header_cart_button_hover' );
 	
 				responsive_horizontal_separator_control($wp_customize, 'header_woo_cart_separator_9', 1, 'responsive_header_woo_cart', 185, 1, );
 	
 				// Button Text.
 				$cart_button_text_label = __( 'Text Color', 'responsive' );
-				responsive_color_control( $wp_customize, 'header_cart_button_text', $cart_button_text_label, 'responsive_header_woo_cart', 190, '#ffffff', null, '', true, '#ffffff', 'header_cart_button_text_hover' );
+				responsive_color_control( $wp_customize, 'header_cart_button_text', $cart_button_text_label, 'responsive_header_woo_cart', 190, Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_button_text_color' ), null, '', true, '#ffffff', 'header_cart_button_text_hover' );
 	
 				// Checkout Buttons.
 				$cart_button_separator = esc_html__( 'Checkout Button', 'responsive' );
@@ -276,20 +276,20 @@ if ( class_exists( 'WooCommerce' ) ) {
 	
 				// Button.
 				$cart_checkout_button_label = __( 'Background Color', 'responsive' );
-				responsive_color_control( $wp_customize, 'header_cart_checkout_button', $cart_checkout_button_label, 'responsive_header_woo_cart', 210, '#0066CC', null, '', true, '#10659C', 'header_cart_checkout_button_hover' );
+				responsive_color_control( $wp_customize, 'header_cart_checkout_button', $cart_checkout_button_label, 'responsive_header_woo_cart', 210, Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_checkout_button_color' ), null, '', true, Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_checkout_button_hover_color' ), 'header_cart_checkout_button_hover' );
 	
 				responsive_horizontal_separator_control($wp_customize, 'header_woo_cart_separator_11', 1, 'responsive_header_woo_cart', 215, 1, );
 	
 				// Button Text.
 				$cart_checkout_button_text_label = __( 'Text Color', 'responsive' );
-				responsive_color_control( $wp_customize, 'header_cart_checkout_button_text', $cart_checkout_button_text_label, 'responsive_header_woo_cart', 220, '#ffffff', null, '', true, '#FFFFFF', 'header_cart_checkout_button_text_hover' );
+				responsive_color_control( $wp_customize, 'header_cart_checkout_button_text', $cart_checkout_button_text_label, 'responsive_header_woo_cart', 220, Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_checkout_button_text_color' ), null, '', true, '#FFFFFF', 'header_cart_checkout_button_text_hover' );
 	
 				// Cart Tray.
 				$cart_tray_separator = esc_html__( 'Cart Tray', 'responsive' );
 				responsive_separator_control( $wp_customize, 'header_cart_tray_separator', $cart_tray_separator, 'responsive_header_woo_cart', 240 );
 				// Tray Background.
 				$cart_tray_bg_label = __( 'Background Color', 'responsive' );
-				responsive_color_control( $wp_customize, 'header_cart_tray_bg', $cart_tray_bg_label, 'responsive_header_woo_cart', 250, '#FFFFFF', null, '', true, '#FFFFFF', 'header_cart_tray_bg_hover' );
+				responsive_color_control( $wp_customize, 'header_cart_tray_bg', $cart_tray_bg_label, 'responsive_header_woo_cart', 250, Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_tray_bg_color' ), null, '', true, Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_tray_bg_hover_color' ), 'header_cart_tray_bg_hover' );
 				responsive_horizontal_separator_control($wp_customize, 'header_woo_cart_separator_13', 1, 'responsive_header_woo_cart', 255, 1, );
 				
 				// Tray Separator.

@@ -1,6 +1,8 @@
 <?php
 
 use function Responsive\Core\responsive_prepare_css_value;
+use function Responsive\Core\responsive_get_option;
+use function Responsive\Core\responsive_get_footer_link_color_raw;
 
 	add_action( 'wp_head', function() 
 	{
@@ -1027,8 +1029,8 @@ function responsive_customizer_styles() {
 			--responsive-global-site-background: ' . esc_attr( responsive_prepare_css_value( 'responsive_site_background_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_site_background_color' ) ) ) . ';
 			--responsive-global-box-background: ' . esc_attr( responsive_prepare_css_value( 'responsive_box_background_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_box_background_color' ) ) ) . ';
 			--responsive-global-footer-text-color: ' . esc_attr( responsive_prepare_css_value( 'responsive_footer_text_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_text' ) ) ) . ';
-			--responsive-global-footer-links-color: ' . esc_attr( responsive_prepare_css_value( 'responsive_footer_links_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_links' ) ) ) . ';
-			--responsive-global-footer-links-hover-color: ' . esc_attr( responsive_prepare_css_value( 'responsive_footer_links_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_links_hover' ) ) ) . ';
+			--responsive-global-footer-links-color: ' . esc_attr( responsive_prepare_css_value( 'responsive_footer_links_color', responsive_get_footer_link_color_raw() ) ) . ';
+			--responsive-global-footer-links-hover-color: ' . esc_attr( responsive_prepare_css_value( 'responsive_footer_links_hover_color', responsive_get_footer_link_color_raw( true ) ) ) . ';
 			--responsive-global-breadcrumb-color: ' . esc_attr( responsive_prepare_css_value( 'responsive_breadcrumb_color', Responsive\Core\get_responsive_customizer_defaults( 'breadcrumb' ) ) ) . ';
 			--responsive-global-breadcrumb-link-color: ' . esc_attr( responsive_prepare_css_value( 'responsive_breadcrumb_link_color', Responsive\Core\get_responsive_customizer_defaults( 'breadcrumb_link' ) ) ) . ';
 			--responsive-global-breadcrumb-link-hover-color: ' . esc_attr( responsive_prepare_css_value( 'responsive_breadcrumb_link_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'breadcrumb_link_hover' ) ) ) . ';
@@ -1540,13 +1542,19 @@ function responsive_customizer_styles() {
 				input[type=submit],
 				button:not(.customize-partial-edit-shortcut-button, .wp-block-accordion-heading__toggle),
 				.button,
-				.wp-block-button:not(.is-style-outline) > .wp-block-button__link,
 				body div.wpforms-container-full .wpforms-form input[type=submit],
 				body div.wpforms-container-full .wpforms-form button[type=submit],
 				body div.wpforms-container-full .wpforms-form .wpforms-page-button,
 				body div.wpforms-container-full .wpforms-form input[type=submit]:not(:hover):not(:active),
 				body div.wpforms-container-full .wpforms-form button[type=submit]:not(:hover):not(:active),
 				body div.wpforms-container-full .wpforms-form .wpforms-page-button:not(:hover):not(:active) {
+					background-color:{$button_background_color};
+					background-image: linear-gradient(to right, {$button_background_color}, {$button_background_color}), url({$button_background_image});
+					background-repeat: no-repeat;
+					background-size: cover;
+					background-attachment: scroll;
+				}
+				.wp-block-button:not(.is-style-outline) > .wp-block-button__link:not(.has-background) {
 					background-color:{$button_background_color};
 					background-image: linear-gradient(to right, {$button_background_color}, {$button_background_color}), url({$button_background_image});
 					background-repeat: no-repeat;
@@ -1934,6 +1942,11 @@ function responsive_customizer_styles() {
 
 	$body_text_color      = esc_html( responsive_prepare_css_value( 'responsive_body_text_color' ) );
 	$meta_text_color      = esc_html( responsive_prepare_css_value( 'responsive_meta_text_color' ) );
+	$custom_css .= "
+		.post-meta .author *, .post-meta .entry-date *, .post-meta .entry-comment *, .post-meta .entry-category *, .post-meta .entry-updated *, .post-meta .entry-updated, .post-meta .meta-separator, .comments-metadata time {
+			color: $meta_text_color;
+		}
+	";
 	$box_background_gradient_color = esc_html( get_theme_mod( 'responsive_box_background_gradient_color', Responsive\Core\get_responsive_customizer_defaults( 'background_gradient_color' ) ) );
 	$box_background_color_type = get_theme_mod( 'responsive_box_background_color_type', 'color' );
 
@@ -3508,19 +3521,19 @@ function responsive_customizer_styles() {
 		$header_widget_link_color       = esc_html( responsive_prepare_css_value( 'responsive_header_widget_link_color', Responsive\Core\get_responsive_customizer_defaults( 'header_widget_link' ) ) );
 		$header_widget_link_hover_color = esc_html( responsive_prepare_css_value( 'responsive_header_widget_link_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'header_widget_link_hover' ) ) );
 
-		$off_canvas_menu_link_default = esc_html( responsive_prepare_css_value( 'responsive_header_off_canvas_menu_link_default_color', Responsive\Core\get_responsive_customizer_defaults( 'header_menu_link' )  ) );
+		$off_canvas_menu_link_default = esc_html( responsive_prepare_css_value( 'responsive_header_off_canvas_menu_link_default_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_off_canvas_menu_link_default_color' )  ) );
 		$off_canvas_menu_link_hover = esc_html( responsive_prepare_css_value( 'responsive_header_off_canvas_menu_link_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'header_menu_link_hover' ) ) );
 		$off_canvas_menu_link_active = esc_html( responsive_prepare_css_value( 'responsive_header_off_canvas_menu_link_active_color', '#000000' ) );
-		$off_canvas_menu_bg_default = esc_html( responsive_prepare_css_value( 'responsive_header_off_canvas_menu_bg_default_color', Responsive\Core\get_responsive_customizer_defaults( 'header_mobile_menu_background' ) ) );
+		$off_canvas_menu_bg_default = esc_html( responsive_prepare_css_value( 'responsive_header_off_canvas_menu_bg_default_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_off_canvas_menu_bg_default_color' ) ) );
 		$off_canvas_menu_bg_hover = esc_html( responsive_prepare_css_value( 'responsive_header_off_canvas_menu_bg_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'header_active_menu_background' ) ) );
 		$off_canvas_menu_bg_active = esc_html( responsive_prepare_css_value( 'responsive_header_off_canvas_menu_bg_active_color', Responsive\Core\get_responsive_customizer_defaults( 'header_active_menu_background' ) ) );
 	}
 	// Sidebar Color.
-	$sidebar_headings_color      = esc_html( responsive_prepare_css_value( 'responsive_sidebar_headings_color' ) );
-	$sidebar_background_color    = esc_html( responsive_prepare_css_value( 'responsive_sidebar_background_color' ) );
-	$sidebar_text_color          = esc_html( responsive_prepare_css_value( 'responsive_sidebar_text_color' ) );
-	$sidebar_link_color          = esc_html( responsive_prepare_css_value( 'responsive_sidebar_link_color' ) );
-	$sidebar_link_hover_color    = esc_html( responsive_prepare_css_value('responsive_sidebar_link_hover_color') );
+	$sidebar_headings_color      = esc_html( responsive_prepare_css_value( 'responsive_sidebar_headings_color', responsive_get_option( 'responsive_all_heading_text_color' ) ) );
+	$sidebar_background_color    = esc_html( responsive_prepare_css_value( 'responsive_sidebar_background_color', responsive_get_option( 'responsive_box_background_color' ) ) );
+	$sidebar_text_color          = esc_html( responsive_prepare_css_value( 'responsive_sidebar_text_color', responsive_get_option( 'responsive_body_text_color' ) ) );
+	$sidebar_link_color          = esc_html( responsive_prepare_css_value( 'responsive_sidebar_link_color', responsive_get_option( 'responsive_link_color' ) ) );
+	$sidebar_link_hover_color    = esc_html( responsive_prepare_css_value( 'responsive_sidebar_link_hover_color', responsive_get_option( 'responsive_link_hover_color' ) ) );
 	$sidebar_link_hover_bg_color = esc_html( responsive_prepare_css_value( 'responsive_sidebar_link_hover_bg_color' ) );
 	$sidebar_link_style          = get_theme_mod( 'responsive_sidebar_link_style', 'none' );
 	$sidebar_link_decoration     = 'none';
@@ -6453,8 +6466,8 @@ function responsive_customizer_styles() {
 	$footer_background_color = esc_html( responsive_prepare_css_value( 'responsive_footer_background_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_background' ) ) );
 	$footer_background_color_type = get_theme_mod( 'responsive_footer_background_color_type', 'color' );
 	$footer_background_gradient_color = get_theme_mod( 'responsive_footer_background_gradient_color' );
-	$footer_link_color       = esc_html( responsive_prepare_css_value( 'responsive_footer_links_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_links' ) ) );
-	$footer_link_hover_color = esc_html( responsive_prepare_css_value( 'responsive_footer_links_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_links_hover' ) ) );
+	$footer_link_color       = esc_html( responsive_prepare_css_value( 'responsive_footer_links_color', responsive_get_footer_link_color_raw() ) );
+	$footer_link_hover_color = esc_html( responsive_prepare_css_value( 'responsive_footer_links_hover_color', responsive_get_footer_link_color_raw( true ) ) );
 	// $footer_border_color     = esc_html( get_theme_mod( 'responsive_footer_border_color', '#aaaaaa' ) );
 	// $footer_border_size      = esc_html( get_theme_mod( 'responsive_footer_border_size', 1 ) );
 
@@ -8438,16 +8451,16 @@ function responsive_customizer_styles() {
 	$footer_menu_bg_hover_color_mobile = responsive_prepare_css_value( 'responsive_footer_menu_background_color_mobile_hover', $footer_menu_bg_hover_color );
 
 	// Footer Menu Link Colors
-	$footer_menu_link_color = responsive_prepare_css_value( 'responsive_footer_menu_link_color', get_theme_mod( 'responsive_footer_links_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_menu_link' )) );
-	$footer_menu_link_hover_color = responsive_prepare_css_value( 'responsive_footer_menu_link_color_hover', get_theme_mod( 'responsive_footer_links_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_menu_link_hover' )) );
+	$footer_menu_link_color = responsive_prepare_css_value( 'responsive_footer_menu_link_color', responsive_get_footer_link_color_raw() );
+	$footer_menu_link_hover_color = responsive_prepare_css_value( 'responsive_footer_menu_link_color_hover', responsive_get_footer_link_color_raw( true ) );
 	$footer_menu_link_active_color = responsive_prepare_css_value( 'responsive_footer_menu_link_color_active', Responsive\Core\get_responsive_customizer_defaults( 'footer_menu_link_active' ) );
 
-	$footer_menu_link_color_tablet = responsive_prepare_css_value( 'responsive_footer_menu_link_color_tablet', get_theme_mod( 'responsive_footer_links_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_menu_link' )) );
-	$footer_menu_link_hover_color_tablet = responsive_prepare_css_value( 'responsive_footer_menu_link_color_tablet_hover', get_theme_mod( 'responsive_footer_links_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_menu_link_hover' )) );
+	$footer_menu_link_color_tablet = responsive_prepare_css_value( 'responsive_footer_menu_link_color_tablet', responsive_get_footer_link_color_raw() );
+	$footer_menu_link_hover_color_tablet = responsive_prepare_css_value( 'responsive_footer_menu_link_color_tablet_hover', responsive_get_footer_link_color_raw( true ) );
 	$footer_menu_link_active_color_tablet = responsive_prepare_css_value( 'responsive_footer_menu_link_color_tablet_active', $footer_menu_link_active_color );
 
-	$footer_menu_link_color_mobile = responsive_prepare_css_value( 'responsive_footer_menu_link_color_mobile', get_theme_mod( 'responsive_footer_links_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_menu_link' )) );
-	$footer_menu_link_hover_color_mobile = responsive_prepare_css_value( 'responsive_footer_menu_link_color_mobile_hover', get_theme_mod( 'responsive_footer_links_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_menu_link_hover' )) );
+	$footer_menu_link_color_mobile = responsive_prepare_css_value( 'responsive_footer_menu_link_color_mobile', responsive_get_footer_link_color_raw() );
+	$footer_menu_link_hover_color_mobile = responsive_prepare_css_value( 'responsive_footer_menu_link_color_mobile_hover', responsive_get_footer_link_color_raw( true ) );
 	$footer_menu_link_active_color_mobile = responsive_prepare_css_value( 'responsive_footer_menu_link_color_mobile_active', $footer_menu_link_active_color );
 	$footer_menu_item_horizontal_spacing = get_theme_mod( 'responsive_footer_menu_item_horizontal_spacing', 12);
 	$footer_menu_item_horizontal_spacing_unit = get_theme_mod( 'responsive_footer_menu_item_horizontal_spacing_unit', 'px' );
@@ -11191,7 +11204,7 @@ function responsive_customizer_styles() {
 		}";
 
 		// Styling Blog Category Color.
-		$blog_category_color       = esc_html( responsive_prepare_css_value( 'responsive_blog_category_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_meta_text_color' ) ) );
+		$blog_category_color       = esc_html( responsive_prepare_css_value( 'responsive_blog_category_color', responsive_get_option( 'responsive_meta_text_color' ) ) );
 		$blog_category_hover_color = esc_html( responsive_prepare_css_value( 'responsive_blog_category_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'blog_category_hover' ) ) );
 
 		$custom_css .= "
@@ -11798,8 +11811,8 @@ function responsive_customizer_styles() {
         $row_link_style = get_theme_mod( "responsive_footer_{$row_name}_link_style", Responsive\Core\get_responsive_customizer_defaults( "footer_{$row_name}_link_style" ) );
         $row_link_hover_bg = esc_html( responsive_prepare_css_value( "responsive_footer_{$row_name}_link_hover_bg_color", Responsive\Core\get_responsive_customizer_defaults( "footer_{$row_name}_link_hover_bg" ) ) );
         
-        $global_link_color = responsive_prepare_css_value( 'responsive_footer_links_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_widget_link_color' ) );
-        $global_link_hover_color = responsive_prepare_css_value( 'responsive_footer_links_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_widget_link_hover_color' ) );
+        $global_link_color = responsive_prepare_css_value( 'responsive_footer_links_color', responsive_get_footer_link_color_raw() );
+        $global_link_hover_color = responsive_prepare_css_value( 'responsive_footer_links_hover_color', responsive_get_footer_link_color_raw( true ) );
 
         if ( 'standard' === $row_link_style ) {
             $custom_css .= "
@@ -11871,10 +11884,10 @@ function responsive_customizer_styles() {
 			$widget_content_color_tablet = get_theme_mod( "responsive_footer_widget{$i}_content_color_tablet", $widget_content_color );
 			$widget_content_color_mobile = get_theme_mod( "responsive_footer_widget{$i}_content_color_mobile", $widget_content_color_tablet );
 			// Link Colors
-			$widget_link_color       = responsive_prepare_css_value( "responsive_footer_widget{$i}_link_color", get_theme_mod( 'responsive_footer_links_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_widget_link_color' ) ) );
+			$widget_link_color       = responsive_prepare_css_value( "responsive_footer_widget{$i}_link_color", responsive_get_footer_link_color_raw() );
 			$widget_link_color_tablet = responsive_prepare_css_value( "responsive_footer_widget{$i}_link_color_tablet", $widget_link_color );
 			$widget_link_color_mobile = responsive_prepare_css_value( "responsive_footer_widget{$i}_link_color_mobile", $widget_link_color );
-			$widget_link_hover_color = responsive_prepare_css_value( "responsive_footer_widget{$i}_link_color_hover", get_theme_mod( 'responsive_footer_links_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'footer_widget_link_hover_color' ) ) );
+			$widget_link_hover_color = responsive_prepare_css_value( "responsive_footer_widget{$i}_link_color_hover", responsive_get_footer_link_color_raw( true ) );
 			$widget_link_hover_color_tablet = responsive_prepare_css_value( "responsive_footer_widget{$i}_link_color_tablet_hover", $widget_link_hover_color );
 			$widget_link_hover_color_mobile = responsive_prepare_css_value( "responsive_footer_widget{$i}_link_color_mobile_hover", $widget_link_hover_color );
 
@@ -13179,8 +13192,11 @@ function responsive_customizer_styles() {
 		
 	}
 
-	// Single Post - comment date/time link color follows the single post link color
+	// Single Post - comment date/time link color follows the single post link color, falling back to the global meta text color when blank
 	$single_post_comment_meta_link_color       = esc_html( responsive_prepare_css_value( 'responsive_single_blog_post_link_color', Responsive\Core\get_responsive_customizer_defaults( 'single_blog_post_link_color' ) ) );
+	if ( '' === $single_post_comment_meta_link_color ) {
+		$single_post_comment_meta_link_color = 'var(--responsive-global-meta-text-color)';
+	}
 	$single_post_comment_meta_link_hover_color = esc_html( responsive_prepare_css_value( 'responsive_single_blog_post_link_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'single_blog_post_link_hover_color' ) ) );
 	if ( '' !== $single_post_comment_meta_link_color ) {
 		$custom_css .= "
@@ -13501,7 +13517,7 @@ function responsive_customizer_styles() {
 	}
 	
 	// Single Page - comment date/time link color follows the page title area link colors
-	$page_comment_meta_link_color       = esc_html( responsive_prepare_css_value( 'responsive_page_title_area_link_color', Responsive\Core\get_responsive_customizer_defaults( 'single_page_meta_color' ) ) );
+	$page_comment_meta_link_color       = esc_html( responsive_prepare_css_value( 'responsive_page_title_area_link_color', responsive_get_option( 'responsive_meta_text_color' ) ) );
 	$page_comment_meta_link_hover_color = esc_html( responsive_prepare_css_value( 'responsive_page_title_area_link_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'single_blog_post_link_hover_color' ) ) );
 	if ( '' !== $page_comment_meta_link_color ) {
 		$custom_css .= "
@@ -13534,13 +13550,13 @@ function responsive_customizer_styles() {
 		// title color 
 		$page_title_color = responsive_prepare_css_value( 'responsive_page_title_area_title_color', Responsive\Core\get_responsive_customizer_defaults( 'page_title_area_title_color' ) );
 		// text color
-		$page_title_text_color = responsive_prepare_css_value( 'responsive_page_title_area_text_color', Responsive\Core\get_responsive_customizer_defaults( 'single_blog_post_text_color' ) );
+		$page_title_text_color = responsive_prepare_css_value( 'responsive_page_title_area_text_color', Responsive\Core\get_responsive_customizer_defaults( 'single_page_text_color' ) );
 		// Link Color
-		$page_title_link_color = esc_html( responsive_prepare_css_value( 'responsive_page_title_area_link_color', Responsive\Core\get_responsive_customizer_defaults( 'single_page_meta_color' ) ) );
+		$page_title_link_color = esc_html( responsive_prepare_css_value( 'responsive_page_title_area_link_color', responsive_get_option( 'responsive_meta_text_color' ) ) );
 		// Link Hover Color
 		$page_title_link_hover_color = esc_html( responsive_prepare_css_value( 'responsive_page_title_area_link_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'single_blog_post_link_hover_color' ) ) );
 		if ( '' !== $page_title_color ) {
-	$custom_css .= "
+		$custom_css .= "
 				.responsive-single-entry-banner .container .entry-title, .page .entry-header .entry-title {
 					color: {$page_title_color};
 				}
@@ -14053,8 +14069,16 @@ function responsive_customizer_styles() {
 			border-bottom-color: #CBD5E0;
 		}
 		.woocommerce-account .responsive-account-navigation-wrap .woocommerce-MyAccount-navigation-link.is-active {
-			border-bottom-color: #2b6cb0;
-		}';
+			border-bottom-color: var(--responsive-global-palette7);
+		}
+		.woocommerce-info::before {
+			color: var(--responsive-global-palette7);
+		}
+		.woocommerce-info {
+			border-top-color: var(--responsive-global-palette7);
+		}	
+		';
+		
 		} elseif ( 'right' === $my_account_layout ) {
 			// Menu on the right, content on the left. Divider and selected tab bar sit on the menu's left edge.
 			$woocommerce_custom_css .= '
@@ -14073,7 +14097,13 @@ function responsive_customizer_styles() {
 			border-left-color: #CBD5E0;
 		}
 		.woocommerce-account .responsive-account-navigation-wrap .woocommerce-MyAccount-navigation-link.is-active {
-			border-left-color: #2b6cb0;
+			border-left-color: var(--responsive-global-palette7);
+		}
+		.woocommerce-info::before {
+			color: var(--responsive-global-palette7);
+		}
+		.woocommerce-info {
+			border-top-color: var(--responsive-global-palette7);
 		}
 		@media (min-width: 769px) {
 			body.woocommerce-account .responsive-account-navigation-wrap {
@@ -14098,7 +14128,13 @@ function responsive_customizer_styles() {
 			border-right-color: #CBD5E0;
 		}
 		.woocommerce-account .responsive-account-navigation-wrap .woocommerce-MyAccount-navigation-link.is-active {
-			border-right-color: #2b6cb0;
+			border-right-color: var(--responsive-global-palette7);
+		}
+		.woocommerce-info::before {
+			color: var(--responsive-global-palette7);
+		}
+		.woocommerce-info {
+			border-top-color: var(--responsive-global-palette7);
 		}
 		@media (min-width: 769px) {
 			.woocommerce-account .responsive-account-navigation-wrap {
@@ -15927,8 +15963,8 @@ function responsive_customizer_styles() {
 		$floatingb_qty_input_bg_color        = esc_html( responsive_prepare_css_value( 'responsive_floatingb_qty_input_background_color', '#ffffff' ) );
 		$floatingb_qty_input_font_color      = esc_html( responsive_prepare_css_value( 'responsive_floatingb_qty_input_font_color', '#000000' ) );
 		$floatingb_qty_input_border_color    = esc_html( responsive_prepare_css_value( 'responsive_floatingb_qty_input_border_color', '#333333' ) );
-		$floatingb_addtocart_bg_color        = esc_html( responsive_prepare_css_value( 'responsive_floatingb_addtocart_background_color', '#0066cc' ) );
-		$floatingb_addtocart_bghover_color   = esc_html( responsive_prepare_css_value( 'responsive_floatingb_addtocart_bghover_color', '#10659c' ) );
+		$floatingb_addtocart_bg_color        = esc_html( responsive_prepare_css_value( 'responsive_floatingb_addtocart_background_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_floatingb_addtocart_background_color' ) ) );
+		$floatingb_addtocart_bghover_color   = esc_html( responsive_prepare_css_value( 'responsive_floatingb_addtocart_bghover_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_floatingb_addtocart_bghover_color' ) ) );
 		$floatingb_addtocart_font_color      = esc_html( responsive_prepare_css_value( 'responsive_floatingb_addtocart_font_color', '#ffffff' ) );
 		$floatingb_addtocart_fonthover_color = esc_html( responsive_prepare_css_value( 'responsive_floatingb_addtocart_fonthover_color', '#f1f1f1' ) );
 		$floatingb_width                     = esc_html( get_theme_mod( 'responsive_width', 'contained' ) );
@@ -16071,7 +16107,7 @@ function responsive_customizer_styles() {
 		$cart_buttons_hover_text_color = esc_html( responsive_prepare_css_value( 'responsive_cart_buttons_hover_text_color', '' ) );
 
 		$cart_checkout_button_color            = esc_html( responsive_prepare_css_value( 'responsive_cart_checkout_button_color' ) );
-		$cart_checkout_button_text_color       = esc_html( responsive_prepare_css_value( 'responsive_cart_checkout_button_text_color', '' ) );
+		$cart_checkout_button_text_color       = esc_html( responsive_prepare_css_value( 'responsive_cart_checkout_button_text_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_cart_checkout_button_text_color' ) ) );
 		$cart_checkout_button_hover_color      = esc_html( responsive_prepare_css_value( 'responsive_cart_checkout_button_hover_color' ) );
 		$cart_checkout_button_hover_text_color = esc_html( responsive_prepare_css_value( 'responsive_cart_checkout_button_hover_text_color', '' ) );
 
@@ -16316,8 +16352,8 @@ function responsive_customizer_styles() {
 			}
 		}
 
-		$sorting_option_text       = esc_html( responsive_prepare_css_value( 'responsive_sorting_option_text_color', '#333333' ) );
-		$sorting_option_background = esc_html( responsive_prepare_css_value( 'responsive_sorting_option_background_color', '#ffffff' ) );
+		$sorting_option_text       = esc_html( responsive_prepare_css_value( 'responsive_sorting_option_text_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_sorting_option_text_color' ) ) );
+		$sorting_option_background = esc_html( responsive_prepare_css_value( 'responsive_sorting_option_background_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_sorting_option_background_color' ) ) );
 		$woocommerce_custom_css   .= "
 		 .woocommerce-ordering .orderby{
 			color: {$sorting_option_text};
@@ -16326,21 +16362,21 @@ function responsive_customizer_styles() {
 		";
 		// Header Woo Cart
 		$cart_style                   = get_theme_mod( 'responsive_cart_style', 'outline' );
-		$cart_color                   = responsive_prepare_css_value( 'responsive_cart_color', '#000000' );
-		$cart_hover_color             = responsive_prepare_css_value( 'responsive_cart_hover_color', '#000000' );
-		$cart_count_color               			  = responsive_prepare_css_value( 'responsive_cart_count_color', '#000' );
+		$cart_color                   = responsive_prepare_css_value( 'responsive_cart_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_cart_color' ) );
+		$cart_hover_color             = responsive_prepare_css_value( 'responsive_cart_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_cart_hover_color' ) );
+		$cart_count_color               			  = responsive_prepare_css_value( 'responsive_cart_count_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_cart_count_color' ) );
 		$cart_count_hover_color         			  = responsive_prepare_css_value( 'responsive_cart_count_hover_color', '#000' );
-		$header_cart_button_color       			  = responsive_prepare_css_value( 'responsive_header_cart_button_color', '#10659C' );
-		$header_cart_button_hover_color 			  = responsive_prepare_css_value( 'responsive_header_cart_button_hover_color' );
-		$header_cart_button_text_color                = responsive_prepare_css_value( 'responsive_header_cart_button_text_color', '#ffffff' );
+		$header_cart_button_color       			  = responsive_prepare_css_value( 'responsive_header_cart_button_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_button_color' ) );
+		$header_cart_button_hover_color 			  = responsive_prepare_css_value( 'responsive_header_cart_button_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_button_hover_color' ) );
+		$header_cart_button_text_color                = responsive_prepare_css_value( 'responsive_header_cart_button_text_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_button_text_color' ) );
 		$header_cart_button_text_hover_color          = responsive_prepare_css_value( 'responsive_header_cart_button_text_hover_color', '#ffffff' );
-		$header_cart_checkout_button_color            = responsive_prepare_css_value( 'responsive_header_cart_checkout_button_color', '#0066CC' );
-		$header_cart_checkout_button_hover_color      = responsive_prepare_css_value( 'responsive_header_cart_checkout_button_hover_color' );
-		$header_cart_checkout_button_text_color       = responsive_prepare_css_value( 'responsive_header_cart_checkout_button_text_color', '#ffffff' );
+		$header_cart_checkout_button_color            = responsive_prepare_css_value( 'responsive_header_cart_checkout_button_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_checkout_button_color' ) );
+		$header_cart_checkout_button_hover_color      = responsive_prepare_css_value( 'responsive_header_cart_checkout_button_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_checkout_button_hover_color' ) );
+		$header_cart_checkout_button_text_color       = responsive_prepare_css_value( 'responsive_header_cart_checkout_button_text_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_checkout_button_text_color' ) );
 		$header_cart_checkout_button_text_hover_color = responsive_prepare_css_value( 'responsive_header_cart_checkout_button_text_hover_color', '#ffffff' );
 		$cart_click_action                            = get_theme_mod( 'responsive_header_woo_cart_click_action', 'dropdown' );
-		$header_cart_tray_bg_color                    = responsive_prepare_css_value( 'responsive_header_cart_tray_bg_color', '#ffffff' );
-		$header_cart_tray_bg_hover_color              = responsive_prepare_css_value( 'responsive_header_cart_tray_bg_hover_color', '#ffffff' );
+		$header_cart_tray_bg_color                    = responsive_prepare_css_value( 'responsive_header_cart_tray_bg_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_tray_bg_color' ) );
+		$header_cart_tray_bg_hover_color              = responsive_prepare_css_value( 'responsive_header_cart_tray_bg_hover_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_header_cart_tray_bg_hover_color' ) );
 		$header_cart_tray_link_color                  = responsive_prepare_css_value( 'responsive_header_cart_tray_link_color', '#333333' );
 		$header_cart_tray_link_hover_color            = responsive_prepare_css_value( 'responsive_header_cart_tray_link_hover_color', '#333333' );
 		$header_cart_tray_separator_color             = responsive_prepare_css_value( 'responsive_header_cart_tray_separator_color', '#D1D5DB' );
@@ -16491,7 +16527,7 @@ function responsive_customizer_styles() {
 
 		// Mobile Header Woo Cart
 		$mobile_cart_style                   = get_theme_mod( 'responsive_mobile_cart_style', 'outline' );
-			$mobile_cart_color                   = responsive_prepare_css_value( 'responsive_mobile_cart_color', '#000000' );
+			$mobile_cart_color                   = responsive_prepare_css_value( 'responsive_mobile_cart_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_cart_color' ) );
 			$mobile_cart_hover_color             = responsive_prepare_css_value( 'responsive_mobile_cart_hover_color', '#000000' );
 			$mobile_header_woo_cart_border_width = get_theme_mod( 'responsive_mobile_cart_border_width', 1 );
 			$mobile_cart_top_left_radius         = absint( get_theme_mod( 'responsive_mobile_cart_radius_mobile_top_left_radius', 0 ) );
@@ -16500,20 +16536,20 @@ function responsive_customizer_styles() {
 			$mobile_cart_bottom_left_radius      = absint( get_theme_mod( 'responsive_mobile_cart_radius_mobile_bottom_left_radius', 0 ) );
 
 
-		$mobile_cart_count_color               			  = responsive_prepare_css_value( 'responsive_mobile_cart_count_color', '#000' );
+		$mobile_cart_count_color               			  = responsive_prepare_css_value( 'responsive_mobile_cart_count_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_cart_count_color' ) );
 		$mobile_cart_count_hover_color         			  = responsive_prepare_css_value( 'responsive_mobile_cart_count_hover_color', '#000' );
-		$mobile_cart_color                      			  = responsive_prepare_css_value( 'responsive_mobile_cart_color', '#333333' );
+		$mobile_cart_color                      			  = responsive_prepare_css_value( 'responsive_mobile_cart_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_cart_color' ) );
 		$mobile_cart_hover_color                 			  = responsive_prepare_css_value( 'responsive_mobile_cart_hover_color', '#333333' );
 		$mobile_cart_icon_size                 			  = get_theme_mod( 'responsive_mobile_cart_icon_size', 20 );
-		$mobile_header_cart_button_color       			  = responsive_prepare_css_value( 'responsive_mobile_header_cart_button_color', '#10659C' );
+		$mobile_header_cart_button_color       			  = responsive_prepare_css_value( 'responsive_mobile_header_cart_button_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_header_cart_button_color' ) );
 		$mobile_header_cart_button_hover_color 			  = responsive_prepare_css_value( 'responsive_mobile_header_cart_button_hover_color' );
-		$mobile_header_cart_button_text_color                = responsive_prepare_css_value( 'responsive_mobile_header_cart_button_text_color', '#ffffff' );
+		$mobile_header_cart_button_text_color                = responsive_prepare_css_value( 'responsive_mobile_header_cart_button_text_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_header_cart_button_text_color' ) );
 		$mobile_header_cart_button_text_hover_color          = responsive_prepare_css_value( 'responsive_mobile_header_cart_button_text_hover_color', '#ffffff' );
-		$mobile_header_cart_checkout_button_color            = responsive_prepare_css_value( 'responsive_mobile_header_cart_checkout_button_color', '#0066CC' );
+		$mobile_header_cart_checkout_button_color            = responsive_prepare_css_value( 'responsive_mobile_header_cart_checkout_button_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_header_cart_checkout_button_color' ) );
 		$mobile_header_cart_checkout_button_hover_color      = responsive_prepare_css_value( 'responsive_mobile_header_cart_checkout_button_hover_color' );
-		$mobile_header_cart_checkout_button_text_color       = responsive_prepare_css_value( 'responsive_mobile_header_cart_checkout_button_text_color', '#ffffff' );
+		$mobile_header_cart_checkout_button_text_color       = responsive_prepare_css_value( 'responsive_mobile_header_cart_checkout_button_text_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_header_cart_checkout_button_text_color' ) );
 		$mobile_header_cart_checkout_button_text_hover_color = responsive_prepare_css_value( 'responsive_mobile_header_cart_checkout_button_text_hover_color', '#ffffff' );
-		$mobile_header_cart_tray_bg_color                    = responsive_prepare_css_value( 'responsive_mobile_header_cart_tray_bg_color', '#ffffff' );
+		$mobile_header_cart_tray_bg_color                    = responsive_prepare_css_value( 'responsive_mobile_header_cart_tray_bg_color', Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_header_cart_tray_bg_color' ) );
 		$mobile_header_cart_tray_bg_hover_color              = responsive_prepare_css_value( 'responsive_mobile_header_cart_tray_bg_hover_color', '#ffffff' );
 		$mobile_header_cart_tray_link_color                  = responsive_prepare_css_value( 'responsive_mobile_header_cart_tray_link_color', '#333333' );
 		$mobile_header_cart_tray_link_hover_color            = responsive_prepare_css_value( 'responsive_mobile_header_cart_tray_link_hover_color', '#333333' );
@@ -16873,25 +16909,25 @@ function responsive_customizer_styles() {
 			$mobile_right_radius                   = get_theme_mod( 'responsive_popup_radius_mobile_right_padding', '5' );
 			$mobile_bottom_radius                  = get_theme_mod( 'responsive_popup_radius_mobile_bottom_padding', '5' );
 			$mobile_left_radius                    = get_theme_mod( 'responsive_popup_radius_mobile_left_padding', '5' );
-			$popup_bg                              = responsive_prepare_css_value( 'responsive_popup_bg_color', '#ffffff' );
+			$popup_bg                              = responsive_prepare_css_value( 'responsive_popup_bg_color', 'palette4' );
 			$popup_overlay_color                   = responsive_prepare_css_value( 'responsive_popup_overlay_color', 'rgba(0,0,0,0.7)' );
-			$popup_checkmark_bg                    = responsive_prepare_css_value( 'responsive_popup_checkmark_bg_color', '#5bc142' );
+			$popup_checkmark_bg                    = responsive_prepare_css_value( 'responsive_popup_checkmark_bg_color', 'palette0' );
 			$popup_checkmark_color                 = responsive_prepare_css_value( 'responsive_popup_checkmark_color', '#ffffff' );
-			$popup_title_color                     = responsive_prepare_css_value( 'responsive_popup_title_color', '#333333' );
+			$popup_title_color                     = responsive_prepare_css_value( 'responsive_popup_title_color', 'palette2' );
 			$popup_content_color                   = responsive_prepare_css_value( 'responsive_popup_content_color', '#777777' );
-			$popup_continue_btn_bg                 = responsive_prepare_css_value( 'responsive_popup_continue_btn_bg_color', '#0066CC' );
-			$popup_continue_btn_color              = responsive_prepare_css_value( 'responsive_popup_continue_btn_color', '#ffffff' );
-			$popup_continue_btn_border_color       = responsive_prepare_css_value( 'responsive_popup_continue_btn_border_color', '#10659C' );
-			$popup_continue_btn_hover_bg           = responsive_prepare_css_value( 'responsive_popup_continue_btn_hover_bg_color', '#10659C' );
-			$popup_continue_btn_hover_color        = responsive_prepare_css_value( 'responsive_popup_continue_btn_hover_color', '#ffffff' );
-			$popup_continue_btn_hover_border_color = responsive_prepare_css_value( 'responsive_popup_continue_btn_hover_border_color', '#10659C' );
-			$popup_cart_btn_bg                     = responsive_prepare_css_value( 'responsive_popup_cart_btn_bg_color', '#0066CC' );
-			$popup_cart_btn_color                  = responsive_prepare_css_value( 'responsive_popup_cart_btn_color', '#ffffff' );
-			$popup_cart_btn_border_color           = responsive_prepare_css_value( 'responsive_popup_cart_btn_border_color', '#10659C' );
-			$popup_cart_btn_hover_bg               = responsive_prepare_css_value( 'responsive_popup_cart_btn_hover_bg_color', '#10659C' );
-			$popup_cart_btn_hover_color            = responsive_prepare_css_value( 'responsive_popup_cart_btn_hover_color', '#ffffff' );
-			$popup_cart_btn_hover_border_color     = responsive_prepare_css_value( 'responsive_popup_cart_btn_hover_border_color', '#10659C' );
-			$popup_text_color                      = responsive_prepare_css_value( 'responsive_popup_text_color', '#777777' );
+			$popup_continue_btn_bg                 = responsive_prepare_css_value( 'responsive_popup_continue_btn_bg_color', 'palette0' );
+			$popup_continue_btn_color              = responsive_prepare_css_value( 'responsive_popup_continue_btn_color', 'palette4' );
+			$popup_continue_btn_border_color       = responsive_prepare_css_value( 'responsive_popup_continue_btn_border_color', 'palette7' );
+			$popup_continue_btn_hover_bg           = responsive_prepare_css_value( 'responsive_popup_continue_btn_hover_bg_color', 'palette1' );
+			$popup_continue_btn_hover_color        = responsive_prepare_css_value( 'responsive_popup_continue_btn_hover_color', 'palette4' );
+			$popup_continue_btn_hover_border_color = responsive_prepare_css_value( 'responsive_popup_continue_btn_hover_border_color', 'palette7' );
+			$popup_cart_btn_bg                     = responsive_prepare_css_value( 'responsive_popup_cart_btn_bg_color', 'palette0' );
+			$popup_cart_btn_color                  = responsive_prepare_css_value( 'responsive_popup_cart_btn_color', 'palette4' );
+			$popup_cart_btn_border_color           = responsive_prepare_css_value( 'responsive_popup_cart_btn_border_color', 'palette7' );
+			$popup_cart_btn_hover_bg               = responsive_prepare_css_value( 'responsive_popup_cart_btn_hover_bg_color', 'palette1' );
+			$popup_cart_btn_hover_color            = responsive_prepare_css_value( 'responsive_popup_cart_btn_hover_color', 'palette4' );
+			$popup_cart_btn_hover_border_color     = responsive_prepare_css_value( 'responsive_popup_cart_btn_hover_border_color', 'palette7' );
+			$popup_text_color                      = responsive_prepare_css_value( 'responsive_popup_text_color', 'palette4' );
 
 			// Popup width.
 			if ( ! empty( $popup_width ) && '600' !== $popup_width ) {

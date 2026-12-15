@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Define constants.
  */
-define( 'RESPONSIVE_THEME_VERSION', '6.5.4' );
+define( 'RESPONSIVE_THEME_VERSION', '6.5.5' );
 define( 'RESPONSIVE_THEME_DIR', trailingslashit( get_template_directory() ) );
 define( 'RESPONSIVE_THEME_URI', trailingslashit( esc_url( get_template_directory_uri() ) ) );
 define( 'RESPONSIVE_PRO_OLDER_VERSION_CHECK', '2.4.2' );
@@ -4148,5 +4148,104 @@ if ( ! function_exists( 'responsive_theme_background_updater_color_defaults_6_5_
 		}
 
 		update_option( 'responsive_color_defaults_6_5_3_done', true );
+	}
+}
+
+if ( ! function_exists( 'responsive_theme_background_updater_color_defaults_6_5_5' ) ) {
+	/**
+	 * Handle backward compatibility for the color defaults missed by the 6.5.3 update.
+	 *
+	 * Footer text/link colors, the Title Area heading and description colors, the footer copyright
+	 * hover color, the footer column borders, the heading colors (H1-H6), the Shop title color,
+	 * the single post and Title Area colors, the cart checkout button text, the shop product
+	 * background, the breadcrumb separator color and the comments border color got new defaults. Any of these that was never saved (theme_mod not set) used to render the
+	 * old default, so the old default is saved for those settings. Settings the user already saved
+	 * are left untouched.
+	 *
+	 * @since 6.5.5
+	 * @return void
+	 */
+	function responsive_theme_background_updater_color_defaults_6_5_5() {
+
+		if ( get_option( 'responsive_color_defaults_6_5_5_done' ) ) {
+			return;
+		}
+
+		// Theme mod => previous default.
+		$old_defaults = array(
+			// Footer layout colors.
+			'responsive_footer_text_color'                => '#333333',
+			'responsive_footer_links_color'               => '#0066CC',
+			'responsive_footer_links_hover_color'         => '#ffffff',
+			'responsive_footer_copyright_text_color_hover' => '#333333',
+
+			// Title area.
+			'responsive_content_header_heading_color'     => '#404040',
+			'responsive_content_header_description_color' => '#404040',
+
+			// Headings used to follow the global headings color, and the Shop title the H1 color.
+			'responsive_h1_text_color'                    => 'headings-color',
+			'responsive_h2_text_color'                    => 'headings-color',
+			'responsive_h3_text_color'                    => 'headings-color',
+			'responsive_h4_text_color'                    => 'headings-color',
+			'responsive_h5_text_color'                    => 'headings-color',
+			'responsive_h6_text_color'                    => 'headings-color',
+			'responsive_shop_title_color'                 => 'h1-color',
+
+			// Footer column borders and the primary row bottom border.
+			'responsive_footer_above_column_border_color'   => '#FFFFFF',
+			'responsive_footer_below_column_border_color'   => '#D4D4D4',
+			'responsive_footer_primary_column_border_color' => '#aaaaaa',
+			'responsive_footer_primary_row_bottom_border_color' => '#aaaaaa',
+
+			// Title area, single post, blog and cart.
+			'responsive_page_title_area_title_color'      => 'h1-color',
+			'responsive_single_blog_post_title_color'     => 'h1-color',
+			'responsive_single_blog_post_text_color'      => 'palette2',
+			'responsive_blog_post_link_color'             => 'palette0',
+			'responsive_cart_checkout_button_text_color'  => 'palette4',
+
+			// Boxed shop product cards used to always get a white background.
+			'responsive_shop_product_background_color'    => '#ffffff',
+
+			// Breadcrumb separator used to default to black.
+			'responsive_breadcrumb_separator_color'       => '#000000',
+
+			// Comments border used to have no color.
+			'responsive_comments_border_color_color'      => '',
+			// search widget bg color
+			'responsive_header_search_background_color'   => '#FFFFFF',
+			'responsive_header_search_background_hover_color' => '#FFFFFF',
+
+			// form fields
+			'responsive_inputs_background_color' => '#FFFFFF',
+			'responsive_inputs_text_color' 		 => '#404040',
+			'responsive_label_color'			 => '#404040'
+		);
+
+		foreach ( $old_defaults as $setting => $old_default ) {
+			if ( false === get_theme_mod( $setting, false ) ) {
+				set_theme_mod( $setting, $old_default );
+			}
+		}
+
+		/*
+		 * The single product and product catalog Product Title, Product Price and Product Content font colors now default
+		 * to palette2. They used to print no color of their own (the old default was never output), so
+		 * the text kept the color from the theme styles. A saved blank color keeps that for anyone who
+		 * never set one.
+		 */
+		foreach ( array( 'single_product_title_shop_typography', 'single_product_price_shop_typography', 'single_product_content_shop_typography', 'product_title_shop_typography', 'product_price_shop_typography', 'product_content_shop_typography' ) as $typography_mod ) {
+			$typography = get_theme_mod( $typography_mod, array() );
+			if ( ! is_array( $typography ) ) {
+				continue;
+			}
+			if ( ! array_key_exists( 'color', $typography ) ) {
+				$typography['color'] = '';
+				set_theme_mod( $typography_mod, $typography );
+			}
+		}
+
+		update_option( 'responsive_color_defaults_6_5_5_done', true );
 	}
 }

@@ -48,7 +48,7 @@ if ( ! class_exists( 'Responsive_Sidebar_Colors_Customizer' ) ) :
 
 			// Text Color.
 			$sidebar_text_color_label = __( 'Text Color', 'responsive' );
-			responsive_color_control( $wp_customize, 'sidebar_text', $sidebar_text_color_label, 'responsive_sidebar', 30, Responsive\Core\get_responsive_customizer_defaults( 'responsive_body_text_color' ) );
+			responsive_color_control( $wp_customize, 'sidebar_text', $sidebar_text_color_label, 'responsive_sidebar', 30, Responsive\Core\get_responsive_customizer_defaults( 'responsive_sidebar_text_color' ) );
 
 			responsive_horizontal_separator_control($wp_customize, 'sidebar_text_separator', 1, 'responsive_sidebar', 32, 1, );
 

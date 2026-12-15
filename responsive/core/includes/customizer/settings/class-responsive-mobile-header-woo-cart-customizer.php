@@ -285,43 +285,43 @@ if ( class_exists( 'WooCommerce' ) ) {
 				
 				// Cart Icon Color.
 				$mobile_cart_color_label = __( 'Cart Color', 'responsive' );
-				responsive_color_control( $wp_customize, 'mobile_cart', $mobile_cart_color_label, 'responsive_mobile_header_woo_cart', 120, '#000000', null, '');
+				responsive_color_control( $wp_customize, 'mobile_cart', $mobile_cart_color_label, 'responsive_mobile_header_woo_cart', 120, Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_cart_color' ), null, '');
 
 				// Count color.
 				$count_color_label = __( 'Count Color', 'responsive' );
-				responsive_color_control( $wp_customize, 'mobile_cart_count', $count_color_label, 'responsive_mobile_header_woo_cart', 130, '#000000', null, '' );
+				responsive_color_control( $wp_customize, 'mobile_cart_count', $count_color_label, 'responsive_mobile_header_woo_cart', 130, Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_cart_count_color' ), null, '' );
 
 				// Cart Button colors.
 				$cart_button_separator = esc_html__( 'Cart Button', 'responsive' );
 				responsive_separator_control( $wp_customize, 'mobile_header_woo_cart_button_separator', $cart_button_separator, 'responsive_mobile_header_woo_cart', 170 );
 
 				$cart_button_label = __( 'Background Color', 'responsive' );
-				responsive_color_control( $wp_customize, 'mobile_header_cart_button', $cart_button_label, 'responsive_mobile_header_woo_cart', 180, '#10659C', null, '');
+				responsive_color_control( $wp_customize, 'mobile_header_cart_button', $cart_button_label, 'responsive_mobile_header_woo_cart', 180, Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_header_cart_button_color' ), null, '');
 
 				responsive_horizontal_separator_control( $wp_customize, 'mobile_header_woo_cart_separator_9', 1, 'responsive_mobile_header_woo_cart', 185, 1, );
 
 				// Button Text.
 				$cart_button_text_label = __( 'Text Color', 'responsive' );
-				responsive_color_control( $wp_customize, 'mobile_header_cart_button_text', $cart_button_text_label, 'responsive_mobile_header_woo_cart', 190, '#ffffff', null, '' );
+				responsive_color_control( $wp_customize, 'mobile_header_cart_button_text', $cart_button_text_label, 'responsive_mobile_header_woo_cart', 190, Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_header_cart_button_text_color' ), null, '' );
 
 				// Checkout Button colors.
 				$cart_checkout_button_separator = esc_html__( 'Checkout Button', 'responsive' );
 				responsive_separator_control( $wp_customize, 'mobile_header_cart_checkout_button_separator', $cart_checkout_button_separator, 'responsive_mobile_header_woo_cart', 200 );
 
 				$cart_checkout_button_label = __( 'Background Color', 'responsive' );
-				responsive_color_control( $wp_customize, 'mobile_header_cart_checkout_button', $cart_checkout_button_label, 'responsive_mobile_header_woo_cart', 210, '#0066CC', null, '' );
+				responsive_color_control( $wp_customize, 'mobile_header_cart_checkout_button', $cart_checkout_button_label, 'responsive_mobile_header_woo_cart', 210, Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_header_cart_checkout_button_color' ), null, '' );
 
 				responsive_horizontal_separator_control( $wp_customize, 'mobile_header_woo_cart_separator_11', 1, 'responsive_mobile_header_woo_cart', 215, 1, );
 
 				$cart_checkout_button_text_label = __( 'Text Color', 'responsive' );
-				responsive_color_control( $wp_customize, 'mobile_header_cart_checkout_button_text', $cart_checkout_button_text_label, 'responsive_mobile_header_woo_cart', 220, '#ffffff', null, '' );
+				responsive_color_control( $wp_customize, 'mobile_header_cart_checkout_button_text', $cart_checkout_button_text_label, 'responsive_mobile_header_woo_cart', 220, Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_header_cart_checkout_button_text_color' ), null, '' );
 
 				// Cart Tray.
 				$cart_tray_separator = esc_html__( 'Cart Tray', 'responsive' );
 				responsive_separator_control( $wp_customize, 'mobile_header_cart_tray_separator', $cart_tray_separator, 'responsive_mobile_header_woo_cart', 240 );
 
 				$cart_tray_bg_label = __( 'Background Color', 'responsive' );
-				responsive_color_control( $wp_customize, 'mobile_header_cart_tray_bg', $cart_tray_bg_label, 'responsive_mobile_header_woo_cart', 250, '#FFFFFF', null, '' );
+				responsive_color_control( $wp_customize, 'mobile_header_cart_tray_bg', $cart_tray_bg_label, 'responsive_mobile_header_woo_cart', 250, Responsive\Core\get_responsive_customizer_defaults( 'responsive_mobile_header_cart_tray_bg_color' ), null, '' );
 
 				responsive_horizontal_separator_control( $wp_customize, 'mobile_header_woo_cart_separator_13', 1, 'responsive_mobile_header_woo_cart', 255, 1, );
 

@@ -8,6 +8,20 @@
 
     // Declare vars
     var api = wp.customize;
+
+    // Global palette values (paletteN and the named global colors) are CSS variables, not colors.
+    function toCssColor( color ) {
+        if ( typeof color !== 'string' ) {
+            return color;
+        }
+        color = color.trim();
+        if ( /^palette\d+$/.test( color ) || /(headings-color|site-background|box-background|h1-color|footer-text-color|footer-links-color|footer-links-hover-color|breadcrumb|meta-text-color)/.test( color ) ) {
+            if ( color.indexOf( 'var(' ) === -1 ) {
+                return 'var(--responsive-global-' + color + ')';
+            }
+        }
+        return color;
+    }
     /******** TYPOGRAPHY OPTIONS LOOP *********/
     api("single_product_title_shop_typography[font-family]", function ($swipe) {
         $swipe.bind(function (pair) {
@@ -92,7 +106,7 @@
             jQuery( 'style.customizer-typography-single_product_title-color' ).remove();
             jQuery( 'head' ).append(
                 '<style class="customizer-typography-single_product_title-color">'
-                + '.single-product div.product .entry-title:not(.site-content-header .entry-title):not(.responsive-single-product-entry-banner .entry-title){ color:' + dataAndEvents +';}'
+                + '.single-product div.product .entry-title:not(.site-content-header .entry-title):not(.responsive-single-product-entry-banner .entry-title){ color:' + toCssColor( dataAndEvents ) +';}'
                 + '</style>'
             );
 
@@ -250,7 +264,7 @@
             jQuery( 'style.customizer-typography-single_product_price-color' ).remove();
             jQuery( 'head' ).append(
                 '<style class="customizer-typography-single_product_price-color">'
-                + '.single-product div.product p.price,.single-product div.product p.price ins{ color:' + dataAndEvents +';}'
+                + '.single-product div.product p.price,.single-product div.product p.price ins{ color:' + toCssColor( dataAndEvents ) +';}'
                 + '</style>'
             );
 
@@ -408,7 +422,7 @@
             jQuery( 'style.customizer-typography-single_product_content-color' ).remove();
             jQuery( 'head' ).append(
                 '<style class="customizer-typography-single_product_content-color">'
-                + '.single-product p:not(.site-content-header p):not(.responsive-single-product-entry-banner p){ color:' + dataAndEvents +';}'
+                + '.single-product p:not(.site-content-header p):not(.responsive-single-product-entry-banner p){ color:' + toCssColor( dataAndEvents ) +';}'
                 + '</style>'
             );
 
@@ -566,7 +580,7 @@
             jQuery( 'style.customizer-typography-single_product_page_breadcrumb-color' ).remove();
             jQuery( 'head' ).append(
                 '<style class="customizer-typography-single_product_page_breadcrumb-color">'
-                + '.single-product .woocommerce-breadcrumb:not(.site-content-header .woocommerce-breadcrumb):not(.responsive-single-product-entry-banner .woocommerce-breadcrumb),  .single-product .woocommerce-breadcrumb:not(.site-content-header .woocommerce-breadcrumb):not(.responsive-single-product-entry-banner .woocommerce-breadcrumb) a{ color:' + dataAndEvents +';}'
+                + '.single-product .woocommerce-breadcrumb:not(.site-content-header .woocommerce-breadcrumb):not(.responsive-single-product-entry-banner .woocommerce-breadcrumb),  .single-product .woocommerce-breadcrumb:not(.site-content-header .woocommerce-breadcrumb):not(.responsive-single-product-entry-banner .woocommerce-breadcrumb) a{ color:' + toCssColor( dataAndEvents ) +';}'
                 + '</style>'
             );
 
@@ -724,7 +738,7 @@
             jQuery( 'style.customizer-typography-product_title-color' ).remove();
             jQuery( 'head' ).append(
                 '<style class="customizer-typography-product_title-color">'
-                + '.woocommerce ul.products li.product .woocommerce-loop-product__title, .woocommerce-page ul.products li.product .woocommerce-loop-product__title{ color:' + dataAndEvents +';}'
+                + '.woocommerce ul.products li.product .woocommerce-loop-product__title, .woocommerce-page ul.products li.product .woocommerce-loop-product__title{ color:' + toCssColor( dataAndEvents ) +';}'
                 + '</style>'
             );
 
@@ -882,7 +896,7 @@
             jQuery( 'style.customizer-typography-product_price-color' ).remove();
             jQuery( 'head' ).append(
                 '<style class="customizer-typography-product_price-color">'
-                + '.woocommerce ul.products li.product .price, .woocommerce-page ul.products li.product .price{ color:' + dataAndEvents +';}'
+                + '.woocommerce ul.products li.product .price, .woocommerce-page ul.products li.product .price{ color:' + toCssColor( dataAndEvents ) +';}'
                 + '</style>'
             );
 
@@ -1040,7 +1054,7 @@
             jQuery( 'style.customizer-typography-shop_page_title-color' ).remove();
             jQuery( 'head' ).append(
                 '<style class="customizer-typography-shop_page_title-color">'
-                + '.woocommerce-products-header h1, .woocommerce-products-header .woocommerce-products-header__title{ color:' + dataAndEvents +';}'
+                + '.woocommerce-products-header h1, .woocommerce-products-header .woocommerce-products-header__title{ color:' + toCssColor( dataAndEvents ) +';}'
                 + '</style>'
             );
 
@@ -1198,7 +1212,7 @@
             jQuery( 'style.customizer-typography-product_content-color' ).remove();
             jQuery( 'head' ).append(
                 '<style class="customizer-typography-product_content-color">'
-                + '.responsive-shop-summary-wrap p{ color:' + dataAndEvents +';}'
+                + '.responsive-shop-summary-wrap p{ color:' + toCssColor( dataAndEvents ) +';}'
                 + '</style>'
             );
 

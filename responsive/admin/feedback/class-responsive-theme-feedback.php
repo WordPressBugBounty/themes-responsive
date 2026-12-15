@@ -1,25 +1,6 @@
 <?php
 /**
  * Responsive Theme — Feedback Popup.
- *
- * Asks a single open-ended question when an administrator visits
- * Appearance > Themes > Add New Theme while Responsive (or a Responsive child
- * theme) is active. Built to the "Responsive Theme Feedback Popup" requirement
- * document (FP-01 to FP-05).
- *
- * Two display modes (see DISPLAY below):
- * - 'popup'  : Neve-style panel docked to the bottom-right corner (default).
- * - 'notice' : the same question inside a standard, dismissible WordPress admin
- *              notice printed on the admin_notices hook. Use this if the
- *              WordPress.org Theme Review Team asks for core notice UI.
- *
- * WordPress.org theme guideline notes:
- * - Nothing is emailed unless the user types an answer and clicks "Send".
- * - The popup tells the user exactly what the email contains before they send it.
- * - The website address is added to the email only if the user ticks "Include my website address" (unchecked by default).
- * - It is non-blocking, loads only on Add New Theme, and only for users who can install themes.
- * - It never shows again after Send, and by default never again after Skip/dismiss.
- *
  * @package Responsive
  */
 
@@ -193,11 +174,6 @@ JS;
 			return 'notice' === $mode ? 'notice' : 'popup';
 		}
 
-		/**
-		 * FP-01 / FP-05: whether the question should show for the current user.
-		 *
-		 * @return bool
-		 */
 		private static function should_show() {
 			// Responsive (parent or child theme) must be the active theme.
 			if ( 'responsive' !== get_template() ) {
@@ -283,11 +259,6 @@ JS;
 			return is_plugin_active( 'responsive-add-ons/responsive-add-ons.php' ) || class_exists( 'Responsive_Add_Ons' );
 		}
 
-		/**
-		 * FP-03: inbox that receives the feedback email.
-		 *
-		 * @return string
-		 */
 		private static function recipient() {
 			/**
 			 * Filter the inbox that receives feedback emails.
@@ -320,9 +291,20 @@ JS;
 					'ajaxUrl'      => admin_url( 'admin-ajax.php' ),
 					'action'       => self::ACTION,
 					'nonce'        => wp_create_nonce( self::ACTION ),
-					'dismissAfter' => 3000, // FP-03: thank-you message auto-dismisses after 3 seconds.
+					'dismissAfter' => 3000,
 				)
 			);
+		}
+
+		/**
+		 * Email address prefilled on screen 2: the site administrator email.
+		 *
+		 * @return string
+		 */
+		private static function default_email() {
+			$email = (string) get_option( 'admin_email', '' );
+
+			return is_email( $email ) ? $email : '';
 		}
 
 		/**
@@ -355,23 +337,37 @@ JS;
 			<?php
 		}
 
-		/**
-		 * FP-02: shared form markup with the approved copy.
-		 */
 		private static function render_inner() {
 			$privacy_url = (string) apply_filters( 'responsive_theme_feedback_privacy_url', 'https://cyberchimps.com/privacy-policy/' );
 			?>
 			<form class="rtf-form" id="rtf-form" novalidate>
 				<h2 id="rtf-heading"><?php esc_html_e( 'Switching from Responsive Theme?', 'responsive' ); ?></h2>
-				<p id="rtf-subtext" class="rtf-subtext"><?php esc_html_e( 'It takes only 20 seconds. We\'d genuinely like to understand what\'s making you consider another theme.', 'responsive' ); ?></p>
 
+				<?php // Screen 1: the open-ended question. ?>
+				<div class="rtf-step" data-rtf-step="1">
+					<p id="rtf-subtext" class="rtf-subtext"><?php esc_html_e( 'It takes only 20 seconds. We\'d genuinely like to understand what\'s making you consider another theme.', 'responsive' ); ?></p>
 
-				<label for="rtf-answer" class="screen-reader-text"><?php esc_html_e( 'Switching from Responsive Theme?', 'responsive' ); ?></label>
-				<textarea id="rtf-answer" name="details" rows="4" maxlength="1000" placeholder="<?php esc_attr_e( 'Tell us what\'s frustrating you, what isn\'t working, or what you wish we did better.', 'responsive' ); ?>"></textarea>
+					<label for="rtf-answer" class="screen-reader-text"><?php esc_html_e( 'Switching from Responsive Theme?', 'responsive' ); ?></label>
+					<textarea id="rtf-answer" name="details" rows="4" maxlength="1000" placeholder="<?php esc_attr_e( 'Tell us what\'s frustrating you, what isn\'t working, or what you wish we did better.', 'responsive' ); ?>"></textarea>
 
-				<div class="rtf-actions">
-					<button type="button" class="rtf-skip" data-rtf-skip><?php esc_html_e( 'Skip', 'responsive' ); ?></button>
-					<button type="submit" class="button button-primary" data-rtf-send disabled><?php esc_html_e( 'Send Feedback', 'responsive' ); ?></button>
+					<div class="rtf-actions">
+						<button type="button" class="rtf-skip" data-rtf-skip><?php esc_html_e( 'Skip', 'responsive' ); ?></button>
+						<button type="submit" class="button button-primary" data-rtf-continue disabled><?php esc_html_e( 'Continue', 'responsive' ); ?></button>
+					</div>
+				</div>
+
+				<?php // Screen 2: offer help. Shown after Continue; either button sends the feedback email. ?>
+				<div class="rtf-step" data-rtf-step="2" hidden>
+					<p id="rtf-subtext-2" class="rtf-subtext"><?php esc_html_e( 'Do you want us to fix this issue for you?', 'responsive' ); ?></p>
+
+					<label for="rtf-email" class="screen-reader-text"><?php esc_html_e( 'Your email address', 'responsive' ); ?></label>
+					<input type="email" id="rtf-email" class="rtf-email" name="email" autocomplete="email" maxlength="254" value="<?php echo esc_attr( self::default_email() ); ?>" placeholder="<?php esc_attr_e( 'Your email address', 'responsive' ); ?>" />
+					<p class="rtf-error" role="alert" hidden><?php esc_html_e( 'Please enter a valid email address.', 'responsive' ); ?></p>
+
+					<div class="rtf-actions">
+						<button type="button" class="button button-primary" data-rtf-yes><?php esc_html_e( 'Yes, help me fix this', 'responsive' ); ?></button>
+						<button type="button" class="rtf-skip" data-rtf-no><?php esc_html_e( 'No thanks', 'responsive' ); ?></button>
+					</div>
 				</div>
 
 				<details class="rtf-privacy">
@@ -380,7 +376,7 @@ JS;
 						<?php
 						printf(
 							/* translators: %s: privacy policy link. */
-							esc_html__( 'When you click Send, only your answer is emailed to the Responsive support team. We don’t collect your website address or any other details, but the email is sent from your site, so its sender address may show your domain. %s', 'responsive' ),
+							esc_html__( 'Nothing is sent until you answer the last question. Your answer is then emailed to the Responsive support team. If you choose “Yes, help me fix this”, the email address you enter is included so we can contact you; if you choose “No thanks”, it is not. We don’t collect your website address or any other details, but the email is sent from your site, so its sender address may show your domain. %s', 'responsive' ),
 							'<a href="' . esc_url( $privacy_url ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Privacy policy', 'responsive' ) . '</a>'
 						);
 						?>
@@ -393,7 +389,7 @@ JS;
 		}
 
 		/**
-		 * FP-03 / FP-04 / FP-05: handle Send and Skip.
+		 * Handle the final answer (Yes / No on screen 2) and Skip.
 		 */
 		public static function handle_ajax() {
 			check_ajax_referer( self::ACTION, 'nonce' );
@@ -405,7 +401,7 @@ JS;
 			$type    = isset( $_POST['type'] ) ? sanitize_key( wp_unslash( $_POST['type'] ) ) : 'skip';
 			$user_id = get_current_user_id();
 
-			// FP-04: Skip (or dismissing the notice) records the skip and submits nothing.
+			// Skip (or dismissing the notice) records the skip and submits nothing.
 			if ( 'send' !== $type ) {
 				update_user_meta( $user_id, self::META_KEY, array( 'status' => 'skipped', 'time' => time() ) );
 				wp_send_json_success();
@@ -421,12 +417,27 @@ JS;
 
 			update_user_meta( $user_id, self::META_KEY, array( 'status' => 'sent', 'time' => time() ) );
 
+			// Screen 2: "Yes, help me fix this" sends help=1. Only then is the email address used.
+			$wants_help = isset( $_POST['help'] ) && '1' === sanitize_key( wp_unslash( $_POST['help'] ) );
+			$email      = '';
+
+			if ( $wants_help && isset( $_POST['email'] ) ) {
+				$email = sanitize_email( wp_unslash( $_POST['email'] ) );
+				// An invalid address is dropped rather than losing the feedback itself.
+				if ( ! is_email( $email ) ) {
+					$email = '';
+				}
+			}
+
 			$payload = array(
-				'details' => $details,
-				//'version' => wp_get_theme( get_template() )->get( 'Version' ),
+				'details'    => $details,
+				'wants_help' => $wants_help,
 			);
 
-			// Website address only with explicit opt-in (checkbox is unchecked by default).
+			if ( '' !== $email ) {
+				$payload['email'] = $email;
+			}
+
 			if ( isset( $_POST['include_url'] ) && '1' === sanitize_key( wp_unslash( $_POST['include_url'] ) ) ) {
 				$payload['site_url'] = esc_url_raw( home_url( '/' ) );
 			}
@@ -444,6 +455,12 @@ JS;
 			$body  = "New answer from the Responsive theme feedback popup (Add New Theme screen).\n\n";
 			$body .= "Question: One quick question\n\n";
 			$body .= "Answer:\n" . $payload['details'] . "\n\n";
+			$body .= 'Wants us to fix this issue: ' . ( $wants_help ? 'Yes' : 'No' ) . "\n";
+
+			// The email address is captured only when the user clicked "Yes, help me fix this".
+			if ( '' !== $email ) {
+				$body .= 'Contact email: ' . $email . "\n";
+			}
 
 			// Fail silently: the user sees the thank-you message whether or not mail is delivered.
 			wp_mail( self::recipient(), $subject, $body, array( 'Content-Type: text/plain; charset=UTF-8' ) );

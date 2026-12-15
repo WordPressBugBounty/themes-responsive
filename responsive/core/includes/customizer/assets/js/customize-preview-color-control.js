@@ -230,6 +230,23 @@
                         'background-image': 'none',
                     });
                 }
+
+                // Page / single post / blog content have their own override controls (blank by default).
+                // When blank they inherit the box background, so follow it in the preview.
+                var inheritTargets = {
+                    'responsive_page_content_background_color': '.page:not(.front-page):not(.woocommerce-cart):not(.woocommerce-checkout):not(.page-template-gutenberg-fullwidth) .site-content .hentry, .page .site-content #comments, .page .site-content #comments .comment-respond',
+                    'responsive_single_blog_content_background_color': '.single.single-post .site-content .hentry:not(.responsive-related-single-post), .single.single-post .site-content #comments, .single.single-post .site-content #comments .comment-respond',
+                    'responsive_blog_content_background_color': '.blog:not(.custom-home-page-active) .site-content .hentry, .archive:not(.post-type-archive-product) .site-content .hentry, .search-results .site-content article.hentry'
+                };
+                $.each(inheritTargets, function (settingId, selector) {
+                    var setting = api(settingId);
+                    if (setting && ! setting.get()) {
+                        $(selector).css({
+                            'background': 'none',
+                            'background-color': color
+                        });
+                    }
+                });
             });
         }
     }
@@ -2425,8 +2442,12 @@
                 styleTag = $('<style id="responsive-live-preview"></style>').appendTo('head');
             }
             styleTag.html(
-                'li.product {' +
-                'background-color: ' + ( newval || 'transparent' ) + '!important;' +
+                // Same selectors as the frontend rule so this wins on specificity and source order.
+                '.responsive-site-style-boxed.woocommerce.archive:not(.single-product) ul.products li.product,' +
+                '.responsive-site-style-boxed.woocommerce-page.archive:not(.single-product) ul.products li.product,' +
+                '.responsive-site-style-boxed ul.products li.product,' +
+                'body ul.products li.product {' +
+                'background-color: ' + ( newval || 'var(--responsive-global-box-background)' ) + ';' +
                 '}'
             );  
         });
@@ -2439,7 +2460,8 @@
             if ( typeof newval === 'string' && !newval.includes('var(') && (newval && (newval.includes('palette') || newval.includes('site-background'))) ) {
                 newval = 'var(--responsive-global-' + newval + ')';
             }
-            $('body.archive.woocommerce, body.archive.woocommerce-page, body.woocommerce-shop').css('background-color', newval);
+            // Blank (reset) falls back to the default site background variable.
+            $('body.archive.woocommerce, body.archive.woocommerce-page, body.woocommerce-shop').css('background-color', newval || 'var(--responsive-global-site-background)');
         });
     });
 
@@ -3359,7 +3381,7 @@
     //Hover Colors
 
     //Links Hover Color
-    $("a").not('.responsive-social-icon-anchor').not('.woocommerce-tabs ul.tabs li a').not('.secondary-navigation a').not('.responsive-single-related-posts-container a').not('.widget-area .widget-wrapper a').not('.footer-widget-area .footer-widget-wrapper a').not('.footer-navigation #footer-menu li a').not('.responsive-header-button').not('.responsive-header-html a, .responsive-mobile-header-html a').not('.post-meta a').not('.link-style-color-underline .entry-content a').not('.link-style-offset-background .entry-content a').not('h1 a, h2 a,h3 a,h4 a,h5 a,h6 a').not('.breadcrumbs a').not('.comments-area .reply a').not('.read-more .more-link').not('footer.comment-meta a, .commentlist .comment-content a').not('.button').not('.wp-block-button__link').not('.breadcrumb a').not('.site-header .responsive-header-html2 .responsive-header-html2-inner a').not('.site-header .responsive-header-html .responsive-header-html-inner a').not('.site-footer .responsive-footer-html .responsive-footer-html-inner a').not('.site-footer .responsive-footer-html2 .responsive-footer-html2-inner a').not('.woocommerce.archive .site-content-header a, .woocommerce-shop .site-content-header a, .responsive-shop-entry-banner a, .single-product .site-content-header a, .single-product .responsive-single-product-entry-banner a').not('#off-canvas-menu a, #off-canvas-site-navigation .menu a, .off-canvas-widget-area a, .off-canvas-navigation a, .responsive-off-canvas-panel a, .off_canvas_filter_btn').hover(
+    $("a").not('.responsive-social-icon-anchor').not('.woocommerce-tabs ul.tabs li a').not('.secondary-navigation a').not('.responsive-single-related-posts-container a').not('.widget-area .widget-wrapper a').not('.footer-widget-area .footer-widget-wrapper a').not('.footer-navigation #footer-menu li a').not('.responsive-header-button').not('.responsive-header-html a, .responsive-mobile-header-html a').not('.post-meta a').not('.link-style-color-underline .entry-content a').not('.link-style-offset-background .entry-content a').not('h1 a, h2 a,h3 a,h4 a,h5 a,h6 a').not('.breadcrumbs a').not('.comments-area .reply a').not('.read-more .more-link').not('footer.comment-meta a, .commentlist .comment-content a').not('.button').not('.wp-block-button__link').not('.breadcrumb a').not('.site-header .responsive-header-html2 .responsive-header-html2-inner a').not('.site-header .responsive-header-html .responsive-header-html-inner a').not('.site-footer .responsive-footer-html .responsive-footer-html-inner a').not('.site-footer .responsive-footer-html2 .responsive-footer-html2-inner a').not('.page .entry-header a, .responsive-single-entry-banner .container a').not('.woocommerce.archive .site-content-header a, .woocommerce-shop .site-content-header a, .responsive-shop-entry-banner a, .single-product .site-content-header a, .single-product .responsive-single-product-entry-banner a').not('#off-canvas-menu a, #off-canvas-site-navigation .menu a, .off-canvas-widget-area a, .off-canvas-navigation a, .responsive-off-canvas-panel a, .off_canvas_filter_btn').hover(
         function() {
             const linkHoverColor = processThemeSettingForCSS('responsive_link_hover_color');
             $(this).css("color", linkHoverColor);
@@ -7456,6 +7478,10 @@ api( 'responsive_sticky_header_site_title_color', function( value ) {
     api( 'responsive_blog_site_background_color', function( value ) {
         value.bind( function( newval ) {
             newval = responsivePaletteToVar( newval );
+            // Blank (reset) means the parent Site Background applies.
+            if ( ! newval ) {
+                newval = 'var(--responsive-global-site-background)';
+            }
             $( 'body.blog, body.archive, body.search-results' ).css( 'background-color', newval );
         } );
     } );
@@ -7464,6 +7490,10 @@ api( 'responsive_sticky_header_site_title_color', function( value ) {
     api( 'responsive_blog_content_background_color', function( value ) {
         value.bind( function( newval ) {
             newval = responsivePaletteToVar( newval );
+            // Blank (reset) means the parent Container Background applies.
+            if ( ! newval ) {
+                newval = 'var(--responsive-global-box-background)';
+            }
             $(
                 '.blog:not(.custom-home-page-active) .site-content .hentry,' +
                 '.archive:not(.post-type-archive-product) .site-content .hentry,' +
@@ -7523,6 +7553,11 @@ api( 'responsive_sticky_header_site_title_color', function( value ) {
     api( 'responsive_page_site_background_color', function( value ) {
         value.bind( function( newval ) {
             newval = responsivePaletteToVar( newval );
+            // Blank (reset) means the parent Site Background applies. Clearing the inline style is not
+            // enough because the saved value is still in the stylesheet, so point to the parent variable.
+            if ( ! newval ) {
+                newval = 'var(--responsive-global-site-background)';
+            }
             $( 'body.page' ).css( 'background-color', newval );
         } );
     } );
@@ -7531,6 +7566,10 @@ api( 'responsive_sticky_header_site_title_color', function( value ) {
     api( 'responsive_single_blog_site_background_color', function( value ) {
         value.bind( function( newval ) {
             newval = responsivePaletteToVar( newval );
+            // Blank (reset) means the parent Site Background applies.
+            if ( ! newval ) {
+                newval = 'var(--responsive-global-site-background)';
+            }
             $( 'body.single-post' ).css( 'background-color', newval );
         } );
     } );
@@ -7539,6 +7578,10 @@ api( 'responsive_sticky_header_site_title_color', function( value ) {
     api( 'responsive_page_content_background_color', function( value ) {
         value.bind( function( newval ) {
             newval = responsivePaletteToVar( newval );
+            // Blank (reset) means the parent Container Background applies.
+            if ( ! newval ) {
+                newval = 'var(--responsive-global-box-background)';
+            }
             $(
                 '.page:not(.front-page):not(.woocommerce-cart):not(.woocommerce-checkout):not(.page-template-gutenberg-fullwidth) .site-content .hentry, .page .site-content #comments,.page .site-content #comments .comment-respond'
             ).css( 'background-color', newval );
@@ -7549,6 +7592,10 @@ api( 'responsive_sticky_header_site_title_color', function( value ) {
     api( 'responsive_single_blog_content_background_color', function( value ) {
         value.bind( function( newval ) {
             newval = responsivePaletteToVar( newval );
+            // Blank (reset) means the parent Container Background applies.
+            if ( ! newval ) {
+                newval = 'var(--responsive-global-box-background)';
+            }
             $(
                 '.single.single-post .site-content .hentry:not(.responsive-related-single-post),.single.single-post .site-content #comments, .single.single-post .site-content #comments .comment-respond'
             ).css( 'background-color', newval );
@@ -7595,7 +7642,7 @@ api( 'responsive_sticky_header_site_title_color', function( value ) {
         },
         function() {
             const baseColor = processThemeSettingForCSS('responsive_single_blog_post_link_color');
-            $(this).css('color', baseColor);
+            $(this).css('color', baseColor || '');
         }
     );
 
@@ -7629,7 +7676,7 @@ api( 'responsive_sticky_header_site_title_color', function( value ) {
         },
         function() {
             const baseColor = processThemeSettingForCSS('responsive_single_blog_post_breadcrumb_link_color');
-            $(this).css('color', baseColor);
+            $(this).css('color', baseColor || '');
         }
     );
 
@@ -8264,14 +8311,19 @@ api( 'responsive_sticky_header_site_title_color', function( value ) {
              if ( typeof newval === 'string' && !newval.includes('var(') && ( newval && newval.includes('palette') ) ) {
                     newval = 'var(--responsive-global-' + newval + ')';
             }
+            // Blank (reset / default) means the global meta color applies.
+            if ( ! newval ) {
+                newval = 'var(--responsive-global-meta-text-color)';
+            }
             var styleId = 'responsive-page-title-area-link-color-preview';
             $('#' + styleId).remove();
 
             if (newval) {
-                var selectors = '.page .entry-header a:not(.breadcrumbs *), .page .entry-header a *:not(.breadcrumbs *), .responsive-single-entry-banner .container a:not(.breadcrumbs *), .responsive-single-entry-banner .container a *:not(.breadcrumbs *), .page .comments-area .comment-metadata a';
+                // Exclude :hover so the hover color is not overridden by this !important rule.
+                var selectors = '.page .entry-header a:not(.breadcrumbs *):not(:hover), .page .entry-header a:not(:hover) *:not(.breadcrumbs *), .responsive-single-entry-banner .container a:not(.breadcrumbs *):not(:hover), .responsive-single-entry-banner .container a:not(:hover) *:not(.breadcrumbs *), .page .comments-area .comment-metadata a:not(:hover)';
                 jQuery('head').append(
                     '<style id="' + styleId + '">' +
-                    selectors + ' { color: ' + newval + '; }' +
+                    selectors + ' { color: ' + newval + ' !important; }' +
                     '</style>'
                 );
             }
@@ -8284,6 +8336,10 @@ api( 'responsive_sticky_header_site_title_color', function( value ) {
             newval = responsivePaletteToVar( newval );
              if ( typeof newval === 'string' && !newval.includes('var(') && ( newval && newval.includes('palette') ) ) {
                     newval = 'var(--responsive-global-' + newval + ')';
+            }
+            // Blank (reset / default) means the global breadcrumb link hover color applies.
+            if ( ! newval ) {
+                newval = 'var(--responsive-global-breadcrumb-link-hover-color)';
             }
             var styleId = 'responsive-page-title-area-link-hover-color-preview';
             $('#' + styleId).remove();
@@ -8317,7 +8373,14 @@ api( 'responsive_sticky_header_site_title_color', function( value ) {
             if ( typeof newval === 'string' && !newval.includes('var(') && ( newval && (newval.includes('palette') || newval.includes('breadcrumb-link-color')) ) ) {
                 newval = 'var(--responsive-global-' + newval + ')';
             }
-            $('.page .entry-header .breadcrumbs .breadcrumb-list .breadcrumb a, .page .entry-header .breadcrumbs .breadcrumb-list .breadcrumb a *, .page .entry-header .breadcrumbs #breadcrumbs a, .page .entry-header .breadcrumbs #breadcrumbs a *, .page .entry-header .breadcrumbs .rank-math-breadcrumb a, .page .entry-header .breadcrumbs .rank-math-breadcrumb a *, .responsive-single-entry-banner .breadcrumbs .breadcrumb-list .breadcrumb a, .responsive-single-entry-banner .breadcrumbs .breadcrumb-list .breadcrumb a *, .responsive-single-entry-banner .breadcrumbs #breadcrumbs a, .responsive-single-entry-banner .breadcrumbs #breadcrumbs a *, .responsive-single-entry-banner .breadcrumbs .rank-math-breadcrumb a, .responsive-single-entry-banner .breadcrumbs .rank-math-breadcrumb a *').css('color', newval);
+            // Use a <style> that excludes :hover (an inline color would override the hover color).
+            // Blank (reset / default) means the global breadcrumb link color applies.
+            if ( ! newval ) {
+                newval = 'var(--responsive-global-breadcrumb-link-color)';
+            }
+            var linkStyleId = 'responsive-page-title-area-breadcrumb-link-color-preview';
+            $('#' + linkStyleId).remove();
+            jQuery('head').append('<style id="' + linkStyleId + '">' + '.page .entry-header .breadcrumbs .breadcrumb-list .breadcrumb a:not(:hover), .page .entry-header .breadcrumbs .breadcrumb-list .breadcrumb a:not(:hover) *, .page .entry-header .breadcrumbs #breadcrumbs a:not(:hover), .page .entry-header .breadcrumbs #breadcrumbs a:not(:hover) *, .page .entry-header .breadcrumbs .rank-math-breadcrumb a:not(:hover), .page .entry-header .breadcrumbs .rank-math-breadcrumb a:not(:hover) *, .responsive-single-entry-banner .breadcrumbs .breadcrumb-list .breadcrumb a:not(:hover), .responsive-single-entry-banner .breadcrumbs .breadcrumb-list .breadcrumb a:not(:hover) *, .responsive-single-entry-banner .breadcrumbs #breadcrumbs a:not(:hover), .responsive-single-entry-banner .breadcrumbs #breadcrumbs a:not(:hover) *, .responsive-single-entry-banner .breadcrumbs .rank-math-breadcrumb a:not(:hover), .responsive-single-entry-banner .breadcrumbs .rank-math-breadcrumb a:not(:hover) *' + ' { color: ' + newval + ' !important; }</style>');
         })
     });
 
@@ -8327,6 +8390,10 @@ api( 'responsive_sticky_header_site_title_color', function( value ) {
             newval = responsivePaletteToVar( newval );
             if ( typeof newval === 'string' && !newval.includes('var(') && ( newval && (newval.includes('palette') || newval.includes('breadcrumb-link-hover-color')) ) ) {
                 newval = 'var(--responsive-global-' + newval + ')';
+            }
+            // Blank (reset / default) means the global breadcrumb link hover color applies.
+            if ( ! newval ) {
+                newval = 'var(--responsive-global-breadcrumb-link-hover-color)';
             }
             var styleId = 'responsive-page-title-area-breadcrumb-link-hover-color-preview';
             $('#' + styleId).remove();

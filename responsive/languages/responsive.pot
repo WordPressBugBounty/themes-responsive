@@ -2,9 +2,9 @@
 # This file is distributed under the GNU General Public License v3 or later.=!>
 msgid ""
 msgstr ""
-"Project-Id-Version: Responsive 6.5.4\n"
+"Project-Id-Version: Responsive 6.5.5\n"
 "Report-Msgid-Bugs-To: https://cyberchimps.com/forum/free/responsive/\n"
-"POT-Creation-Date: 2026-12-02 10:56:32+00:00\n"
+"POT-Creation-Date: 2026-12-11 12:25:57+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -376,54 +376,78 @@ msgstr ""
 msgid "Activated"
 msgstr ""
 
-#: admin/feedback/class-responsive-theme-feedback.php:133
+#: admin/feedback/class-responsive-theme-feedback.php:114
 msgid ""
 "Looks like you have a Responsive Starter Template installed. It may not "
 "look/work like the demo site with another theme."
 msgstr ""
 
-#: admin/feedback/class-responsive-theme-feedback.php:365
-#: admin/feedback/class-responsive-theme-feedback.php:369
+#: admin/feedback/class-responsive-theme-feedback.php:344
+#: admin/feedback/class-responsive-theme-feedback.php:350
 msgid "Switching from Responsive Theme?"
 msgstr ""
 
-#: admin/feedback/class-responsive-theme-feedback.php:366
+#: admin/feedback/class-responsive-theme-feedback.php:348
 msgid ""
 "It takes only 20 seconds. We'd genuinely like to understand what's making "
 "you consider another theme."
 msgstr ""
 
-#: admin/feedback/class-responsive-theme-feedback.php:370
+#: admin/feedback/class-responsive-theme-feedback.php:351
 msgid ""
 "Tell us what's frustrating you, what isn't working, or what you wish we did "
 "better."
 msgstr ""
 
-#: admin/feedback/class-responsive-theme-feedback.php:373
+#: admin/feedback/class-responsive-theme-feedback.php:354
 msgid "Skip"
 msgstr ""
 
-#: admin/feedback/class-responsive-theme-feedback.php:374
-msgid "Send Feedback"
+#: admin/feedback/class-responsive-theme-feedback.php:355
+msgid "Continue"
 msgstr ""
 
-#: admin/feedback/class-responsive-theme-feedback.php:378
+#: admin/feedback/class-responsive-theme-feedback.php:361
+msgid "Do you want us to fix this issue for you?"
+msgstr ""
+
+#: admin/feedback/class-responsive-theme-feedback.php:363
+#: admin/feedback/class-responsive-theme-feedback.php:364
+msgid "Your email address"
+msgstr ""
+
+#: admin/feedback/class-responsive-theme-feedback.php:365
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: admin/feedback/class-responsive-theme-feedback.php:368
+msgid "Yes, help me fix this"
+msgstr ""
+
+#: admin/feedback/class-responsive-theme-feedback.php:369
+msgid "No thanks"
+msgstr ""
+
+#: admin/feedback/class-responsive-theme-feedback.php:374
 msgid "What info do we collect?"
 msgstr ""
 
-#: admin/feedback/class-responsive-theme-feedback.php:383
+#: admin/feedback/class-responsive-theme-feedback.php:379
 #. translators: %s: privacy policy link.
 msgid ""
-"When you click Send, only your answer is emailed to the Responsive support "
-"team. We don’t collect your website address or any other details, but the "
-"email is sent from your site, so its sender address may show your domain. %s"
+"Nothing is sent until you answer the last question. Your answer is then "
+"emailed to the Responsive support team. If you choose “Yes, help me fix "
+"this”, the email address you enter is included so we can contact you; if "
+"you choose “No thanks”, it is not. We don’t collect your website address or "
+"any other details, but the email is sent from your site, so its sender "
+"address may show your domain. %s"
 msgstr ""
 
-#: admin/feedback/class-responsive-theme-feedback.php:384
+#: admin/feedback/class-responsive-theme-feedback.php:380
 msgid "Privacy policy"
 msgstr ""
 
-#: admin/feedback/class-responsive-theme-feedback.php:391
+#: admin/feedback/class-responsive-theme-feedback.php:387
 msgid "Thanks, this genuinely helps us."
 msgstr ""
 
@@ -1154,11 +1178,11 @@ msgstr ""
 msgid "Installing "
 msgstr ""
 
-#: core/includes/classes/class-responsive-admin-settings.php:371
+#: core/includes/classes/class-responsive-admin-settings.php:377
 msgid "Responsive - Dashboard"
 msgstr ""
 
-#: core/includes/classes/class-responsive-admin-settings.php:371
+#: core/includes/classes/class-responsive-admin-settings.php:377
 msgid "Dashboard"
 msgstr ""
 
@@ -1584,7 +1608,7 @@ msgstr ""
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-cart-colors-customizer.php:55
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-shop-layout-customizer.php:782
 #: core/includes/customizer/settings/class-responsive-blog-layout-customizer.php:745
-#: core/includes/functions.php:2344 core/includes/functions.php:2405
+#: core/includes/functions.php:2372 core/includes/functions.php:2433
 msgid "Button"
 msgstr ""
 
@@ -4319,7 +4343,7 @@ msgid "View PRO Features"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-footer-copyright-customizer.php:37
-#: core/includes/functions.php:2212 core/includes/functions.php:2268
+#: core/includes/functions.php:2240 core/includes/functions.php:2296
 #: template-parts/footer/footer_copyright.php:26
 msgid "Copyright"
 msgstr ""
@@ -4788,7 +4812,7 @@ msgstr ""
 #: core/includes/customizer/settings/class-responsive-header-builder-section-customizer.php:128
 #: core/includes/customizer/settings/hfb-builder/class-responsive-header-footer-builder.php:62
 #: core/includes/customizer/settings/hfb-builder/class-responsive-header-footer-builder.php:67
-#: core/includes/functions.php:3189 core/includes/functions.php:3227
+#: core/includes/functions.php:3217 core/includes/functions.php:3255
 msgid "Cart"
 msgstr ""
 
@@ -5223,7 +5247,7 @@ msgid "Sub Menu Background"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-off-canvas-menu-layouts-customizer.php:42
-#: core/includes/functions.php:250 core/includes/functions.php:2375
+#: core/includes/functions.php:250 core/includes/functions.php:2403
 #: template-parts/mobile-header/off_canvas_navigation.php:10
 #: template-parts/mobile-header/off_canvas_navigation.php:11
 msgid "Off Canvas Menu"
@@ -5367,8 +5391,8 @@ msgid "Modal Background"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-secondary-menu-layouts-customizer.php:83
-#: core/includes/functions.php:249 core/includes/functions.php:2324
-#: core/includes/functions.php:2385
+#: core/includes/functions.php:249 core/includes/functions.php:2352
+#: core/includes/functions.php:2413
 #: template-parts/header/secondary_navigation.php:13
 msgid "Secondary Menu"
 msgstr ""
@@ -5435,7 +5459,7 @@ msgid "Logo Padding (px)"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-header-toggle-button-customizer.php:42
-#: core/includes/functions.php:2380
+#: core/includes/functions.php:2408
 msgid "Toggle Button"
 msgstr ""
 
@@ -6038,7 +6062,7 @@ msgid "Address"
 msgstr ""
 
 #: core/includes/customizer/settings/class-responsive-home-page-customizer.php:832
-#: core/includes/functions-extensions.php:422 core/includes/functions.php:2814
+#: core/includes/functions-extensions.php:422 core/includes/functions.php:2842
 msgid "Email"
 msgstr ""
 
@@ -7223,43 +7247,43 @@ msgstr ""
 msgid "I already did"
 msgstr ""
 
-#: core/includes/functions-extensions.php:411 core/includes/functions.php:2803
+#: core/includes/functions-extensions.php:411 core/includes/functions.php:2831
 msgid "Twitter"
 msgstr ""
 
-#: core/includes/functions-extensions.php:412 core/includes/functions.php:2804
+#: core/includes/functions-extensions.php:412 core/includes/functions.php:2832
 msgid "Facebook"
 msgstr ""
 
-#: core/includes/functions-extensions.php:413 core/includes/functions.php:2805
+#: core/includes/functions-extensions.php:413 core/includes/functions.php:2833
 msgid "LinkedIn"
 msgstr ""
 
-#: core/includes/functions-extensions.php:414 core/includes/functions.php:2806
+#: core/includes/functions-extensions.php:414 core/includes/functions.php:2834
 msgid "YouTube"
 msgstr ""
 
-#: core/includes/functions-extensions.php:415 core/includes/functions.php:2807
+#: core/includes/functions-extensions.php:415 core/includes/functions.php:2835
 msgid "StumbleUpon"
 msgstr ""
 
-#: core/includes/functions-extensions.php:416 core/includes/functions.php:2808
+#: core/includes/functions-extensions.php:416 core/includes/functions.php:2836
 msgid "RSS Feed"
 msgstr ""
 
-#: core/includes/functions-extensions.php:417 core/includes/functions.php:2809
+#: core/includes/functions-extensions.php:417 core/includes/functions.php:2837
 msgid "Instagram"
 msgstr ""
 
-#: core/includes/functions-extensions.php:418 core/includes/functions.php:2810
+#: core/includes/functions-extensions.php:418 core/includes/functions.php:2838
 msgid "Pinterest"
 msgstr ""
 
-#: core/includes/functions-extensions.php:419 core/includes/functions.php:2811
+#: core/includes/functions-extensions.php:419 core/includes/functions.php:2839
 msgid "Yelp!"
 msgstr ""
 
-#: core/includes/functions-extensions.php:420 core/includes/functions.php:2812
+#: core/includes/functions-extensions.php:420 core/includes/functions.php:2840
 msgid "Vimeo"
 msgstr ""
 
@@ -7387,8 +7411,8 @@ msgid ""
 "clicked in a Gallery"
 msgstr ""
 
-#: core/includes/functions-sidebar.php:88 core/includes/functions.php:2248
-#: core/includes/functions.php:2304
+#: core/includes/functions-sidebar.php:88 core/includes/functions.php:2276
+#: core/includes/functions.php:2332
 msgid "Colophon Widget"
 msgstr ""
 
@@ -7482,8 +7506,8 @@ msgstr ""
 msgid "Header Menu"
 msgstr ""
 
-#: core/includes/functions.php:251 core/includes/functions.php:2216
-#: core/includes/functions.php:2272
+#: core/includes/functions.php:251 core/includes/functions.php:2244
+#: core/includes/functions.php:2300
 #: template-parts/footer/footer_navigation.php:11
 #: template-parts/footer/footer_navigation.php:12
 msgid "Footer Menu"
@@ -7521,71 +7545,71 @@ msgstr ""
 msgid "Upgrade To Pro"
 msgstr ""
 
-#: core/includes/functions.php:2220 core/includes/functions.php:2276
-#: core/includes/functions.php:2329 core/includes/functions.php:2390
+#: core/includes/functions.php:2248 core/includes/functions.php:2304
+#: core/includes/functions.php:2357 core/includes/functions.php:2418
 msgid "Social"
 msgstr ""
 
-#: core/includes/functions.php:2224 core/includes/functions.php:2280
-#: core/includes/functions.php:2349 core/includes/functions.php:2410
+#: core/includes/functions.php:2252 core/includes/functions.php:2308
+#: core/includes/functions.php:2377 core/includes/functions.php:2438
 msgid "Widget 1"
 msgstr ""
 
-#: core/includes/functions.php:2228 core/includes/functions.php:2284
-#: core/includes/functions.php:2353 core/includes/functions.php:2414
+#: core/includes/functions.php:2256 core/includes/functions.php:2312
+#: core/includes/functions.php:2381 core/includes/functions.php:2442
 msgid "Widget 2"
 msgstr ""
 
-#: core/includes/functions.php:2232 core/includes/functions.php:2288
+#: core/includes/functions.php:2260 core/includes/functions.php:2316
 msgid "Widget 3"
 msgstr ""
 
-#: core/includes/functions.php:2236 core/includes/functions.php:2292
+#: core/includes/functions.php:2264 core/includes/functions.php:2320
 msgid "Widget 4"
 msgstr ""
 
-#: core/includes/functions.php:2240 core/includes/functions.php:2296
+#: core/includes/functions.php:2268 core/includes/functions.php:2324
 msgid "Widget 5"
 msgstr ""
 
-#: core/includes/functions.php:2244 core/includes/functions.php:2300
+#: core/includes/functions.php:2272 core/includes/functions.php:2328
 msgid "Widget 6"
 msgstr ""
 
-#: core/includes/functions.php:2252 core/includes/functions.php:2308
+#: core/includes/functions.php:2280 core/includes/functions.php:2336
 #: template-parts/footer/scroll_to_top.php:16
 msgid "Scroll to Top"
 msgstr ""
 
-#: core/includes/functions.php:2256 core/includes/functions.php:2334
-#: core/includes/functions.php:2395
+#: core/includes/functions.php:2284 core/includes/functions.php:2362
+#: core/includes/functions.php:2423
 msgid "HTML 1"
 msgstr ""
 
-#: core/includes/functions.php:2261 core/includes/functions.php:2339
-#: core/includes/functions.php:2400
+#: core/includes/functions.php:2289 core/includes/functions.php:2367
+#: core/includes/functions.php:2428
 msgid "HTML 2"
 msgstr ""
 
-#: core/includes/functions.php:2314 core/includes/functions.php:2370
+#: core/includes/functions.php:2342 core/includes/functions.php:2398
 msgid "Site Title & Logo"
 msgstr ""
 
-#: core/includes/functions.php:2319
+#: core/includes/functions.php:2347
 msgid "Primary Menu"
 msgstr ""
 
-#: core/includes/functions.php:2357 core/includes/functions.php:2418
+#: core/includes/functions.php:2385 core/includes/functions.php:2446
 msgid "Contact Info"
 msgstr ""
 
-#: core/includes/functions.php:2362 core/includes/functions.php:2423
+#: core/includes/functions.php:2390 core/includes/functions.php:2451
 #: template-parts/header/search.php:43 template-parts/header/search.php:60
 #: template-parts/header/search.php:87
 msgid "Search"
 msgstr ""
 
-#: core/includes/functions.php:2813
+#: core/includes/functions.php:2841
 msgid "foursquare"
 msgstr ""
 

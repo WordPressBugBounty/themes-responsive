@@ -8,6 +8,9 @@ Changelog Legend:
 [x] = Deleted
 [!] = Bugs
 
+(14/12/2026) Version 6.5.5
+[*] = Improvement = Updated the default values of color controls across the Responsive theme to better sync with the Global Color Palette.
+
 (02/12/2026) Version 6.5.4
 [+] = New = Introduced customizer settings within the Posts & Pages. Now, you can control the customizer settings on individual page and post level.
 

@@ -1670,13 +1670,14 @@ function defaults() {
 			'shop_title_container_background_layout1' => 'none',
 			'shop_title_container_background_layout2' => 'custom',
 			'page_title_inner_elements_spacing'   => 10,
-			'single_blog_post_title_color'        => 'h1-color',
+			'single_blog_post_title_color'        => '', // GCP: blank, parent control applies.
 			'single_post_title_area_color'        => '',
-			'single_blog_post_text_color'		  => 'palette2',
+			'single_blog_post_text_color'		  => '',
+			'single_page_text_color'               => '', // for meta + excerpt
 			'single_post_title_area_text_color'   => '',
 			'page_title_area_title_color'         => '',
-			'single_blog_post_link_color'		  => 'meta-text-color',
-			'single_page_meta_color'			  => 'meta-text-color',
+			'single_blog_post_link_color'		  => '', // GCP: blank, parent control applies.
+			'single_page_meta_color'			  => '', // GCP: blank, parent control applies.
 			'single_blog_post_link_hover_color'   => 'palette1',
 			'responsive_narrow_container_width'   => 750,
 			'single_blog_content_width'           => 100,
@@ -1706,23 +1707,23 @@ function defaults() {
 			'responsive_cart_checkout_button_hover_color' => 'palette1',
 			'responsive_header_button_bg_hover_color' => 'palette1',
 			'responsive_mobile_header_button_bg_hover_color' => 'palette1',
-			'shop_product_price'                  => '#333333',
+			'shop_product_price'                  => 'palette2', // GCP: primary contrast.
 			'content_header_heading'              => '',
 			'content_header_description'          => '#999999',
 			'breadcrumb'                          => 'palette2',
 			'breadcrumb_link'                     => 'palette0',
 			'breadcrumb_background'				  => '#FFFFFF00',
-			'single_blog_post_breadcrumb_background_color' => 'breadcrumb-background-color',
-			'single_blog_post_breadcrumb_separator_color' => 'breadcrumb-separator-color',
-			'single_blog_post_breadcrumb_color'   => 'breadcrumb-color',
-			'single_blog_post_breadcrumb_link_color' => 'breadcrumb-link-color',
+			'single_blog_post_breadcrumb_background_color' => '', // GCP: blank, parent control applies.
+			'single_blog_post_breadcrumb_separator_color' => '', // GCP: blank, parent control applies.
+			'single_blog_post_breadcrumb_color'   => '', // GCP: blank, parent control applies.
+			'single_blog_post_breadcrumb_link_color' => '', // GCP: blank, parent control applies.
 			'single_blog_post_breadcrumb_link_hover_color' => 'breadcrumb-link-hover-color',
 			'breadcrumb_link_hover'               => 'palette1',
-			'breadcrumb_separator_color'          => '#000000',
+			'breadcrumb_separator_color'          => 'palette3', // GCP: secondary contrast.
 			'footer_background'                   => '#333333',
 			'footer_text'                         => 'palette2',
-			'footer_links'                        => 'palette0',
-			'footer_links_hover'                  => 'palette1',
+			'footer_links'                        => '', // GCP: blank, parent control applies.
+			'footer_links_hover'                  => '', // GCP: blank, parent control applies.
 			'header_background'                   => '#ffffff',
 			'header_border'                       => '#eaeaea',
 			'header_site_title'                   => '#404040',
@@ -1731,7 +1732,7 @@ function defaults() {
 
 			'responsive_header_site_title_color'       => 'palette2',
 			'responsive_header_site_title_hover_color' => 'palette1',
-			'responsive_sidebar_headings_color'   => 'palette2',
+			'responsive_sidebar_headings_color'   => '', // GCP: blank, parent control applies.
 			'responsive_header_text_color'        => 'palette2',
 			'header_widget_text'                  => '#333333',
 			'header_widget_background'            => '#ffffff',
@@ -1864,8 +1865,8 @@ function defaults() {
 			'button_hover_text'                   => '#ffffff',
 			'button_border'                       => 'palette7',
 			'button_hover_border'                 => '#0066CC',
-			'inputs_background'                   => '#ffffff',
-			'inputs_text'                         => '#404040',
+			'inputs_background'                   => 'palette6', // GCP: alternate bg.
+			'inputs_text'                         => 'palette2', // GCP: primary contrast.
 			'inputs_border'                       => 'palette8',
 			'responsive_title_above_content_bg_color'      => '#ffffff',
 			'responsive_title_above_content_overlay_color' => '',
@@ -1880,28 +1881,28 @@ function defaults() {
 			'responsive_shop_text_color'                    => 'palette2',
 			'responsive_shop_title_link_color'              => 'breadcrumb-link-color',
 			'responsive_shop_title_link_hover_color'        => 'breadcrumb-link-hover-color',
-			'responsive_shop_breadcrumb_color'              => 'breadcrumb-color',
-			'responsive_shop_breadcrumb_background_color'   => 'breadcrumb-background-color',
-			'responsive_shop_breadcrumb_separator_color'    => 'breadcrumb-separator-color',
+			'responsive_shop_breadcrumb_color'              => '', // GCP: blank, parent control applies.
+			'responsive_shop_breadcrumb_background_color'   => '', // GCP: blank, parent control applies.
+			'responsive_shop_breadcrumb_separator_color'    => '', // GCP: blank, parent control applies.
 			'responsive_single_product_title_color'            => 'h1-color',
 			'responsive_single_product_text_color'             => 'palette2',
 			'responsive_single_product_title_link_color'       => 'palette0',
 			'responsive_single_product_title_link_hover_color' => 'palette1',
-			'responsive_single_product_breadcrumb_color'       => 'breadcrumb-color',
-			'responsive_single_product_breadcrumb_link_color'  => 'breadcrumb-link-color',
+			'responsive_single_product_breadcrumb_color'       => '', // GCP: blank, parent control applies.
+			'responsive_single_product_breadcrumb_link_color'  => '', // GCP: blank, parent control applies.
 			'responsive_single_product_breadcrumb_link_hover_color' => 'breadcrumb-link-hover-color',
-			'responsive_single_product_breadcrumb_background_color' => 'breadcrumb-background-color',
-			'responsive_single_product_breadcrumb_separator_color' => 'breadcrumb-separator-color',
-			'responsive_single_product_site_background_color'    => 'site-background',
-			'responsive_single_product_content_background_color' => 'box-background',
+			'responsive_single_product_breadcrumb_background_color' => '', // GCP: blank, parent control applies.
+			'responsive_single_product_breadcrumb_separator_color' => '', // GCP: blank, parent control applies.
+			'responsive_single_product_site_background_color'    => '', // GCP: blank, parent control applies.
+			'responsive_single_product_content_background_color' => '', // GCP: blank, parent control applies.
 			'responsive_single_product_banner_background_color'        => '#f5f5f5',
 			'responsive_single_product_banner_background_color_tablet' => '#f5f5f5',
 			'responsive_single_product_banner_background_color_mobile' => '#f5f5f5',
-			'responsive_page_site_background_color' => 'site-background',
-			'responsive_page_content_background_color' => 'box-background',
+			'responsive_page_site_background_color' => '', // GCP: blank, parent control applies.
+			'responsive_page_content_background_color' => '', // GCP: blank, parent control applies.
 			'responsive_link_style'               => 'no-underline',
 			'responsive_link_hover_bg_color'      => 'palette0',
-			'label'                               => '#404040',
+			'label'                               => 'palette2', // GCP: primary contrast.
 
 			'responsive_style'                    => 'boxed',
 			'responsive_sidebar_style'            => 'boxed',
@@ -1945,11 +1946,11 @@ function defaults() {
 			'header_social_item_color'            => '#2D3748',
 			'header_social_item_hover_color'      => '#2D3748',
 			'header_social_border_radius'         => 0,
-			'header_social_border_color'          => '#FFFFFF',
+			'header_social_border_color'          => 'palette7', // GCP: primary neutral.
 			'header_social_border_hover_color'    => '#FFFFFF',
 			'header_social_margin_x'              => 0,
 			'header_social_margin_y'              => 0,
-			'header_social_item_bg_color'         => '#FFFFFF',
+			'header_social_item_bg_color'         => 'palette4', // GCP: primary background.
 			'header_social_item_bg_hover_color'   => '#FFFFFF',
 			'footer_social_show_label'            => 0,
 			'footer_social_item_color'            => '#EAEAEA',
@@ -1962,11 +1963,11 @@ function defaults() {
 			'footer_social_item_bg_color'         => '#FFFFFF00',
 			'footer_social_item_bg_hover_color'   => '#FFFFFF00',
 			'responsive_box_background_color'     => 'palette4',
-			'responsive_sidebar_background_color' => 'palette4',
+			'responsive_sidebar_background_color' => '', // GCP: blank, parent control applies.
 			'responsive_add_to_cart_button_text_color' => 'palette4',
 			'responsive_add_to_cart_button_hover_text_color' => '',
 			'responsive_body_text_color'          => 'palette2',
-			'responsive_sidebar_text_color'       => 'palette2',
+			'responsive_sidebar_text_color'       => '', // GCP: blank, parent control applies.
 			'responsive_link_color'               => 'palette0',
 			'responsive_button_color'             => 'palette0',
 			'responsive_button_hover_color'       => 'palette1',
@@ -1976,19 +1977,46 @@ function defaults() {
 			'responsive_secondary_button_hover_color'       => 'palette1',
 			'responsive_secondary_button_border_color'       => 'palette7',
 			'responsive_secondary_button_hover_border_color' => '#0066CC',
-			'responsive_sidebar_link_color'       => 'palette0',
-			'responsive_sidebar_link_hover_color' => 'palette1',
+			'responsive_sidebar_link_color'       => '', // GCP: blank, parent control applies.
+			'responsive_sidebar_link_hover_color' => '', // GCP: blank, parent control applies.
 			'responsive_shop_product_rating_color' => 'palette0',
 			'responsive_cart_checkout_button_color' => 'palette0',
-			'responsive_blog_item_meta_color'		=> 'meta-text-color',
-			'responsive_blog_category_color'		=> 'meta-text-color',
+			'responsive_blog_item_meta_color'		=> '', // GCP: blank, parent control applies.
+			'responsive_blog_category_color'		=> '', // GCP: blank, inherits Global > Meta color.
 			'responsive_link_hover_color'         => 'palette1',
-			'responsive_header_search_color'      => '#333333',
+			'responsive_header_search_color'      => 'palette4',
 			'responsive_header_search_hover_color'=> '#333333',
-			'responsive_header_search_background_color'       => '#ffffff',
-			'responsive_header_search_background_hover_color' => '#ffffff',
+			'responsive_header_search_background_color'       => 'palette0',
+			'responsive_header_search_background_hover_color' => 'palette1',
 			'responsive_header_search_text_color'             => '#333333',
 			'responsive_header_search_text_hover_color'       => '#333333',
+			// ---- Global Color Palette (GCP) linked defaults. Key == theme_mod id, so responsive_get_option() picks them up automatically. ----
+			'responsive_cart_color'                                          => 'palette0',
+			'responsive_cart_hover_color'                                    => 'palette1',
+			'responsive_cart_count_color'                                    => 'palette2',
+			'responsive_header_cart_button_color'                            => 'palette0',
+			'responsive_header_cart_button_hover_color'                      => 'palette1',
+			'responsive_header_cart_button_text_color'                       => 'palette4',
+			'responsive_header_cart_checkout_button_color'                   => 'palette0',
+			'responsive_header_cart_checkout_button_hover_color'             => 'palette1',
+			'responsive_header_cart_checkout_button_text_color'              => 'palette4',
+			'responsive_header_cart_tray_bg_color'                           => 'palette4',
+			'responsive_header_cart_tray_bg_hover_color'                     => 'palette4',
+			'responsive_mobile_cart_color'                                   => 'palette0',
+			'responsive_mobile_cart_count_color'                             => 'palette2',
+			'responsive_mobile_header_cart_button_color'                     => 'palette0',
+			'responsive_mobile_header_cart_button_text_color'                => 'palette4',
+			'responsive_mobile_header_cart_checkout_button_color'            => 'palette0',
+			'responsive_mobile_header_cart_checkout_button_text_color'       => 'palette4',
+			'responsive_mobile_header_cart_tray_bg_color'                    => 'palette4',
+			'responsive_sorting_option_text_color'                           => 'palette2',
+			'responsive_sorting_option_background_color'                     => 'palette4',
+			'responsive_floatingb_addtocart_background_color'                => 'palette0',
+			'responsive_floatingb_addtocart_bghover_color'                   => 'palette1',
+			'responsive_cart_checkout_button_text_color'                     => 'palette4',
+			'responsive_header_off_canvas_menu_link_default_color'           => 'palette2',
+			'responsive_header_off_canvas_menu_bg_default_color'             => 'palette4',
+			'responsive_header_off_canvas_menu_item_divider_color_color'     => 'palette7',
 			'responsive_header_desktop_items'     => array(
 				'above' => array(
 					'above_left'           => array(),
@@ -2040,19 +2068,19 @@ function defaults() {
 			),
 			'responsive_header_primary_row_bg_color'                  => 'palette4',
 			'responsive_header_primary_row_bg_hover_color'            => '#FFFFFF',
-			'responsive_header_primary_row_top_border_color'          => '#D4D4D4',
+			'responsive_header_primary_row_top_border_color'          => 'palette7', // GCP: primary neutral.
 			'responsive_header_primary_row_top_border_hover_color'    => '#D4D4D4',
 			'responsive_header_primary_row_bottom_border_color'       => 'palette7',
 			'responsive_header_primary_row_bottom_border_hover_color' => '',
 			'responsive_header_above_row_bg_color'                    => 'palette4',
 			'responsive_header_above_row_bg_hover_color'              => '#FFFFFF',
-			'responsive_header_above_row_top_border_color'             => '#007CBA',
+			'responsive_header_above_row_top_border_color'             => 'palette7', // GCP: primary neutral.
 			'responsive_header_above_row_top_border_hover_color'       => '#D9D9D9',
 			'responsive_header_above_row_bottom_border_color'         => 'palette7',
 			'responsive_header_above_row_bottom_border_hover_color'   => '#D9D9D9',
 			'responsive_header_below_row_bg_color'                    => 'palette4',
 			'responsive_header_below_row_bg_hover_color'              => '#FFFFFF',
-			'responsive_header_below_row_top_border_color'             => '#007CBA',
+			'responsive_header_below_row_top_border_color'             => 'palette7', // GCP: primary neutral.
 			'responsive_header_below_row_top_border_hover_color'       => '#D9D9D9',
 			'responsive_header_below_row_bottom_border_color'         => 'palette7',
 			'responsive_header_below_row_bottom_border_hover_color'   => '#D9D9D9',
@@ -2066,7 +2094,7 @@ function defaults() {
 			'responsive_header_toggle_button_menu_label'			  => '',
 			'responsive_header_toggle_button_icon'                    => 'hamburger_solid',
 			'responsive_mobile_header_button_label'                   => 'Button',
-			'responsive_header_toggle_button_icon_color'              => '#000000',
+			'responsive_header_toggle_button_icon_color'              => 'palette3', // GCP: secondary contrast.
 			'responsive_header_toggle_button_icon_size'               => 25,
 			'responsive_header_button_url'                            => '',
 			'responsive_header_button_open_in_new_tab'                => 0,
@@ -2131,11 +2159,11 @@ function defaults() {
 			'responsive_header_contact_info_icon_shape'               => 'rounded',
 			'responsive_header_contact_info_icon_size'                => 15,
 			'responsive_header_contact_info_item_spacing'             => 15,
-			'responsive_header_contact_info_icons_color'              => '#292929E6',
+			'responsive_header_contact_info_icons_color'              => 'palette4', // GCP: primary background.
 			'responsive_header_contact_info_icons_hover_color'        => '#216BDB',
-			'responsive_header_contact_info_background_color'         => '#EDF2FE',
-			'responsive_header_contact_info_background_hover_color'   => '#DADEE3B5',
-			'responsive_header_contact_info_font_color'               => '#292929E6',
+			'responsive_header_contact_info_background_color'         => 'palette0', // GCP: primary accent.
+			'responsive_header_contact_info_background_hover_color'   => 'palette1', // GCP: secondary accent.
+			'responsive_header_contact_info_font_color'               => 'palette2', // GCP: primary contrast.
 			'responsive_header_contact_info_font_hover_color'         => '#216BDB',
 			'floatingb_qty_input_border_color'						  => 'palette7',
 			'responsive_header_contact_info_margin_y'                 => 0,
@@ -2193,10 +2221,10 @@ function defaults() {
 																				'below_6' => array(),
 																			),
 																		),
-			'footer_copyright_text'                         			=> 'footer-text-color',
+			'footer_copyright_text'                         			=> '', // GCP: blank, parent control applies.
 			'footer_copyright_text_hover'                         		=> 'footer-text-color',
-			'footer_copyright_links'                                    => 'footer-links-color',
-			'footer_copyright_links_hover'                              => 'footer-links-hover-color',
+			'footer_copyright_links'                                    => '', // GCP: blank, parent control applies.
+			'footer_copyright_links_hover'                              => '', // GCP: blank, parent control applies.
 			'footer_copyright_link_style'                               => 'standard',
 			'footer_copyright_link_hover_bg'                            => 'palette0',
 			'footer_above_link_style'                                   => 'no-underline',
@@ -2205,8 +2233,8 @@ function defaults() {
 			'footer_primary_link_hover_bg'                              => 'palette0',
 			'footer_below_link_style'                                   => 'no-underline',
 			'footer_below_link_hover_bg'                                => 'palette0',
-			'footer_menu_background'                                    => '#333333',
-			'footer_menu_background_hover'                              => '#333333',
+			'footer_menu_background'                                    => 'palette4', // GCP: primary background.
+			'footer_menu_background_hover'                              => 'palette4', // GCP: primary background.
 			'responsive_footer_builder_choices'      				    => array(
 																			'footer_copyright'          => array(
 																				'name'    => esc_html__( 'Copyright', 'responsive' ),
@@ -2433,11 +2461,11 @@ function defaults() {
 		'responsive_rp_body_text_color'          => 'palette2',
 		'footer_widget_title_color'             => 'footer-text-color',
 		'footer_widget_content_color'           => 'footer-text-color',
-		'footer_widget_link_color'              => 'footer-links-color',
-		'footer_widget_link_hover_color'        => 'footer-links-hover-color',
-		'footer_menu_link'						=> 'footer-links-color',
+		'footer_widget_link_color'              => '', // GCP: blank, parent control applies.
+		'footer_widget_link_hover_color'        => '', // GCP: blank, parent control applies.
+		'footer_menu_link'						=> '', // GCP: blank, parent control applies.
 		'footer_menu_link_active'				=> '#0066CC',
-		'footer_menu_link_hover' 				=> 'footer-links-hover-color',
+		'footer_menu_link_hover' 				=> '', // GCP: blank, parent control applies.
 		'default_global_palette'                => array (
 				'style' => 'playful-default',
 				'palette' => responsive_get_selected_palette_color_scheme(),
@@ -3662,6 +3690,31 @@ if( ! function_exists( 'responsive_get_option' ) ) {
 			$value = $default;
 		}
 
+		return $value;
+	}
+}
+
+if ( ! function_exists( 'responsive_get_footer_link_color_raw' ) ) {
+	/**
+	 * Footer link colour (raw value). When the Footer > Link color control is blank,
+	 * the Global > Link color control applies.
+	 *
+	 * @param bool $hover Whether to return the hover colour.
+	 * @return string
+	 */
+	function responsive_get_footer_link_color_raw( $hover = false ) {
+		$footer_key = $hover ? 'responsive_footer_links_hover_color' : 'responsive_footer_links_color';
+		$parent_key = $hover ? 'responsive_link_hover_color' : 'responsive_link_color';
+		$value      = get_theme_mod( $footer_key, '' );
+		if ( '' === $value || null === $value ) {
+			$value = get_responsive_customizer_defaults( $hover ? 'footer_links_hover' : 'footer_links' );
+		}
+		if ( '' === $value || null === $value ) {
+			$value = get_theme_mod( $parent_key, '' );
+		}
+		if ( '' === $value || null === $value ) {
+			$value = get_responsive_customizer_defaults( $parent_key );
+		}
 		return $value;
 	}
 }

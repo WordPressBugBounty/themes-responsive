@@ -61,6 +61,33 @@
 	font-size: 13px;
 }
 
+.rtf-step[hidden] {
+	display: none;
+}
+
+/* Screen 2: email field. */
+.rtf-popup .rtf-email {
+	display: block;
+	width: calc(100% - 40px);
+	margin: 0 20px;
+	padding: 4px 10px;
+	font-size: 13px;
+}
+
+.rtf-error {
+	margin: 6px 20px 0;
+	font-size: 12px;
+	color: #b32d2e;
+}
+
+.rtf-error[hidden] {
+	display: none;
+}
+
+.rtf-email[aria-invalid="true"] {
+	border-color: #b32d2e;
+}
+
 .rtf-actions {
 	display: flex;
 	align-items: center;
@@ -88,10 +115,6 @@
 	outline: 2px solid #2271b1;
 	outline-offset: 2px;
 	border-radius: 2px;
-}
-
-.rtf-actions .updating-message::before {
-	margin: 3px 5px 0 -2px;
 }
 
 .rtf-privacy {
@@ -158,10 +181,6 @@
 	margin: 0;
 }
 
-/*
- * Notice mode: the same form inside a standard dismissible admin notice.
- * Core notice styles do most of the work; this only sizes the form.
- */
 .rtf-notice .rtf-form {
 	max-width: 640px;
 	padding: 4px 0 12px;
@@ -215,4 +234,16 @@
 	padding: 2px;
 	font-size: 14px;
 	text-align: left;
+}
+
+/* Notice mode: screen 2 email field and error. */
+.rtf-notice .rtf-email {
+	display: block;
+	width: 100%;
+	max-width: 340px;
+	margin: 8px 0 0;
+}
+
+.rtf-notice .rtf-error {
+	margin: 6px 0 0;
 }

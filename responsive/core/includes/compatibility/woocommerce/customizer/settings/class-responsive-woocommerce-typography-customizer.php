@@ -55,7 +55,7 @@ if ( ! class_exists( 'Responsive_Woocommerce_Typography_Customizer' ) ) :
 						'defaults' => array(
 							'font-size'      => '14px',
 							'font-weight'    => '400',
-							'color'          => '#555555',
+							'color'          => 'palette2',
 							'line-height'    => '1.8',
 							'text-transform' => 'inherit',
 						),
@@ -69,7 +69,7 @@ if ( ! class_exists( 'Responsive_Woocommerce_Typography_Customizer' ) ) :
 						'defaults' => array(
 							'font-size'      => '14px',
 							'font-weight'    => '400',
-							'color'          => '#555555',
+							'color'          => 'palette2',
 							'line-height'    => '1.8',
 							'text-transform' => 'inherit',
 						),
@@ -82,7 +82,7 @@ if ( ! class_exists( 'Responsive_Woocommerce_Typography_Customizer' ) ) :
 						'defaults' => array(
 							'font-size'      => '14px',
 							'font-weight'    => '400',
-							'color'          => '#555555',
+							'color'          => 'palette2',
 							'line-height'    => '1.8',
 							'text-transform' => 'inherit',
 						),
@@ -96,7 +96,7 @@ if ( ! class_exists( 'Responsive_Woocommerce_Typography_Customizer' ) ) :
 						'section'  => 'responsive_woocommerce_single_product_layout',
 						'defaults' => array(
 							'font-size'   => '20px',
-							'color'       => '#555555',
+							'color'       => 'palette2',
 							'font-weight' => '700',
 							'line-height' => '1.4',
 						),
@@ -109,7 +109,7 @@ if ( ! class_exists( 'Responsive_Woocommerce_Typography_Customizer' ) ) :
 						'defaults' => array(
 							'font-size'      => '14px',
 							'font-weight'    => '400',
-							'color'          => '#555555',
+							'color'          => 'palette2',
 							'line-height'    => '1.8',
 							'text-transform' => 'inherit',
 						),
@@ -122,7 +122,7 @@ if ( ! class_exists( 'Responsive_Woocommerce_Typography_Customizer' ) ) :
 						'section'  => 'responsive_woocommerce_single_product_layout',
 						'defaults' => array(
 							'font-size'      => '2.250em',
-							'color'          => '#555555',
+							'color'          => 'palette2',
 							'line-height'    => '1.4',
 							'text-transform' => 'inherit',
 						),
@@ -586,7 +586,7 @@ if ( ! class_exists( 'Responsive_Woocommerce_Typography_Customizer' ) ) :
 						$element . '_shop_typography[color]',
 						array(
 							'type'              => 'theme_mod',
-							'sanitize_callback' => 'responsive_sanitize_color',
+							'sanitize_callback' => 'responsive_sanitize_background',
 							'transport'         => $transport,
 							'default'           => $default,
 						)
@@ -671,9 +671,20 @@ if ( ! class_exists( 'Responsive_Woocommerce_Typography_Customizer' ) ) :
 					$tablet_val = isset( $tablet_get_mod[ $attribute ] ) ? $tablet_get_mod[ $attribute ] : '';
 					$mobile_val = isset( $mobile_get_mod[ $attribute ] ) ? $mobile_get_mod[ $attribute ] : '';
 
-					if ( $val && $default !== $val ) {
+					// A palette default has no static CSS to fall back on, so it has to be printed as well.
+					$palette_default = ( 'color' === $attribute && is_string( $default ) && 0 === strpos( $default, 'palette' ) );
+
+					if ( $val && ( $default !== $val || $palette_default ) ) {
 
 						$val = str_replace( '"', '', $val );
+
+						// Global palette values (paletteN and the named global colors) are CSS variables.
+						if ( 'color' === $attribute && is_string( $val ) ) {
+							$val = trim( $val );
+							if ( false === strpos( $val, 'var(' ) && ( preg_match( '/^palette\d+$/', $val ) || preg_match( '/(headings-color|site-background|box-background|h1-color|footer-text-color|footer-links-color|footer-links-hover-color|breadcrumb|meta-text-color)/', $val ) ) ) {
+								$val = 'var(--responsive-global-' . $val . ')';
+							}
+						}
 
 						$px = '';
 						if ( ( 'font-size' === $attribute

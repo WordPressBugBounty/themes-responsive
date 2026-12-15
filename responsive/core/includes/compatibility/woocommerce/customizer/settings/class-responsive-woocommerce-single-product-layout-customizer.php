@@ -1118,7 +1118,7 @@ if ( ! class_exists( 'Responsive_Woocommerce_Single_Product_Layout_Customizer' )
 
 			// Add to cart background color.
 			$floatingb_addtocart_background_label = esc_html__( 'Add To Cart: Background', 'responsive' );
-			responsive_color_control( $wp_customize, 'floatingb_addtocart_background', $floatingb_addtocart_background_label, 'responsive_woocommerce_single_product_layout', 70, '#0066cc', null, '', true, '#10659c', 'floatingb_addtocart_bghover' );
+			responsive_color_control( $wp_customize, 'floatingb_addtocart_background', $floatingb_addtocart_background_label, 'responsive_woocommerce_single_product_layout', 70, Responsive\Core\get_responsive_customizer_defaults( 'responsive_floatingb_addtocart_background_color' ), null, '', true, Responsive\Core\get_responsive_customizer_defaults( 'responsive_floatingb_addtocart_bghover_color' ), 'floatingb_addtocart_bghover' );
 
 			// Add to cart font color.
 			$floatingb_addtocart_font_label = esc_html__( 'Add To Cart Font: Color', 'responsive' );
