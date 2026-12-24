@@ -44,6 +44,8 @@ function responsive_ask_for_review_notice() {
 	} elseif ( false === get_transient( 'responsive_theme_ask_review_flag' ) && false === get_option( 'responsive_theme_review_notice_dismissed' ) ) {
 
 		$image_path = get_template_directory_uri() . '/admin/images/responsive-thumbnail.jpg';
+		$change_timeout_url = '?responsive-theme-review-notice-change-timeout=true&_wpnonce=' . wp_create_nonce( 'responsive_theme_review_notice_change_timeout' );
+		$dismiss_url        = '?responsive-theme-review-notice-dismissed=true&_wpnonce=' . wp_create_nonce( 'responsive_theme_review_notice_dismiss' );
 		echo sprintf(
 			'<div class="notice notice-warning responsive-ask-for-review-notice">
 				<div class="notice-content-wrapper">
@@ -60,18 +62,18 @@ function responsive_ask_for_review_notice() {
 								%5$s
 							</a>
 							<span class="dashicons dashicons-calendar"></span>
-							<a href="?responsive-theme-review-notice-change-timeout=true" data-repeat-notice-after="60" class="responsive-notice-close responsive-review-notice">
+							<a href="%8$s" data-repeat-notice-after="60" class="responsive-notice-close responsive-review-notice">
 								%6$s
 							</a>
 							<span class="dashicons dashicons-smiley"></span>
-							<a href="?responsive-theme-review-notice-dismissed=true" class="responsive-notice-close responsive-review-notice">
+							<a href="%9$s" class="responsive-notice-close responsive-review-notice">
 								%7$s
 							</a>
 						</div>
 					</div>
 				</div>
 				<div>
-					<a href="?responsive-theme-review-notice-dismissed=true"><button type="button" class="responsive-ask-review-notice-dismiss"></button></a>
+					<a href="%9$s"><button type="button" class="responsive-ask-review-notice-dismiss"></button></a>
 				</div>
 			</div>',
 			esc_url( $image_path ),
@@ -80,7 +82,9 @@ function responsive_ask_for_review_notice() {
 			esc_html__( 'Could you please do us a BIG favor and give it a 5-star rating on WordPress? This would boost our motivation and help other users make a comfortable decision while choosing the Responsive Theme.', 'responsive' ),
 			esc_html__( 'Ok, you deserve it', 'responsive' ),
 			esc_html__( 'Nope, maybe later', 'responsive' ),
-			esc_html__( 'I already did', 'responsive' )
+			esc_html__( 'I already did', 'responsive' ),
+			esc_url( $change_timeout_url ),
+			esc_url( $dismiss_url )
 		);
 		do_action( 'tag_review' );
 	}
@@ -92,8 +96,14 @@ function responsive_ask_for_review_notice() {
  */
 function responsive_theme_notice_dismissed() {
 	if ( isset( $_GET['responsive-theme-review-notice-dismissed'] ) ) {
+		if ( ! current_user_can( 'manage_options' )
+			|| ! isset( $_GET['_wpnonce'] )
+			|| ! wp_verify_nonce( sanitize_key( wp_unslash( $_GET['_wpnonce'] ) ), 'responsive_theme_review_notice_dismiss' )
+		) {
+			return;
+		}
 		update_option( 'responsive_theme_review_notice_dismissed', true );
-		wp_safe_redirect( remove_query_arg( array( 'responsive-theme-review-notice-dismissed' ), wp_get_referer() ) );
+		wp_safe_redirect( remove_query_arg( array( 'responsive-theme-review-notice-dismissed', '_wpnonce' ), wp_get_referer() ) );
 		exit;
 	}
 }
@@ -103,8 +113,14 @@ function responsive_theme_notice_dismissed() {
  */
 function responsive_theme_notice_change_timeout() {
 	if ( isset( $_GET['responsive-theme-review-notice-change-timeout'] ) ) {
+		if ( ! current_user_can( 'manage_options' )
+			|| ! isset( $_GET['_wpnonce'] )
+			|| ! wp_verify_nonce( sanitize_key( wp_unslash( $_GET['_wpnonce'] ) ), 'responsive_theme_review_notice_change_timeout' )
+		) {
+			return;
+		}
 		set_transient( 'responsive_theme_ask_review_flag', true, DAY_IN_SECONDS );
-		wp_safe_redirect( remove_query_arg( array( 'responsive-theme-review-notice-change-timeout' ), wp_get_referer() ) );
+		wp_safe_redirect( remove_query_arg( array( 'responsive-theme-review-notice-change-timeout', '_wpnonce' ), wp_get_referer() ) );
 		exit;
 	}
 }

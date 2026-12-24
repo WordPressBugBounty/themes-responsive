@@ -8,6 +8,9 @@ Changelog Legend:
 [x] = Deleted
 [!] = Bugs
 
+(24/12/2026) Version 6.5.6
+[!] = Fix = Strengthened the codebase to further protect your website.
+
 (14/12/2026) Version 6.5.5
 [*] = Improvement = Updated the default values of color controls across the Responsive theme to better sync with the Global Color Palette.
 

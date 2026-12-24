@@ -148,16 +148,7 @@ if ( ! class_exists( 'Responsive_Woocommerce_Native_Cart_Popup' ) ) :
 
 			do_action( 'responsive_shop_pagination_infinite' );
 
-			$query_vars = array();
-			if ( isset( $_POST['query_vars'] ) ) {
-				// phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
-				$query_vars = json_decode( wp_unslash( $_POST['query_vars'] ), true );
-				if ( is_array( $query_vars ) ) {
-					$query_vars = map_deep( $query_vars, 'sanitize_text_field' );
-				} else {
-					$query_vars = array();
-				}
-			}
+			$query_vars                = $this->get_verified_shop_query_vars();
 			$query_vars['paged']       = isset( $_POST['page_no'] ) ? absint( $_POST['page_no'] ) : 1;
 			$query_vars['post_status'] = 'publish';
 			$query_vars                = array_merge( $query_vars, wc()->query->get_catalog_ordering_args() );
@@ -181,6 +172,30 @@ if ( ! class_exists( 'Responsive_Woocommerce_Native_Cart_Popup' ) ) :
 			wp_reset_query();
 
 			wp_die();
+		}
+
+		/**
+		 * Get the shop query vars echoed back by the browser.
+		 * They are used only if their signature shows the server generated them,
+		 * so a visitor cannot inject query arguments.
+		 *
+		 * @return array
+		 */
+		private function get_verified_shop_query_vars() {
+			// phpcs:disable WordPress.Security.NonceVerification.Missing -- Nonce is checked by the caller.
+			// phpcs:disable WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Verified against a signature, must stay byte for byte.
+			$json = isset( $_POST['query_vars'] ) ? wp_unslash( $_POST['query_vars'] ) : '';
+			$hash = isset( $_POST['query_vars_hash'] ) ? wp_unslash( $_POST['query_vars_hash'] ) : '';
+			// phpcs:enable
+
+			if ( ! is_string( $json ) || ! is_string( $hash ) || ! hash_equals( wp_hash( $json ), $hash ) ) {
+				wp_die( -1, 403 );
+			}
+
+			$query_vars              = (array) json_decode( $json, true );
+			$query_vars['post_type'] = 'product';
+
+			return $query_vars;
 		}
 
 		/**
@@ -273,7 +288,26 @@ if ( ! class_exists( 'Responsive_Woocommerce_Native_Cart_Popup' ) ) :
 				die();
 			}
 
-			$product_id = intval( $_REQUEST['product_id'] );
+			$product_id = absint( $_REQUEST['product_id'] );
+
+			$quick_view_product_post = get_post( $product_id );
+
+			// Reject anything that is not a real, published product (covers product_id = 0,
+			// drafts, pending, private and non-product post types) before running the query.
+			if (
+				! $quick_view_product_post ||
+				'product' !== $quick_view_product_post->post_type ||
+				'publish' !== $quick_view_product_post->post_status
+			) {
+				wp_send_json_error( 'Product not found', 404 );
+			}
+
+			// A published product may still be password protected. Render the notice as
+			// HTML (so the Quick View loader stops) instead of leaking the product details.
+			if ( post_password_required( $quick_view_product_post ) ) {
+				echo '<div class="responsive-woo-product responsive-qv-restricted"><p>' . esc_html__( 'This product is password protected.', 'responsive' ) . '</p></div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+				die();
+			}
 
 			// set the main wp query for the product.
 			wp( 'p=' . $product_id . '&post_type=product' );
@@ -513,7 +547,11 @@ if ( ! class_exists( 'Responsive_Woocommerce_Native_Cart_Popup' ) ) :
 			$shop_pagination            = get_theme_mod( 'shop_pagination', 'default' );
 			$shop_infinite_scroll_event = get_theme_mod( 'shop-infinite-scroll-event', 'scroll' );
 
-			$localize['query_vars']                   = wp_json_encode( $wp_query->query_vars );
+			// wp_localize_script() decodes HTML entities, so sign the decoded string the browser receives.
+			$query_vars = html_entity_decode( (string) wp_json_encode( $wp_query->query_vars ), ENT_QUOTES, 'UTF-8' );
+
+			$localize['query_vars']                   = $query_vars;
+			$localize['query_vars_hash']              = wp_hash( $query_vars );
 			$localize['edit_post_url']                = admin_url( 'post.php?post={{id}}&action=edit' );
 			$localize['ajax_url']                     = admin_url( 'admin-ajax.php' );
 			$localize['shop_infinite_count']          = 2;

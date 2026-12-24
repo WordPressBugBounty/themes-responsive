@@ -55,6 +55,8 @@ if ( ! class_exists( 'Responsive_Woocommerce' ) ) :
 			add_action( 'widgets_init', array( $this, 'store_widgets_init' ), 9 );
 
 			add_action( 'wp', array( $this, 'woocommerce_init' ), 1 );
+			
+			add_action( 'responsive_shop_pagination_infinite', array( $this, 'woocommerce_init' ) );
 
 			add_action( 'wp', array( $this, 'single_product_customization' ) );
 

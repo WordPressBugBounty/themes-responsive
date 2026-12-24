@@ -90,6 +90,7 @@
 				page_no	: pageNumber,
 				nonce: shop_infinite_nonce,
 				query_vars: responsiveShopPaginationInfinite.query_vars,
+				query_vars_hash: responsiveShopPaginationInfinite.query_vars_hash,
 
 			}
 			$.post(

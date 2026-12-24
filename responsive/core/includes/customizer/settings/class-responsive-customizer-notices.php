@@ -16,7 +16,6 @@ class Responsive_Customizer_Notices extends Responsive_Register_Customizer_Contr
 	public function __construct() {
 		parent::init();
 		add_action( 'wp_ajax_dismissed_notice_handler', array( $this, 'ajax_notice_handler' ) );
-		add_action( 'wp_ajax_nopriv_dismissed_notice_handler', array( $this, 'ajax_notice_handler' ) );
 		add_action( 'customize_controls_enqueue_scripts', array( $this, 'enqueue_notices_handler' ), 9 );
 	}
 
@@ -30,6 +29,11 @@ class Responsive_Customizer_Notices extends Responsive_Register_Customizer_Contr
 		if ( false === wp_verify_nonce( $nonce, 'responsive-plugin-notices-handler' ) ) {
 			  return;
 		}
+
+		if ( ! current_user_can( 'manage_options' ) ) {
+			die();
+		}
+
 		$control_id = isset( $_POST['control'] ) ? sanitize_text_field( wp_unslash( $_POST['control'] ) ) : '';
 		if ( empty( $control_id ) ) {
 			die();

@@ -2,9 +2,9 @@
 # This file is distributed under the GNU General Public License v3 or later.=!>
 msgid ""
 msgstr ""
-"Project-Id-Version: Responsive 6.5.5\n"
+"Project-Id-Version: Responsive 6.5.6\n"
 "Report-Msgid-Bugs-To: https://cyberchimps.com/forum/free/responsive/\n"
-"POT-Creation-Date: 2026-12-11 12:25:57+00:00\n"
+"POT-Creation-Date: 2026-12-24 05:25:10+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -1191,7 +1191,7 @@ msgid "No more posts to show."
 msgstr ""
 
 #: core/includes/classes/class-responsive-blog-markup.php:75
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce-native-cart-popup.php:527
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce-native-cart-popup.php:565
 #: core/includes/customizer/settings/class-responsive-page-content-customizer.php:491
 msgid "Show Comments"
 msgstr ""
@@ -1507,96 +1507,100 @@ msgstr ""
 msgid "Sensei Settings"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce-native-cart-popup.php:258
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce-native-cart-popup.php:273
 msgid "View cart"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce-native-cart-popup.php:381
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce-native-cart-popup.php:401
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce-native-cart-popup.php:308
+msgid "This product is password protected."
+msgstr ""
+
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce-native-cart-popup.php:415
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce-native-cart-popup.php:435
 msgid "Quick View"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce-native-cart-popup.php:524
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce-native-cart-popup.php:562
 msgid "No more products to show."
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce-native-cart-popup.php:570
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce-native-cart-popup.php:608
 msgid "Load More"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:348
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:350
 #. translators: %s: number of reviews
 msgid "%s review"
 msgid_plural "%s reviews"
 msgstr[0] ""
 msgstr[1] ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:468
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:470
 msgid "Decrease quantity"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:475
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:477
 msgid "Increase quantity"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:515
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:517
 #: core/includes/compatibility/woocommerce/customizer/settings/class-responsive-woocommerce-single-product-layout-customizer.php:876
 #: core/includes/functions.php:1600
 msgid "& Free Shipping"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:675
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:677
 msgid "Sale!"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:748
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:750
 #: core/includes/customizer/helper.php:353
 #: core/includes/customizer/helper.php:382
 msgid "Add to Cart"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:840
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:842
 msgid "WooCommerce Sidebar"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:842
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:844
 msgid ""
 "This sidebar will be used on Product archive, Cart, Checkout and My Account "
 "pages."
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:852
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:854
 msgid "Product Sidebar"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:854
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:856
 msgid "This sidebar will be used only on the Single Product page."
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:883
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:885
 msgid "Close off canvas panel"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:910
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:912
 msgid "Off-Canvas Filters"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:912
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:914
 msgid ""
 "Widgets in this area are used in the Off Canvas Filter. To enable the Off "
 "Canvas filter, go to the Product Catalog Option > Layout in customizer and "
 "check Enable Off Canvas Filter checkbox under Off Canvas Filter section."
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:950
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:952
 msgid "Selected : "
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:959
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:961
 msgid "Out Of Stock"
 msgstr ""
 
-#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:966
+#: core/includes/compatibility/woocommerce/class-responsive-woocommerce.php:968
 msgid "Select options"
 msgstr ""
 
@@ -4329,16 +4333,16 @@ msgstr ""
 msgid "Description Font"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-customizer-notices.php:94
+#: core/includes/customizer/settings/class-responsive-customizer-notices.php:98
 #. translators: %1$s is Plugin Name
 msgid "To have access to a shop section please install and configure %1$s."
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-customizer-notices.php:95
+#: core/includes/customizer/settings/class-responsive-customizer-notices.php:99
 msgid "WooCommerce plugin"
 msgstr ""
 
-#: core/includes/customizer/settings/class-responsive-customizer-notices.php:174
+#: core/includes/customizer/settings/class-responsive-customizer-notices.php:178
 msgid "View PRO Features"
 msgstr ""
 
@@ -7222,28 +7226,28 @@ msgstr ""
 msgid "Inner Element Spacing"
 msgstr ""
 
-#: core/includes/functions-admin.php:79
+#: core/includes/functions-admin.php:81
 msgid ""
 "Hello! Seems like you have used Responsive Theme to build this website — "
 "Thanks a ton!"
 msgstr ""
 
-#: core/includes/functions-admin.php:80
+#: core/includes/functions-admin.php:82
 msgid ""
 "Could you please do us a BIG favor and give it a 5-star rating on "
 "WordPress? This would boost our motivation and help other users make a "
 "comfortable decision while choosing the Responsive Theme."
 msgstr ""
 
-#: core/includes/functions-admin.php:81
+#: core/includes/functions-admin.php:83
 msgid "Ok, you deserve it"
 msgstr ""
 
-#: core/includes/functions-admin.php:82
+#: core/includes/functions-admin.php:84
 msgid "Nope, maybe later"
 msgstr ""
 
-#: core/includes/functions-admin.php:83
+#: core/includes/functions-admin.php:85
 msgid "I already did"
 msgstr ""
 

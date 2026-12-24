@@ -333,6 +333,11 @@ function responsive_delete_transient_action() {
 	if ( false === wp_verify_nonce( $nonce, 'responsive-plugin-notices-handler' ) ) {
 		return;
 	}
+
+	if ( ! current_user_can( 'manage_options' ) ) {
+		return;
+	}
+
 	update_option( 'responsive-readysite-promotion', 1 );
 
 }

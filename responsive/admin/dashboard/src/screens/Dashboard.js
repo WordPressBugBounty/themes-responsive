@@ -97,15 +97,17 @@ const FeatureListItem = ({ text, info = false, tooltip = null }) => (
 const UpgradeToProCard = () => {
 
     const features = [
-        { text: 'Premium Starter Templates' },
-        { text: 'Advanced Customizer Settings' },
-        { text: 'WooCommerce Customizer Settings' },
-        { text: 'Mega Menu' },
-        { text: 'AI Content Creation' },
-        { text: 'White Label', info: true, tooltip: 'Available in Business & Agency Plans' },
-        { text: 'Site Builder', info: true, tooltip: 'Available in Business & Agency Plans' },
-        { text: 'Import/Export Settings', info: true, tooltip: 'Available in Business & Agency Plans' },
-        { text: 'VIP Support' },
+        { text: 'Pro Site & Blog Layouts' },
+        { text: 'Pro Custom Header Settings' },
+        { text: 'Sticky Header' },
+        { text: 'Pro Custom Footer Settings' },
+        { text: 'Pro WooCommerce Settings' },
+        { text: 'Pro Elementor Widgets' },
+        { text: 'Site Builder' },
+        { text: 'Custom Fonts' },
+        { text: 'AI Content Writer for Blocks' },
+        { text: 'Priority Support' },
+        { text: 'Regular Product Updates' },
     ];
     const Tooltip = ({ text }) => (
         <span className="relative inline-flex items-center group">
